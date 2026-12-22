@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Políticas de Privacidade — Clina</title>
+<meta name="description" content="Política de Privacidade da Clina, plataforma de gestão para clínicas com a Cris Assessora no WhatsApp.">
+<link rel="icon" href="assets/logo-clina-azul.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --color-1: #0b1220;
+  --color-2: #ffffff;
+  --color-3: #f3f6fb;
+  --color-4: #2f6bff;
+  --color-5: #64748b;
+  --color-6: #f7f9fc;
+  --color-8: #e3e9f2;
+  --color-brand: #1d4ed8;
+  --color-bar: #F5C518;
+  --color-on-blue: #ffffff;
+  --btn-grad: linear-gradient(135deg, #3b82f6, #2563eb);
+  --font-1: "Plus Jakarta Sans", Arial, sans-serif;
+  --font-2: "Outfit", Arial, sans-serif;
+  --radius-3: 62.5rem;
+  --shadow-1: 0 1.25rem 2.5rem -1.5rem color-mix(in srgb, var(--color-1) 18%, transparent);
+  --shadow-2: 0 0.75rem 1.5rem -0.75rem color-mix(in srgb, var(--color-4) 45%, transparent);
+  --space-1: clamp(1.125rem, 4.2vw, 3.5rem);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--color-6); scroll-behavior: smooth; }
+body { margin: 0; background: var(--color-6); color: var(--color-1); font-family: var(--font-1); font-size: 1.0625rem; line-height: 1.6; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+h1, h2, h3, p, ol, ul { margin: 0; }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 0.1875rem solid var(--color-4); outline-offset: 0.1875rem; }
+.skip-link { position: fixed; z-index: 100; top: 0.75rem; left: 0.75rem; padding: 0.75rem 1rem; border-radius: var(--radius-3); background: var(--color-2); color: var(--color-1); translate: 0 -200%; }
+.skip-link:focus-visible { translate: 0 0; }
+.m-link-2 { color: inherit; font-weight: 500; text-decoration: none; background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat; background-position: 0 100%; background-size: 0% 0.125rem; padding-bottom: 0.125rem; }
+.m-btn-3 { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: 0.625rem 1.25rem; border: 0; border-radius: var(--radius-3); background: var(--btn-grad); color: var(--color-on-blue); font-family: var(--font-2); font-size: 0.9375rem; font-weight: 600; text-decoration: none; }
+.m-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: 0.875rem 1.625rem; border-radius: var(--radius-3); background: var(--btn-grad); color: var(--color-on-blue); font-family: var(--font-2); font-size: 1rem; font-weight: 600; text-decoration: none; box-shadow: var(--shadow-2); }
+.m-icon-btn { position: relative; display: inline-grid; place-items: center; width: 3rem; height: 3rem; padding: 0; border: 0.0625rem solid var(--color-8); border-radius: var(--radius-3); background: var(--color-2); color: var(--color-1); cursor: pointer; }
+.m-icon-btn svg { width: 1.375rem; height: 1.375rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+#nav { position: fixed; z-index: 50; top: 0.875rem; left: 0; right: 0; padding-inline: var(--space-1); color: var(--color-1); pointer-events: none; }
+#nav .nav__bar { display: flex; align-items: center; gap: 1.25rem; max-width: 84rem; margin-inline: auto; padding: 0.4375rem 0.4375rem 0.4375rem 1.25rem; border: 0.0625rem solid color-mix(in srgb, var(--color-2) 55%, transparent); border-radius: var(--radius-3); background: color-mix(in srgb, var(--color-2) 82%, transparent); backdrop-filter: blur(1.25rem) saturate(1.6); box-shadow: 0 0.75rem 2rem -1.25rem color-mix(in srgb, var(--color-1) 22%, transparent); pointer-events: auto; }
+#nav .nav__brand { display: inline-flex; align-items: center; text-decoration: none; }
+#nav .nav__logo { display: block; height: 2.5rem; width: auto; }
+#nav .nav__links { display: flex; gap: 1.25rem; margin-left: auto; padding: 0; list-style: none; font-size: 0.9375rem; }
+#nav .nav__cta { display: flex; align-items: center; gap: 0.5rem; flex-shrink: 0; }
+#nav .nav__btn { display: inline-flex; align-items: center; justify-content: center; min-height: 2.25rem; padding: 0.4rem 0.85rem; border: 0; border-radius: var(--radius-3); font-family: var(--font-2); font-size: 0.8125rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; text-decoration: none; white-space: nowrap; }
+#nav .nav__btn--login { background: var(--btn-grad); color: var(--color-on-blue); }
+#nav .nav__btn--start { background: var(--color-bar); color: var(--color-1); }
+#nav .nav__toggle { display: none; margin-left: auto; }
+#nav .menu { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; gap: 2.5rem; padding: 6.5rem var(--space-1) 2.5rem; overflow-y: auto; background: var(--color-2); color: var(--color-1); pointer-events: auto; }
+#nav .menu[hidden] { display: none; }
+#nav .menu__close { position: absolute; top: 1.3125rem; right: var(--space-1); }
+#nav .menu__links { display: grid; gap: 1rem; padding: 0; list-style: none; }
+#nav .menu__links a { font-family: var(--font-2); font-size: clamp(2rem, 9vw, 3rem); letter-spacing: -0.03em; text-decoration: none; }
+#nav .nav__links a[aria-current="page"] { color: var(--color-brand); }
+@media (max-width: 79.99rem) {
+  #nav .nav__bar { gap: 1rem; }
+  #nav .nav__links { gap: 1rem; }
+}
+@media (max-width: 63.99rem) {
+  #nav .nav__links, #nav .nav__cta { display: none; }
+  #nav .nav__toggle { display: inline-grid; }
+}
+.policy { padding: 8.5rem var(--space-1) 4.5rem; }
+.policy__wrap { max-width: 46rem; margin-inline: auto; }
+.policy__brand { display: flex; align-items: center; gap: 0.85rem; margin-bottom: 1.5rem; }
+.policy__brand img { height: 4.25rem; width: auto; }
+.policy h1 { font-family: var(--font-2); font-size: clamp(2.1rem, 5vw, 3.4rem); font-weight: 600; line-height: 1.05; letter-spacing: -0.04em; }
+.policy__meta { margin-top: 1rem; color: var(--color-5); }
+.policy__lead { margin-top: 1.25rem; }
+.policy nav.policy__toc { margin-top: 2rem; padding: 1.25rem 1.35rem; border: 0.0625rem solid var(--color-8); border-radius: 1.25rem; background: var(--color-2); }
+.policy nav.policy__toc p { font-family: var(--font-2); font-weight: 600; }
+.policy nav.policy__toc ol { margin-top: 0.75rem; padding-left: 1.2rem; display: grid; gap: 0.35rem; }
+.policy nav.policy__toc a { color: var(--color-brand); }
+.policy section { margin-top: 2.4rem; scroll-margin-top: 6.5rem; }
+.policy h2 { font-family: var(--font-2); font-size: 1.45rem; font-weight: 600; letter-spacing: -0.03em; line-height: 1.2; }
+.policy h3 { margin-top: 1.15rem; font-family: var(--font-2); font-size: 1.1rem; font-weight: 600; }
+.policy p, .policy li { color: #334155; }
+.policy p + p, .policy ul, .policy ol { margin-top: 0.85rem; }
+.policy ul, .policy ol { padding-left: 1.2rem; display: grid; gap: 0.45rem; }
+.policy a { color: var(--color-brand); }
+.policy__note { margin-top: 1rem; padding: 1rem 1.1rem; border-radius: 1rem; background: var(--color-3); color: var(--color-1); }
+.policy__foot { margin-top: 3rem; padding-top: 1.5rem; border-top: 0.0625rem solid var(--color-8); color: var(--color-5); font-size: 0.9375rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="nav" id="nav">
+  <nav class="nav__bar" aria-label="Principal">
+    <a class="nav__brand" href="index.html" aria-label="Clina, voltar ao início">
+      <img class="nav__logo" src="assets/logo-clina-nav.png" width="944" height="346" alt="Clina">
+    </a>
+    <ul class="nav__links">
+      <li><a class="m-link-2" href="index.html#hero">Início</a></li>
+      <li><a class="m-link-2" href="index.html#listen">Como funciona</a></li>
+      <li><a class="m-link-2" href="index.html#tune-title">Planos</a></li>
+      <li><a class="m-link-2" href="index.html#voices">Faça Parte</a></li>
+      <li><a class="m-link-2" href="index.html#contact">Contato</a></li>
+      <li><a class="m-link-2" href="politicas.html" aria-current="page">Políticas</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a class="nav__btn nav__btn--login" href="https://app.clinagestao.com.br/login">Login</a>
+      <a class="nav__btn nav__btn--start" href="https://app.clinagestao.com.br/cadastro">Comece Gratuitamente</a>
+    </div>
+    <button class="m-icon-btn nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+  </nav>
+  <div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="Menu">
+    <button class="m-icon-btn menu__close" type="button" aria-label="Fechar menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <ul class="menu__links">
+      <li><a href="index.html#hero">Início</a></li>
+      <li><a href="index.html#listen">Como funciona</a></li>
+      <li><a href="index.html#tune-title">Planos</a></li>
+      <li><a href="index.html#voices">Faça Parte</a></li>
+      <li><a href="index.html#contact">Contato</a></li>
+      <li><a href="politicas.html" aria-current="page">Políticas</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="policy" id="conteudo">
+  <article class="policy__wrap">
+    <div class="policy__brand">
+      <img src="assets/logo-clina-nav.png" width="944" height="346" alt="Clina, gestão para clínicas">
+    </div>
+    <h1>Políticas de Privacidade</h1>
+    <p class="policy__meta">Versão 1.0 · Vigente a partir de 22 de dezembro de 2026</p>
+    <p class="policy__lead">Esta Política explica, de forma clara, como a Clina trata dados pessoais no site <a href="https://clinagestao.com.br/">clinagestao.com.br</a>, na plataforma <a href="https://app.clinagestao.com.br/">app.clinagestao.com.br</a> e na Cris, a assessora da clínica no WhatsApp. O objetivo é informar o que a lei exige e deixar explícito o que cabe à Clina e o que cabe à clínica.</p>
+
+    <nav class="policy__toc" aria-label="Nesta página">
+      <p>Nesta página</p>
+      <ol>
+        <li><a href="#quem">Quem trata os dados</a></li>
+        <li><a href="#aplica">A quem esta Política se aplica</a></li>
+        <li><a href="#papeis">Papéis: clínica e Clina</a></li>
+        <li><a href="#dados">Quais dados podemos tratar</a></li>
+        <li><a href="#fins">Para que usamos e com qual base legal</a></li>
+        <li><a href="#saude">Dados de saúde</a></li>
+        <li><a href="#cris">Cris, WhatsApp e inteligência artificial</a></li>
+        <li><a href="#banco">Banco de dados, armazenamento e segurança</a></li>
+        <li><a href="#compartilha">Compartilhamento</a></li>
+        <li><a href="#internacional">Transferência internacional</a></li>
+        <li><a href="#cookies">Site, cookies e registros técnicos</a></li>
+        <li><a href="#prazo">Por quanto tempo guardamos</a></li>
+        <li><a href="#lgpd">LGPD e direitos do titular</a></li>
+        <li><a href="#clinica">Responsabilidades da clínica e do usuário</a></li>
+        <li><a href="#incidentes">Incidentes de segurança</a></li>
+        <li><a href="#menores">Crianças e adolescentes</a></li>
+        <li><a href="#alteracoes">Alterações</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ol>
+    </nav>
+
+    <section id="quem">
+      <h2>1. Quem trata os dados</h2>
+      <p>A Clina é a plataforma de gestão para clínicas estéticas, médicas e odontológicas, com a Cris, assessora pessoal no WhatsApp. Nesta Política, “Clina”, “nós” e “nosso” designam o serviço oferecido em clinagestao.com.br e app.clinagestao.com.br.</p>
+      <p>Os canais oficiais de privacidade e atendimento são:</p>
+      <ul>
+        <li>E-mail: <a href="mailto:clinagestaoparaclinicas@gmail.com">clinagestaoparaclinicas@gmail.com</a></li>
+        <li>WhatsApp: <a href="https://wa.me/5534996332798">(34) 99633-2798</a></li>
+      </ul>
+      <p>Pedidos formais de privacidade podem ser feitos por esses mesmos canais. Informe seu nome, um meio de resposta e, se o pedido for sobre dados de uma clínica, o nome da clínica.</p>
+    </section>
+
+    <section id="aplica">
+      <h2>2. A quem esta Política se aplica</h2>
+      <p>Esta Política se aplica, conforme o caso, aos dados de:</p>
+      <ul>
+        <li>pessoas que visitam o site ou falam com a equipe da Clina;</li>
+        <li>profissionais e clínicas que criam conta, testam ou assinam a plataforma;</li>
+        <li>integrantes da equipe autorizados pela clínica a usar a Clina;</li>
+        <li>pacientes, leads e demais pessoas cujos dados a clínica cadastra, importa ou movimenta na plataforma;</li>
+        <li>pessoas que conversam com a Cris pelo WhatsApp, a pedido da clínica ou no uso autorizado da conta.</li>
+      </ul>
+      <p>Esta Política não substitui a política de privacidade da própria clínica perante seus pacientes, nem os termos do WhatsApp, do meio de pagamento ou de outros serviços de terceiros.</p>
+    </section>
+
+    <section id="papeis">
+      <h2>3. Papéis: clínica e Clina</h2>
+      <p>A Lei Geral de Proteção de Dados Pessoais, Lei nº 13.709/2018 (LGPD), separa quem decide sobre os dados de quem apenas os trata em nome de outro.</p>
+      <h3>3.1. A clínica, em regra, é a controladora dos dados de pacientes</h3>
+      <p>Quando a clínica cadastra pacientes, agenda, prontuários, financeiro, CRM, follow-up, confirmações e demais registros da sua operação, ela decide quais dados entram na Clina, para qual finalidade e por quanto tempo precisam ser mantidos no exercício da sua atividade. Nesses casos, a clínica atua como controladora. A Clina atua como operadora: trata esses dados para prestar o serviço contratado, segundo as instruções da clínica e desta Política.</p>
+      <p>Por isso, pedidos de pacientes sobre dados inseridos pela clínica devem, em regra, ser dirigidos primeiro à própria clínica. A Clina apoia a clínica no atendimento desses pedidos, dentro do que a plataforma e a lei permitem.</p>
+      <h3>3.2. A Clina é controladora dos dados da própria relação com o cliente</h3>
+      <p>A Clina atua como controladora quando trata dados para finalidades próprias, por exemplo: criar e autenticar a conta, prestar suporte, cobrar a assinatura, prevenir fraude, cumprir obrigação legal, melhorar a segurança do serviço e responder a contatos feitos ao site ou à equipe.</p>
+      <h3>3.3. O que isso significa na prática</h3>
+      <p>A Clina responde pelo tratamento que realiza e pelas medidas de segurança sob seu controle. A clínica responde pelas decisões que toma sobre os dados da sua operação, pelo conteúdo que insere, pelas bases legais perante pacientes e equipe, e pelo uso que seus usuários fazem da conta. Nenhuma das partes transfere à outra a responsabilidade que a lei lhe atribui.</p>
+    </section>
+
+    <section id="dados">
+      <h2>4. Quais dados podemos tratar</h2>
+      <p>Tratamos apenas os dados necessários ao uso do site, da conta e das funções da plataforma. Conforme o uso, isso pode incluir:</p>
+      <ul>
+        <li><strong>Dados de cadastro e conta:</strong> nome, e-mail, telefone, dados da clínica, perfil de acesso e credenciais.</li>
+        <li><strong>Dados da equipe:</strong> identificação e permissões de quem a clínica autoriza. O administrador pode ter acesso aos dados financeiros; a equipe tem acesso próprio, conforme a configuração da clínica.</li>
+        <li><strong>Dados de pacientes e relacionamento:</strong> identificação, contato, agenda, confirmações, follow-up, ficha, prontuário, documentos e demais informações que a clínica registrar.</li>
+        <li><strong>Dados financeiros e operacionais da clínica:</strong> lançamentos, fluxo de caixa, indicadores e relatórios gerados a partir do que a clínica registra.</li>
+        <li><strong>Dados da Cris e do WhatsApp:</strong> número utilizado, conteúdo de mensagens de texto, áudios enviados à Cris, data, hora e o resultado das consultas ou tarefas pedidas na plataforma.</li>
+        <li><strong>Dados de assinatura digital:</strong> documentos e registros necessários para assinar e guardar o documento na plataforma, quando essa função for usada.</li>
+        <li><strong>Dados de cobrança:</strong> plano escolhido, período de teste, status da assinatura e informações necessárias para cobrar e comprovar o pagamento.</li>
+        <li><strong>Dados de suporte e contato:</strong> nome, e-mail, telefone e o conteúdo da mensagem enviada à equipe.</li>
+        <li><strong>Dados técnicos:</strong> endereço IP, data e hora de acesso, identificadores de sessão, tipo de navegador ou aparelho e registros de segurança.</li>
+      </ul>
+      <p>A clínica decide quais dados de pacientes e da operação entram na Clina. A Clina não pede à clínica que cadastre dados além do necessário para a gestão contratada.</p>
+    </section>
+
+    <section id="fins">
+      <h2>5. Para que usamos e com qual base legal</h2>
+      <p>Usamos dados pessoais para:</p>
+      <ul>
+        <li>criar, autenticar e manter a conta da clínica;</li>
+        <li>disponibilizar agenda, pacientes, prontuários, financeiro, CRM, dashboard, fluxo de caixa, assinatura digital, follow-up e confirmação de consultas;</li>
+        <li>permitir que a Cris consulte informações e execute tarefas na Clina, quando a clínica usar o WhatsApp;</li>
+        <li>prestar suporte personalizado;</li>
+        <li>viabilizar o teste gratuito e a assinatura dos planos;</li>
+        <li>proteger a conta, investigar uso indevido e cumprir a lei;</li>
+        <li>responder a pedidos de titulares e de autoridades, quando cabível.</li>
+      </ul>
+      <p>As bases legais da LGPD que podem se aplicar, conforme o caso, são: execução de contrato ou de procedimentos preliminares; cumprimento de obrigação legal ou regulatória; exercício regular de direitos; legítimo interesse, com avaliação de impacto aos direitos do titular; consentimento, quando essa for a base adequada; e, para dados de saúde, as hipóteses específicas do artigo 11 da LGPD.</p>
+      <p>Não vendemos dados pessoais. Não usamos dados de pacientes para publicidade. Não usamos o conteúdo da operação da clínica para finalidade incompatível com a prestação do serviço, salvo obrigação legal ou ordem de autoridade competente.</p>
+    </section>
+
+    <section id="saude">
+      <h2>6. Dados de saúde</h2>
+      <p>Prontuários, fichas, informações de atendimento e outros dados de saúde são dados pessoais sensíveis. A LGPD exige cuidado reforçado com esse tipo de dado.</p>
+      <p>A clínica é responsável por ter base legal adequada para tratar dados de saúde dos seus pacientes, por informar o paciente quando a lei exigir e por limitar o acesso da sua equipe ao necessário. A Clina trata esses dados para armazenar, organizar e permitir o uso das funções contratadas, inclusive consultas feitas pela Cris quando a clínica pedir.</p>
+      <p>A Clina não utiliza dados de saúde para publicidade, venda de listas ou perfilamento comercial de pacientes.</p>
+    </section>
+
+    <section id="cris">
+      <h2>7. Cris, WhatsApp e inteligência artificial</h2>
+      <p>A Cris é a assessora da clínica no WhatsApp. A pessoa autorizada envia texto ou áudio; a Cris interpreta o pedido, consulta a plataforma e pode executar tarefas, como ver a agenda, conferir horários livres, marcar atendimentos e lançar despesas.</p>
+      <p>Para isso, o conteúdo da conversa precisa ser processado. O WhatsApp é um serviço da Meta, com termos e política próprios. Ao usar a Cris por esse canal, a clínica e o usuário também se submetem às regras do WhatsApp. A Clina não controla a disponibilidade, a segurança nem as práticas de privacidade do WhatsApp.</p>
+      <p>A Cris é uma ferramenta de apoio à gestão. As respostas e execuções dependem do pedido feito, dos dados existentes na conta e do funcionamento dos sistemas envolvidos. A clínica deve conferir informações relevantes antes de tomar decisão clínica, financeira ou administrativa. A Clina não substitui o julgamento profissional da clínica nem o atendimento humano quando ele for necessário.</p>
+      <p>A clínica é responsável por usar um número de WhatsApp sob seu controle, por autorizar apenas pessoas de confiança e por não enviar à Cris dados que não sejam necessários ao pedido.</p>
+    </section>
+
+    <section id="banco">
+      <h2>8. Banco de dados, armazenamento e segurança</h2>
+      <p>Os dados da conta e da operação da clínica ficam armazenados em bancos de dados usados para operar a plataforma. Cada clínica acessa o ambiente da sua conta. Os dados de uma clínica não são disponibilizados a outra clínica.</p>
+      <p>O acesso interno da Clina ocorre somente quando necessário para suporte, segurança, manutenção, cumprimento legal ou defesa de direitos, e deve se limitar ao necessário para essa finalidade.</p>
+      <p>Adotamos medidas técnicas e administrativas razoáveis para proteger os dados contra acesso não autorizado, perda, alteração ou divulgação indevida. Isso inclui controle de acesso por conta e perfil, proteção das credenciais e acompanhamento de eventos relevantes de segurança. Nenhum sistema é totalmente isento de risco. Por isso, a clínica também deve proteger senhas, aparelhos e o WhatsApp usado com a Cris, e encerrar o acesso de quem deixar a equipe.</p>
+      <p>Podemos manter cópias de segurança pelo tempo necessário à continuidade e à recuperação do serviço. Essas cópias seguem o mesmo dever de proteção dos dados originais.</p>
+      <p>A clínica pode consultar, corrigir e gerir os dados da sua operação pelas funções da plataforma, conforme o seu perfil de acesso. Pedidos que a plataforma não resolva podem ser enviados aos canais de contato desta Política.</p>
+    </section>
+
+    <section id="compartilha">
+      <h2>9. Compartilhamento</h2>
+      <p>Podemos compartilhar dados apenas quando isso for necessário para:</p>
+      <ul>
+        <li>prestar o serviço, com prestadores de hospedagem, infraestrutura, comunicação, suporte ou pagamento;</li>
+        <li>operar a Cris pelo WhatsApp, hipótese em que o conteúdo trafega por esse aplicativo;</li>
+        <li>cumprir lei, regulamento, ordem judicial ou requisição de autoridade competente;</li>
+        <li>proteger direitos da Clina, da clínica ou de terceiros, em caso de fraude, abuso ou incidente;</li>
+        <li>atender pedido da própria clínica ou do titular, quando cabível.</li>
+      </ul>
+      <p>Prestadores que tratam dados em nosso nome devem fazê-lo para a finalidade contratada e com dever de proteção compatível com o serviço. A clínica também pode autorizar integrantes da própria equipe a acessar a conta. Esse acesso interno da clínica é de responsabilidade dela.</p>
+    </section>
+
+    <section id="internacional">
+      <h2>10. Transferência internacional</h2>
+      <p>Alguns prestadores usados para operar o site, a plataforma, o WhatsApp, fontes tipográficas ou outros serviços técnicos podem tratar dados fora do Brasil. Quando houver transferência internacional, ela deve ocorrer para viabilizar o serviço e com as salvaguardas exigidas pela LGPD, conforme o caso.</p>
+    </section>
+
+    <section id="cookies">
+      <h2>11. Site, cookies e registros técnicos</h2>
+      <p>O site institucional pode registrar dados técnicos de acesso, como IP, data, hora e navegador, para segurança e funcionamento. As fontes da página são carregadas a partir do Google Fonts, o que pode implicar o envio de dados técnicos, como o IP, a esse fornecedor.</p>
+      <p>Se o site ou a plataforma passar a usar cookies não essenciais, como medição de audiência ou publicidade, esta Política será atualizada e, quando a lei exigir, o consentimento será pedido.</p>
+      <p>Guardamos registros de acesso à aplicação, quando existentes, pelo prazo exigido pelo Marco Civil da Internet, Lei nº 12.965/2014, e pelas normas aplicáveis.</p>
+    </section>
+
+    <section id="prazo">
+      <h2>12. Por quanto tempo guardamos</h2>
+      <p>Guardamos os dados pelo tempo necessário às finalidades desta Política, à duração da conta e aos prazos legais. Em especial:</p>
+      <ul>
+        <li>dados da conta e da operação permanecem enquanto a clínica mantiver o serviço, salvo pedido de exclusão ou obrigação de guarda;</li>
+        <li>depois do encerramento, podemos conservar o necessário para cumprir lei, exercer direitos, prevenir fraude ou concluir cobrança e suporte;</li>
+        <li>prontuários e registros de saúde podem ter prazo mínimo de guarda definido pela legislação profissional e sanitária aplicável à clínica. Nesses casos, a exclusão imediata pode ser limitada por essa obrigação;</li>
+        <li>registros de acesso são mantidos pelo prazo legal aplicável;</li>
+        <li>cópias de segurança são eliminadas ou sobrescritas no ciclo técnico de retenção, salvo dever legal de conservação.</li>
+      </ul>
+      <p>Quando o dado deixar de ser necessário e não houver dever de guarda, ele será eliminado ou anonimizado, observados os meios técnicos disponíveis.</p>
+    </section>
+
+    <section id="lgpd">
+      <h2>13. LGPD e direitos do titular</h2>
+      <p>A LGPD garante à pessoa natural direitos sobre seus dados pessoais. Entre eles:</p>
+      <ul>
+        <li>confirmação de que há tratamento;</li>
+        <li>acesso aos dados;</li>
+        <li>correção de dados incompletos, inexatos ou desatualizados;</li>
+        <li>anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade com a lei;</li>
+        <li>portabilidade, observados os segredos comercial e industrial e a regulamentação da ANPD;</li>
+        <li>eliminação dos dados tratados com consentimento, quando essa for a base e não houver outra hipótese legal de conservação;</li>
+        <li>informação sobre compartilhamentos;</li>
+        <li>informação sobre a possibilidade de não consentir e as consequências;</li>
+        <li>revogação do consentimento, quando o tratamento se basear nele;</li>
+        <li>oposição a tratamento feito sem consentimento, em caso de descumprimento da LGPD;</li>
+        <li>revisão de decisões tomadas unicamente com base em tratamento automatizado que afetem seus interesses, quando cabível;</li>
+        <li>petição à Autoridade Nacional de Proteção de Dados (ANPD).</li>
+      </ul>
+      <p>Alguns pedidos podem ser limitados por lei, por ordem de autoridade, pela proteção de terceiros ou pelo dever de guarda de prontuário. Nesses casos, explicaremos o motivo na resposta, quando formos responsáveis por responder.</p>
+      <h3>Como pedir</h3>
+      <p>O titular pode escrever para <a href="mailto:clinagestaoparaclinicas@gmail.com">clinagestaoparaclinicas@gmail.com</a> ou falar pelo WhatsApp <a href="https://wa.me/5534996332798">(34) 99633-2798</a>. O pedido deve identificar a pessoa e, se possível, a clínica relacionada. Podemos solicitar informações adicionais para confirmar a identidade e evitar entregar dados a quem não seja o titular ou seu representante.</p>
+      <p>Se o pedido for sobre dados de paciente inseridos pela clínica, a Clina poderá orientar o titular a procurar a clínica controladora e, ao mesmo tempo, comunicar a clínica para que ela atenda o pedido. Quando a Clina for a controladora, responderá diretamente, nos prazos da LGPD.</p>
+    </section>
+
+    <section id="clinica">
+      <h2>14. Responsabilidades da clínica e do usuário</h2>
+      <p>Para proteger pacientes, equipe e a própria clínica, quem usa a Clina deve:</p>
+      <ul>
+        <li>cadastrar apenas dados necessários e verdadeiros;</li>
+        <li>ter base legal para tratar dados de pacientes, leads e equipe;</li>
+        <li>informar pacientes e equipe quando a lei exigir;</li>
+        <li>definir quem da equipe acessa a conta e retirar o acesso de quem não deve mais entrar;</li>
+        <li>guardar senhas e o aparelho com WhatsApp em segurança;</li>
+        <li>conferir tarefas executadas pela Cris antes de usá-las como decisão final;</li>
+        <li>não usar a plataforma para fim ilícito, discriminatório ou alheio à gestão da clínica;</li>
+        <li>atender, como controladora, os pedidos dos seus pacientes sobre os dados da operação.</li>
+      </ul>
+      <p>A Clina não se responsabiliza por dano decorrente de dado incorreto inserido pela clínica, de uso indevido de senha ou WhatsApp, de acesso concedido pela própria clínica, de decisão profissional tomada sem conferência, ou de falha, bloqueio ou política de serviço de terceiro, como o WhatsApp. Essa limitação não afasta a responsabilidade da Clina pelo tratamento que ela própria realizar em desacordo com a lei ou com esta Política.</p>
+    </section>
+
+    <section id="incidentes">
+      <h2>15. Incidentes de segurança</h2>
+      <p>Se ocorrer incidente de segurança com dados pessoais que possa gerar risco ou dano relevante, a Clina adotará as medidas cabíveis para conter o evento, avaliar o impacto e comunicar a clínica afetada e, quando a lei exigir, a ANPD e os titulares. A clínica, quando for controladora dos dados de pacientes, também tem deveres próprios de comunicação e de cuidado perante seus titulares.</p>
+    </section>
+
+    <section id="menores">
+      <h2>16. Crianças e adolescentes</h2>
+      <p>A conta da Clina destina-se a clínicas e profissionais. Dados de crianças e adolescentes podem existir na plataforma quando a clínica atender esses pacientes. Nesse caso, a clínica é responsável por observar o melhor interesse do menor, obter a autorização devida de pais ou responsáveis quando a lei exigir e limitar o uso desses dados à finalidade do atendimento e da gestão.</p>
+    </section>
+
+    <section id="alteracoes">
+      <h2>17. Alterações</h2>
+      <p>Podemos atualizar esta Política para refletir mudança no serviço, na lei ou nos canais de contato. A versão vigente será sempre esta página, com a data de atualização. Se a mudança for relevante, poderemos também avisar pelos canais da conta ou do site.</p>
+    </section>
+
+    <section id="contato">
+      <h2>18. Contato</h2>
+      <p>Dúvidas, pedidos de titular e comunicações de privacidade:</p>
+      <ul>
+        <li>E-mail: <a href="mailto:clinagestaoparaclinicas@gmail.com">clinagestaoparaclinicas@gmail.com</a></li>
+        <li>WhatsApp: <a href="https://wa.me/5534996332798">(34) 99633-2798</a></li>
+      </ul>
+      <p>O titular também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados.</p>
+    </section>
+
+    <p class="policy__foot">© 2026 Clina. Políticas de Privacidade. <a href="index.html">Voltar ao site</a>.</p>
+  </article>
+</main>
+
+<script>
+(() => {
+  const root = document.getElementById('nav');
+  if (!root) return;
+  const toggle = root.querySelector('.nav__toggle');
+  const menu = root.querySelector('.menu');
+  const close = root.querySelector('.menu__close');
+  if (!toggle || !menu || !close) return;
+  const open = () => {
+    menu.hidden = false;
+    toggle.setAttribute('aria-expanded', 'true');
+    close.focus();
+  };
+  const shut = (focusToggle = true) => {
+    menu.hidden = true;
+    toggle.setAttribute('aria-expanded', 'false');
+    if (focusToggle) toggle.focus();
+  };
+  toggle.addEventListener('click', open);
+  close.addEventListener('click', () => shut());
+  menu.addEventListener('click', event => { if (event.target.closest('a')) shut(false); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape' && !menu.hidden) shut(); });
+})();
+</script>
+</body>
+</html>

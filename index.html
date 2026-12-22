@@ -1,0 +1,1515 @@
+<!doctype html>
+<!--
+  Free website template by 8B: https://8b.com/templates/linea/
+  Source: https://github.com/8bsite/app-landing-page-template
+  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
+  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
+  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clina — Gestão para clínicas</title>
+<meta name="description" content="Plataforma de gestão para clínicas estéticas, médicas e odontológicas, com a Cris Assessora no WhatsApp.">
+<meta name="generator" content="8B Templates">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clina — Gestão para clínicas">
+<meta property="og:description" content="Plataforma de gestão para clínicas estéticas, médicas e odontológicas, com a Cris Assessora no WhatsApp.">
+<meta property="og:image" content="https://clinagestao.com.br/assets/logo-clina-azul.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo-clina-azul.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style data-8b-part="layers">@layer tokens, base, atoms, layout, sections, scenes;</style>
+<style data-8b-part="tokens">
+@layer tokens {
+:root {
+  --color-1: #0b1220;
+  --color-2: #ffffff;
+  --color-3: #f3f6fb;
+  --color-4: #2f6bff;
+  --color-5: #64748b;
+  --color-6: #f7f9fc;
+  --color-7: #1d4fd8;
+  --color-8: #e3e9f2;
+  --color-9: #64748b;
+  --color-brand: #1d4ed8;
+  --color-sky: #38bdf8;
+  --color-mint: #34d399;
+  --color-bar: #F5C518;
+  --color-whatsapp: #25D366;
+  --color-on-blue: #ffffff;
+  --btn-grad: linear-gradient(135deg, #3b82f6, #2563eb);
+  --font-1: "Plus Jakarta Sans", Arial, sans-serif;
+  --font-2: "Outfit", Arial, sans-serif;
+  --radius-1: 3.5rem;
+  --radius-2: 1.75rem;
+  --radius-3: 62.5rem;
+  --radius-4: 1.25rem;
+  --shadow-1: 0 1.25rem 2.5rem -1.5rem color-mix(in srgb, var(--color-1) 18%, transparent);
+  --shadow-2: 0 0.75rem 1.5rem -0.75rem color-mix(in srgb, var(--color-4) 45%, transparent);
+  --space-1: clamp(1.125rem, 4.2vw, 3.5rem);
+  --space-2: clamp(5rem, 10vw, 9rem);
+}
+}
+</style>
+<style data-8b-part="base">
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; background: var(--color-2); }
+  body { margin: 0; background: var(--color-2); color: var(--color-1); font-family: var(--font-1); }
+  img, svg { display: block; max-width: 100%; }
+  img { height: auto; }
+  h1, h2, h3, p, ol, ul, figure, blockquote, dl, dd { margin: 0; }
+  ol, ul { padding: 0; list-style: none; }
+  a { color: inherit; }
+  button, input, textarea, select { font: inherit; color: inherit; }
+  :focus-visible { outline: 0.1875rem solid var(--color-1); outline-offset: 0.1875rem; }
+  .on-dark :focus-visible { outline-color: var(--color-4); }
+  ::selection { background: var(--color-4); color: var(--color-on-blue); }
+  .skip-link { position: fixed; z-index: 100; top: 0.75rem; left: 0.75rem; padding: 0.75rem 1rem; border-radius: var(--radius-3); background: var(--color-2); color: var(--color-1); translate: 0 -200%; }
+  .skip-link:focus-visible { translate: 0 0; }
+  .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+}
+</style>
+<style data-8b-part="system">
+@layer atoms {
+.m-text { font-family: var(--font-1); font-size: 1.0625rem; font-weight: 400; line-height: 1.55; letter-spacing: 0; text-transform: none; font-style: normal; }
+.m-text-2 { font-family: var(--font-2); font-size: clamp(3rem, 6.4vw, 6rem); font-weight: 600; line-height: 0.96; letter-spacing: -0.045em; text-transform: none; font-style: normal; }
+.m-text-3 { font-family: var(--font-2); font-size: clamp(2.25rem, 5.4vw, 5rem); font-weight: 600; line-height: 1; letter-spacing: -0.04em; text-transform: none; font-style: normal; }
+.m-text-4 { font-family: var(--font-1); font-size: clamp(1.125rem, 1.35vw, 1.3125rem); font-weight: 400; line-height: 1.45; letter-spacing: -0.01em; text-transform: none; font-style: normal; }
+.m-text-5 { font-family: var(--font-2); font-size: clamp(1.1875rem, 1.6vw, 1.4375rem); font-weight: 600; line-height: 1.2; letter-spacing: -0.02em; text-transform: none; font-style: normal; }
+.m-text-6 { font-family: var(--font-1); font-size: 0.9375rem; font-weight: 600; line-height: 1.25; letter-spacing: -0.005em; text-transform: none; font-style: normal; }
+.m-text-7 { font-family: var(--font-1); font-size: 0.8125rem; font-weight: 400; line-height: 1.5; letter-spacing: 0; text-transform: none; font-style: normal; color: color-mix(in srgb, currentColor 78%, transparent); }
+.m-text-8 { font-family: var(--font-1); font-size: 1rem; font-weight: 400; line-height: 1.5; letter-spacing: 0; text-transform: none; font-style: normal; color: color-mix(in srgb, currentColor 76%, transparent); }
+
+.m-btn { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: 0.875rem 1.625rem; border: 0; border-radius: var(--radius-3); background: var(--btn-grad); color: var(--color-on-blue); font-family: var(--font-2); font-size: 1rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.005em; text-decoration: none; box-shadow: var(--shadow-2); cursor: pointer; transition: translate 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease; }
+.m-btn-2 { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: 0.875rem 1.625rem; border: 0.0625rem solid var(--color-8); border-radius: var(--radius-3); background: var(--color-2); color: var(--color-1); font-family: var(--font-2); font-size: 1rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.005em; text-decoration: none; cursor: pointer; transition: translate 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease; }
+.m-btn-3 { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: 0.625rem 1.25rem; border: 0; border-radius: var(--radius-3); background: var(--btn-grad); color: var(--color-on-blue); font-family: var(--font-2); font-size: 0.9375rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.005em; text-decoration: none; cursor: pointer; transition: translate 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease; }
+.m-btn__label { display: block; }
+@media (hover: hover) {
+  .m-btn:hover, .m-btn-3:hover { translate: 0 -0.18rem; filter: brightness(1.05); box-shadow: 0 1rem 1.7rem -0.75rem color-mix(in srgb, var(--color-4) 58%, transparent); }
+  .m-btn-2:hover { translate: 0 -0.18rem; border-color: var(--color-4); box-shadow: var(--shadow-1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .m-btn, .m-btn-2, .m-btn-3 { transition: none; }
+  .m-btn:hover, .m-btn-2:hover, .m-btn-3:hover { translate: none; filter: none; }
+}
+
+.m-link { color: inherit; font-weight: 600; text-decoration: none; background-image: linear-gradient(currentColor, currentColor), linear-gradient(color-mix(in srgb, currentColor 34%, transparent), color-mix(in srgb, currentColor 34%, transparent)); background-repeat: no-repeat; background-position: 0 100%, 0 100%; background-size: 0% 0.125rem, 100% 0.0625rem; padding-bottom: 0.125rem; transition: background-size 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.m-link-2 { color: inherit; font-weight: 500; text-decoration: none; background-image: linear-gradient(currentColor, currentColor); background-repeat: no-repeat; background-position: 0 100%; background-size: 0% 0.125rem; padding-bottom: 0.125rem; transition: background-size 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+@media (hover: hover) {
+  .m-link:hover { background-size: 100% 0.125rem, 100% 0.0625rem; }
+  .m-link-2:hover { background-size: 100% 0.125rem; }
+}
+
+.m-icon-btn { position: relative; display: inline-grid; place-items: center; width: 3rem; height: 3rem; padding: 0; border: 0.0625rem solid var(--color-8); border-radius: var(--radius-3); background: var(--color-2); color: var(--color-1); cursor: pointer; overflow: hidden; isolation: isolate; }
+.m-icon-btn::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--color-4); transform-origin: 50% 100%; scale: 1 0; transition: scale 0.4s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.m-icon-btn svg { width: 1.375rem; height: 1.375rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+@media (hover: hover) {
+  .m-icon-btn:hover { color: var(--color-on-blue); }
+  .m-icon-btn:hover::before { scale: 1 1; }
+}
+
+.m-caption { display: inline-flex; align-items: center; gap: 0.625rem; max-width: 100%; padding: 0.625rem 1rem 0.625rem 0.8125rem; border: 0.0625rem solid var(--color-8); border-radius: var(--radius-4) var(--radius-4) var(--radius-4) 0.3125rem; background: var(--color-2); color: var(--color-1); font-family: var(--font-1); font-size: 0.9375rem; font-weight: 500; line-height: 1.3; letter-spacing: -0.005em; box-shadow: var(--shadow-1); }
+.m-caption-2 { display: inline-flex; align-items: center; gap: 0.625rem; max-width: 100%; padding: 0.625rem 1rem 0.625rem 0.8125rem; border-radius: var(--radius-4) var(--radius-4) 0.3125rem var(--radius-4); background: var(--color-4); color: var(--color-on-blue); font-family: var(--font-1); font-size: 0.9375rem; font-weight: 500; line-height: 1.3; letter-spacing: -0.005em; box-shadow: var(--shadow-1); }
+.m-caption__wave { display: inline-flex; flex: none; align-items: center; gap: 0.125rem; height: 0.875rem; }
+.m-caption__wave i { width: 0.1875rem; height: 45%; border-radius: 0.125rem; background: var(--color-4); }
+.m-caption__wave i:nth-child(2) { height: 100%; }
+.m-caption__wave i:nth-child(3) { height: 65%; }
+.m-caption__wave i:nth-child(4) { height: 85%; }
+.m-caption-2 .m-caption__wave i { background: var(--color-on-blue); }
+.m-caption__text { min-width: 0; }
+
+.m-card { display: grid; gap: 0.875rem; align-content: start; padding: 1.5rem 1.5rem 1.375rem; border: 0.0625rem solid var(--color-8); border-radius: var(--radius-2); background: var(--color-2); color: var(--color-1); box-shadow: var(--shadow-1); }
+.m-field { display: grid; gap: 0.5rem; }
+.m-field__label { font-family: var(--font-1); font-size: 0.9375rem; font-weight: 600; line-height: 1.25; letter-spacing: -0.005em; }
+.m-field__input { width: 100%; min-height: 3.25rem; padding: 0.875rem 1rem; border: 0.0625rem solid color-mix(in srgb, var(--color-1) 55%, transparent); border-radius: 0.875rem; background: var(--color-2); color: var(--color-1); font-family: var(--font-1); font-size: 1rem; line-height: 1.4; resize: vertical; }
+.m-field__input:focus-visible { border-color: var(--color-1); }
+.m-field__input:user-invalid { border-color: var(--color-4); outline: 0.0625rem solid var(--color-4); outline-offset: -0.125rem; }
+
+.m-band { position: absolute; z-index: 0; top: 0; left: 0; right: 0; bottom: calc(-1 * var(--radius-1)); background: var(--color-2); clip-path: inset(0% 0% 0% 0% round var(--radius-1) var(--radius-1) 0 0); pointer-events: none; }
+.m-band-2 { position: absolute; z-index: 0; top: 0; left: 0; right: 0; bottom: calc(-1 * var(--radius-1)); background: var(--color-3); clip-path: inset(0% 0% 0% 0% round var(--radius-1) var(--radius-1) 0 0); pointer-events: none; }
+.m-band-3 { position: absolute; z-index: 0; top: 0; left: 0; right: 0; bottom: calc(-1 * var(--radius-1)); background: var(--color-6); clip-path: inset(0% 0% 0% 0% round var(--radius-1) var(--radius-1) 0 0); pointer-events: none; }
+.m-band-4 { position: absolute; z-index: 0; top: 0; left: 0; right: 0; bottom: calc(-1 * var(--radius-1)); background: var(--color-6); clip-path: inset(0% 0% 0% 0% round var(--radius-1) var(--radius-1) 0 0); pointer-events: none; }
+}
+</style>
+<style data-8b-part="layout">
+@layer layout {
+  .l-wrap { width: 100%; max-width: 88rem; margin-inline: auto; padding-inline: var(--space-1); }
+}
+</style>
+<style data-8b-part="section:nav">
+@layer sections {
+  #nav { position: fixed; z-index: 50; top: 0.875rem; left: 0; right: 0; padding-inline: var(--space-1); color: var(--color-1); pointer-events: none; }
+  #nav .nav__bar { display: flex; align-items: center; gap: 1.75rem; max-width: 84rem; margin-inline: auto; padding: 0.4375rem 0.4375rem 0.4375rem 1.25rem; border: 0.0625rem solid color-mix(in srgb, var(--color-2) 55%, transparent); border-radius: var(--radius-3); background: color-mix(in srgb, var(--color-2) 42%, transparent); -webkit-backdrop-filter: blur(1.25rem) saturate(1.6); backdrop-filter: blur(1.25rem) saturate(1.6); box-shadow: 0 0.75rem 2rem -1.25rem color-mix(in srgb, var(--color-1) 22%, transparent); pointer-events: auto; }
+  #nav .nav__brand { display: inline-flex; align-items: center; gap: 0.625rem; text-decoration: none; }
+  #nav .nav__logo { display: block; height: 2.5rem; width: auto; }
+  #nav .nav__mark { width: 2.25rem; height: 1.5rem; fill: none; stroke-width: 3; stroke-linecap: round; }
+  #nav .nav__mark-a { stroke: var(--color-4); }
+  #nav .nav__mark-b { stroke: var(--color-2); }
+  #nav .nav__word { font-size: 1.375rem; font-family: var(--font-2); color: var(--color-brand); }
+  #nav .nav__links { display: flex; gap: 1.75rem; margin-left: auto; }
+  #nav .nav__cta { display: flex; align-items: center; gap: 0.5rem; flex-shrink: 0; }
+  #nav .nav__btn { display: inline-flex; align-items: center; justify-content: center; min-height: 2.25rem; padding: 0.4rem 0.85rem; border: 0; border-radius: var(--radius-3); font-family: var(--font-2); font-size: 0.8125rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.01em; text-decoration: none; white-space: nowrap; transition: translate 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease; }
+  #nav .nav__btn--login { background: var(--btn-grad); color: var(--color-on-blue); }
+  #nav .nav__btn--start { background: var(--color-bar); color: var(--color-1); }
+  #nav .nav__toggle { display: none; margin-left: auto; }
+  #nav .menu { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; gap: 2.5rem; padding: 6.5rem var(--space-1) 2.5rem; overflow-y: auto; background: var(--color-2); color: var(--color-1); pointer-events: auto; }
+  #nav .menu[hidden] { display: none; }
+  #nav .menu__close { position: absolute; top: 1.3125rem; right: var(--space-1); }
+  #nav .menu__links { display: grid; gap: 1rem; }
+  #nav .menu__links a { font-size: clamp(2rem, 9vw, 3rem); letter-spacing: -0.03em; }
+  @media (hover: hover) {
+    #nav .nav__btn--login:hover { translate: 0 -0.12rem; filter: brightness(1.05); box-shadow: 0 0.7rem 1.2rem -0.7rem color-mix(in srgb, var(--color-4) 58%, transparent); }
+    #nav .nav__btn--start:hover { translate: 0 -0.12rem; filter: brightness(1.04); box-shadow: 0 0.7rem 1.2rem -0.7rem color-mix(in srgb, var(--color-bar) 70%, transparent); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #nav .nav__btn { transition: none; }
+    #nav .nav__btn:hover { translate: none; filter: none; }
+  }
+  @media (max-width: 79.99rem) {
+    #nav .nav__bar { gap: 1.15rem; }
+    #nav .nav__links { gap: 1.15rem; }
+  }
+  @media (max-width: 63.99rem) {
+    #nav .nav__links, #nav .nav__cta { display: none; }
+    #nav .nav__toggle { display: inline-grid; }
+  }
+}
+</style>
+<style data-8b-part="section:hero">
+@layer sections {
+  #hero { position: relative; isolation: isolate; overflow-x: clip; display: flex; flex-direction: column; min-height: max(100svh, 40rem); background: var(--color-2); color: var(--color-1); }
+  #hero::after { content: ""; position: absolute; z-index: -1; top: 100%; left: 0; right: 0; height: 100vh; background: var(--color-2); }
+  #hero .hero__media { position: absolute; z-index: 0; top: 0; bottom: -4rem; left: 16%; right: 0; overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 30%); }
+  #hero .hero__media img { width: 100%; height: 100%; object-fit: cover; object-position: 68% 42%; }
+  #hero .hero__shade { position: absolute; z-index: 0; inset: 0 0 -4rem; background: linear-gradient(180deg, color-mix(in srgb, var(--color-2) 55%, transparent), transparent 24%), linear-gradient(90deg, color-mix(in srgb, var(--color-2) 88%, transparent), color-mix(in srgb, var(--color-2) 42%, transparent) 34%, transparent 56%); pointer-events: none; }
+  #hero .hero__talk { position: absolute; z-index: 1; inset: 0; overflow: clip; pointer-events: none; }
+  #hero .hero__draw { position: absolute; inset: 0; }
+  #hero .hero__lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  #hero .hero__arc, #hero .hero__flow { fill: none; vector-effect: non-scaling-stroke; }
+  #hero .hero__arc { stroke: color-mix(in srgb, var(--color-4) 42%, transparent); stroke-width: 1.5; }
+  #hero .hero__flow { stroke: var(--color-4); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 0.012 0.088; }
+  #hero .hero__arc--a, #hero .hero__flow--a { cx: 78%; cy: 136%; rx: 40%; ry: 64%; }
+  #hero .hero__arc--b, #hero .hero__flow--b { cx: 52%; cy: 176%; rx: 78%; ry: 96%; }
+  #hero .hero__chip { position: absolute; top: 0; left: 0; offset-rotate: 0deg; offset-anchor: 0% 100%; }
+  #hero .hero__chip--1 { offset-path: ellipse(40% 64% at 78% 136%); offset-distance: 72%; offset-anchor: 50% 100%; }
+  #hero .hero__chip--2 { display: none; offset-path: ellipse(40% 64% at 78% 136%); offset-distance: 80%; offset-anchor: 0% 100%; }
+  #hero .hero__chip--3 { offset-path: ellipse(78% 96% at 52% 176%); offset-distance: 79%; offset-anchor: 100% 0%; }
+  #hero .hero__chip .m-caption, #hero .hero__chip .m-caption-2 { white-space: normal; max-width: 13.75rem; font-size: 0.8125rem; }
+  #hero .hero__copy { position: relative; z-index: 2; flex: 1; display: flex; padding-top: clamp(7.5rem, 17vh, 10.5rem); padding-bottom: clamp(2.5rem, 7vh, 4.5rem); }
+  #hero .hero__intro { flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 2.5rem; }
+  #hero .hero__title { display: grid; gap: 0.7rem; max-width: 16em; font-size: inherit; line-height: 1.05; letter-spacing: -0.04em; }
+  #hero .hero__brand { display: block; font-family: var(--font-2); font-size: clamp(2.4rem, 5.2vw, 4.25rem); font-weight: 700; line-height: 0.95; color: var(--color-brand); }
+  #hero .hero__title-rest { display: block; max-width: 18em; font-family: var(--font-2); font-size: clamp(1.15rem, 2.1vw, 1.7rem); font-weight: 600; line-height: 1.25; letter-spacing: -0.03em; color: var(--color-1); }
+  #hero .hero__title-accent { color: var(--color-4); }
+  #hero .hero__wa { display: inline-block; width: 1.05em; height: 1.05em; margin-left: 0.28em; vertical-align: -0.15em; fill: var(--color-whatsapp); }
+  #hero .hero__lower { display: grid; gap: 1.25rem; max-width: 28rem; }
+  #hero .hero__proof { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; }
+  #hero .hero__proof li { display: inline-flex; align-items: flex-start; gap: 0.4375rem; max-width: 100%; }
+  #hero .hero__proof svg { width: 1rem; height: 1rem; flex: none; margin-top: 0.15rem; }
+  #hero .hero__star { fill: var(--color-4); }
+  #hero .hero__tick { fill: none; stroke: var(--color-4); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  #hero .hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; margin-top: 0.5rem; }
+  @media (prefers-reduced-motion: no-preference) {
+    #hero .hero__intro { animation: hero-rise 1s cubic-bezier(0.16, 0.84, 0.3, 1) backwards; }
+    #hero .hero__media img { animation: hero-settle 1.2s cubic-bezier(0.16, 0.84, 0.3, 1) backwards; }
+    #hero .hero__arc { stroke-dasharray: 1; animation: hero-draw 1.2s cubic-bezier(0.5, 0, 0.2, 1) backwards; }
+    #hero .hero__flow { animation: hero-flow 7s linear infinite; }
+    #hero .hero__chip { animation: hero-ride var(--hero-ride, 10s) ease-in-out infinite alternate; }
+    #hero .hero__chip--1 { --hero-from: 72%; --hero-to: 77%; --hero-ride: 8s; }
+    #hero .hero__chip--2 { --hero-from: 81%; --hero-to: 85%; --hero-ride: 11s; animation-delay: -3s; }
+    #hero .hero__chip--3 { --hero-from: 77%; --hero-to: 81%; --hero-ride: 10s; animation-delay: -4s; }
+    #hero.is-paused .hero__flow, #hero.is-paused .hero__chip { animation-play-state: paused; }
+  }
+  @media (min-width: 90rem) { #hero .hero__chip--2 { display: block; } }
+  @keyframes hero-rise { from { translate: 0 1.75rem; } }
+  @keyframes hero-settle { from { scale: 1.08; } }
+  @keyframes hero-draw { from { stroke-dashoffset: 1; } }
+  @keyframes hero-flow { to { stroke-dashoffset: -0.5; } }
+  @keyframes hero-ride { from { offset-distance: var(--hero-from); } to { offset-distance: var(--hero-to); } }
+  @media (max-width: 47.99rem) {
+    #hero { min-height: max(100svh, 40rem); }
+    #hero .hero__media { position: absolute; inset: 0; left: 0; right: 0; top: 0; bottom: 0; width: auto; height: auto; aspect-ratio: auto; mask-image: none; }
+    #hero .hero__media img { position: static; left: auto; top: auto; width: 100%; height: 100%; max-width: none; transform: none; object-fit: cover; object-position: 60% 30%; }
+    #hero .hero__shade { display: block; inset: 0; background: linear-gradient(90deg, color-mix(in srgb, var(--color-2) 78%, transparent) 0%, color-mix(in srgb, var(--color-2) 42%, transparent) 38%, transparent 64%), linear-gradient(180deg, color-mix(in srgb, var(--color-2) 38%, transparent) 0%, transparent 28%); }
+    #hero .hero__talk { inset: 0; top: 0; right: 0; bottom: 0; left: 0; height: auto; aspect-ratio: auto; }
+    #hero .hero__copy { order: 0; padding-top: 5.4rem; padding-bottom: 1.25rem; }
+    #hero .hero__intro { justify-content: flex-start; gap: 0.7rem; }
+    #hero .hero__title { max-width: 13.6rem; gap: 0.45rem; }
+    #hero .hero__brand { font-size: clamp(2.2rem, 10vw, 3rem); }
+    #hero .hero__title-rest { max-width: 13.6rem; font-size: clamp(1.05rem, 4.4vw, 1.3rem); }
+    #hero .hero__lead { display: none; }
+    #hero .hero__lower { gap: 0.7rem; max-width: 14.2rem; }
+    #hero .hero__proof { display: grid; gap: 0.22rem; }
+    #hero .hero__proof li { font-size: 0.72rem; font-weight: 500; line-height: 1.3; }
+    #hero .hero__proof svg { width: 0.7rem; height: 0.7rem; margin-top: 0.16rem; }
+    #hero .hero__actions { margin-top: 0.15rem; gap: 0.75rem 1.15rem; }
+    #hero .hero__arc--a, #hero .hero__flow--a { cx: 50%; cy: 108%; rx: 80%; ry: 22%; }
+    #hero .hero__arc--b, #hero .hero__flow--b { cx: 50%; cy: 122%; rx: 110%; ry: 30%; }
+    #hero .hero__chip--1 { offset-path: ellipse(80% 22% at 50% 108%); offset-distance: 75%; offset-anchor: 50% 100%; --hero-from: 73%; --hero-to: 77%; }
+    #hero .hero__chip--2 { display: none; }
+    #hero .hero__chip--3 { offset-path: ellipse(110% 30% at 50% 122%); offset-distance: 75%; offset-anchor: 50% 0%; --hero-from: 73%; --hero-to: 77%; }
+    #hero .hero__chip .m-caption, #hero .hero__chip .m-caption-2 { font-size: 0.75rem; max-width: 12.5rem; }
+  }
+}
+</style>
+<style data-8b-part="section:listen">
+@layer sections {
+  #listen { position: relative; isolation: isolate; overflow-x: clip; color: var(--color-1); padding-top: var(--space-2); }
+  #listen > :not(.listen__sheet) { position: relative; z-index: 1; }
+  #listen .listen__head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 1.5rem 4rem; align-items: end; }
+  #listen .listen__title { max-width: 14em; }
+  #listen .listen__lead { max-width: 34rem; color: var(--color-5); }
+  #listen .listen__points { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem 2.5rem; margin-top: clamp(2rem, 4vw, 3rem); }
+  #listen .listen__points li { display: grid; align-content: start; gap: 0.55rem; }
+  #listen .listen__points svg { width: 1.45rem; height: 1.45rem; fill: none; stroke: var(--color-4); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  #listen .listen__points h3 { font-family: var(--font-2); font-size: 1.0625rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; }
+  #listen .listen__points p { max-width: 22rem; color: var(--color-5); font-size: 0.9375rem; line-height: 1.45; }
+  #listen .listen__hold { margin-top: clamp(2.5rem, 5vw, 4rem); }
+  #listen .listen__stage { padding-bottom: var(--space-2); }
+  #listen .listen__panels { display: grid; grid-template-columns: 1fr 1fr; height: clamp(22rem, 62vh, 38rem); }
+  #listen .listen__panel { position: relative; overflow: hidden; }
+  #listen .listen__panel--voice { border-radius: var(--radius-2) 0 0 var(--radius-2); background: var(--color-3); color: var(--color-1); border: 0.0625rem solid var(--color-8); }
+  #listen .listen__panel--read { border-radius: 0 var(--radius-2) var(--radius-2) 0; background: var(--color-4); color: var(--color-2); border: 0.0625rem solid var(--color-4); }
+  #listen .listen__panel--read .listen__label { color: var(--color-2); }
+  #listen .listen__label { position: absolute; z-index: 2; top: 1.5rem; left: 1.75rem; }
+  #listen .listen__panel--read .listen__label { left: auto; right: 1.75rem; }
+  #listen .listen__wave { position: absolute; left: 1.75rem; right: 1.75rem; bottom: 1.75rem; display: flex; align-items: flex-end; gap: 0.3125rem; height: 24%; }
+  #listen .listen__wave i { flex: 1; height: calc(var(--h) * 100%); border-radius: 0.1875rem; background: color-mix(in srgb, var(--color-4) 42%, transparent); transform-origin: 50% 100%; }
+  #listen .listen__track { position: absolute; top: 0; bottom: 0; width: 200%; }
+  #listen .listen__track--voice { left: 0; }
+  #listen .listen__track--read { left: -100%; }
+  #listen .listen__row { position: absolute; left: calc(50% + 2rem); max-width: calc(50% - 4rem); }
+  #listen .listen__row:nth-child(1) { top: 20%; }
+  #listen .listen__row:nth-child(2) { top: 37%; }
+  #listen .listen__row:nth-child(3) { top: 54%; }
+  #listen .listen__row .m-caption { font-size: clamp(0.9375rem, 1.25vw, 1.1875rem); }
+  #listen .listen__row--voice .m-caption { background: transparent; box-shadow: none; color: transparent; }
+  #listen .listen__word { border-radius: 0.1875rem; background: repeating-linear-gradient(90deg, var(--color-4) 0 0.1875rem, transparent 0.1875rem 0.375rem) 50% 50% / 100% calc(var(--h) * 100%) no-repeat; }
+  @media (max-width: 47.99rem) {
+    #listen .listen__head { grid-template-columns: 1fr; }
+    #listen .listen__title { max-width: none; }
+    #listen .listen__points { grid-template-columns: 1fr; gap: 1.35rem; margin-top: 1.75rem; }
+    #listen .listen__panels { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; height: min(74vh, 36rem); }
+    #listen .listen__panel--read { grid-row: 1; border-radius: var(--radius-2) var(--radius-2) 0 0; }
+    #listen .listen__panel--voice { grid-row: 2; border-radius: 0 0 var(--radius-2) var(--radius-2); }
+    #listen .listen__label { top: auto; bottom: 1.125rem; left: 1.25rem; }
+    #listen .listen__panel--voice .listen__label { top: 1.125rem; bottom: auto; }
+    #listen .listen__panel--read .listen__label { top: auto; bottom: 1.125rem; left: auto; right: 1.25rem; }
+    #listen .listen__wave { left: 7rem; right: 1.25rem; bottom: 1.25rem; gap: 0.1875rem; height: 16%; }
+    #listen .listen__track { left: 0; right: 0; width: auto; top: 0; bottom: auto; height: 200%; }
+    #listen .listen__track--voice { top: -100%; }
+    #listen .listen__row { left: 1.25rem; max-width: calc(100% - 2.5rem); }
+    #listen .listen__row:nth-child(1) { top: 5%; }
+    #listen .listen__row:nth-child(2) { top: 16.5%; }
+    #listen .listen__row:nth-child(3) { top: 28%; }
+    #listen .listen__row .m-caption { font-size: 0.875rem; }
+  }
+}
+</style>
+<style data-8b-part="section:calls">
+@layer sections {
+  #calls { position: relative; isolation: isolate; color: var(--color-1); padding-block: var(--space-2) calc(var(--space-2) + 1rem); }
+  #calls .calls__inner { position: relative; z-index: 1; }
+  #calls .calls__rail { grid-column: 1; display: grid; }
+  #calls .calls__copy, #calls .calls__list { grid-area: 1 / 1; }
+  #calls .calls__copy { display: grid; gap: 1.25rem; justify-items: start; align-self: start; position: sticky; top: 6.5rem; z-index: 2; padding-bottom: 1.5rem; }
+  #calls .calls__head-copy { display: grid; gap: 1.75rem; justify-items: start; }
+  #calls .calls__lead { max-width: 34rem; color: var(--color-5); }
+  #calls .calls__grid { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 4rem; align-items: stretch; }
+  #calls .calls__item { min-height: 32vh; }
+  #calls .calls__aside { grid-column: 2; grid-row: 1; position: relative; align-self: stretch; margin-inline-end: clamp(3.5rem, 10vw, 11rem); pointer-events: none; }
+  #calls .calls__sticky { position: sticky; top: calc(50vh - 17.5rem); display: flex; justify-content: center; }
+  html:not([data-8b-live]) #calls .calls__list { display: none; }
+  #calls .calls__device { pointer-events: auto; }
+  #calls .calls__device { transform-origin: 50% 60%; }
+  #calls .phone { font-size: 1rem; width: 17.5em; height: 35em; padding: 0.625em; border-radius: 2.75em; background: var(--color-1); box-shadow: var(--shadow-1); }
+  #calls .phone__screen { display: flex; flex-direction: column; gap: 0.55em; height: 100%; padding: 0 0.7em 0.7em; overflow: hidden; border-radius: 2.15em; background: var(--color-2); color: var(--color-1); }
+  #calls .phone__top { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 0.55em; margin: 0 -0.7em; padding: 1.15em 0.85em 0.7em; background: var(--color-2); }
+  #calls .phone__avatar { width: 2.35em; height: 2.35em; border-radius: 50%; object-fit: cover; object-position: 50% 18%; }
+  #calls .phone__who { font-size: 0.95em; font-weight: 600; letter-spacing: -0.01em; }
+  #calls .phone__state { display: inline-flex; align-items: center; gap: 0.35em; font-size: 0.72em; color: var(--color-5); }
+  #calls .phone__dot { width: 0.48em; height: 0.48em; border-radius: 50%; background: var(--color-whatsapp); }
+  #calls .phone__number { align-self: center; padding: 0.28em 0.75em; border-radius: var(--radius-3); background: var(--color-2); font-size: 0.72em; font-weight: 600; }
+  #calls .phone__log { position: relative; flex: 1; min-height: 0; overflow: hidden; }
+  #calls .phone__scene { display: flex; flex-direction: column; }
+  #calls .phone__thread { display: flex; flex-direction: column; gap: 0.5em; margin: 0; padding: 0; list-style: none; }
+  html:not([data-8b-live]) #calls .phone__scene + .phone__scene { margin-top: 0.7em; }
+  #calls .phone__msg { display: grid; justify-items: start; gap: 0.18em; }
+  #calls .phone__msg--you { justify-items: end; }
+  #calls .phone__msg .m-caption, #calls .phone__msg .m-caption-2 { max-width: 92%; font-size: 0.78em; line-height: 1.35; box-shadow: none; }
+  #calls .phone__msg .m-caption__text { white-space: pre-line; }
+  #calls .phone__note { font-size: 0.62em; color: var(--color-5); }
+  html:not([data-8b-live]) #calls .phone__log { overflow-y: auto; }
+  [data-8b-live] #calls .phone__scene { position: absolute; inset: 0; opacity: 0; translate: 0 12px; pointer-events: none; transition: opacity 0.35s ease, translate 0.35s ease; }
+  [data-8b-live] #calls .phone__scene.is-on { opacity: 1; translate: 0 0; }
+  @media (max-width: 47.99rem) {
+    #calls .calls__grid { grid-template-columns: 1fr; gap: 1.75rem 0; }
+    #calls .calls__rail { display: contents; }
+    #calls .calls__copy { grid-area: auto; grid-column: 1; grid-row: 1; position: static; padding-bottom: 0; }
+    #calls .calls__list { grid-area: auto; }
+    #calls .calls__list, #calls .calls__aside { grid-column: 1; grid-row: 2; }
+    #calls .calls__aside { z-index: 2; display: flex; justify-content: center; align-items: flex-start; margin-inline-end: 0; }
+    #calls .calls__sticky { top: max(5.25rem, calc(50vh - 11rem)); bottom: auto; align-self: flex-start; }
+    #calls .phone { font-size: 0.78rem; height: 32.25em; }
+    #calls .phone__screen { gap: 0.4em; }
+    #calls .phone__top { padding-top: 0.95em; }
+    #calls .phone__thread { gap: 0.35em; }
+    #calls .calls__item { min-height: 36vh; }
+    html:not([data-8b-live]) #calls .calls__aside { grid-row: 2; }
+  }
+}
+</style>
+<style data-8b-part="section:tune">
+@layer sections {
+  #tune { position: relative; isolation: isolate; color: var(--color-1); padding-block: clamp(4rem, 8vw, 7rem) var(--space-2); }
+  #tune > :not(.tune__sheet) { position: relative; z-index: 1; }
+  #tune .tune__stage { position: relative; z-index: 2; container-type: inline-size; padding: clamp(1.25rem, 3vw, 2.25rem) clamp(1.25rem, 3.5vw, 3rem) clamp(1.75rem, 4.5vw, 3.75rem); border: 0.0625rem solid var(--color-8); border-radius: var(--radius-2); background: var(--color-2); color: var(--color-1); box-shadow: var(--shadow-1); transform-origin: 50% 50%; }
+  #tune .tune__meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; color: color-mix(in srgb, currentColor 72%, transparent); }
+  #tune .tune__meta span:first-child { display: inline-flex; align-items: center; gap: 0.5rem; }
+  #tune .tune__meta i { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--color-4); }
+  #tune .tune__sample { margin-top: clamp(2rem, 7vw, 5.5rem); }
+  #tune .tune__line { display: block; width: max-content; white-space: nowrap; font-size: min(13rem, 100cqi / (var(--len) * 0.49)); line-height: 0.98; transform-origin: 0% 100%; }
+  #tune .tune__body { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem 5rem; margin-top: clamp(3.5rem, 7vw, 6rem); }
+  #tune .tune__head { display: grid; gap: 1rem; align-content: start; max-width: 40rem; margin-top: clamp(3.5rem, 7vw, 6rem); }
+  #tune-title { scroll-margin-top: 6.5rem; }
+  @media (max-width: 47.99rem) {
+    #tune .tune__head { margin-top: 7rem; }
+  }
+  #tune .tune__head .m-text-4 { color: var(--color-5); max-width: 36rem; }
+  #tune .tune__benefits { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; margin-top: 1.75rem; }
+  #tune .tune__benefit { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.7rem; align-items: start; padding: 0.9rem 1rem; border: 0.0625rem solid var(--color-8); border-radius: 1rem; background: var(--color-2); }
+  #tune .tune__benefit svg { width: 1.15rem; height: 1.15rem; margin-top: 0.12rem; color: var(--color-4); }
+  #tune .tune__benefit-title { font-weight: 600; letter-spacing: -0.015em; font-size: 0.95rem; line-height: 1.3; }
+  #tune .tune__benefit-text { margin-top: 0.2rem; color: var(--color-5); font-size: 0.8rem; font-weight: 400; line-height: 1.35; }
+  #tune .tune__benefit:nth-child(4n+1), #tune .tune__benefit:nth-child(4n) { background: linear-gradient(180deg, #2f6bff, #1d4fd8); border-color: transparent; color: var(--color-on-blue); }
+  #tune .tune__benefit:nth-child(4n+1) svg, #tune .tune__benefit:nth-child(4n) svg { color: var(--color-on-blue); }
+  #tune .tune__benefit:nth-child(4n+1) .tune__benefit-text, #tune .tune__benefit:nth-child(4n) .tune__benefit-text { color: color-mix(in srgb, var(--color-on-blue) 86%, transparent); }
+  #tune .tune__plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin-top: clamp(2rem, 4vw, 3rem); }
+  #tune .tune__plan { display: flex; flex-direction: column; gap: 0.85rem; padding: 1.6rem 1.5rem 1.5rem; border: 0.0625rem solid var(--color-8); border-radius: var(--radius-2); background: var(--color-2); box-shadow: var(--shadow-1); }
+  #tune .tune__plan-name { font-family: var(--font-2); font-size: 1.35rem; font-weight: 600; letter-spacing: -0.03em; }
+  #tune .tune__plan-price { font-family: var(--font-2); font-size: clamp(2rem, 3vw, 2.6rem); font-weight: 600; letter-spacing: -0.04em; line-height: 1; }
+  #tune .tune__plan-price span { display: block; margin-top: 0.35rem; font-family: var(--font-1); font-size: 0.95rem; font-weight: 500; letter-spacing: 0; color: var(--color-5); }
+  #tune .tune__plan-meta { display: grid; gap: 0.35rem; color: var(--color-5); }
+  #tune .tune__plan .m-btn { margin-top: auto; width: 100%; }
+  #tune .tune__plan--featured { background: linear-gradient(180deg, #2f6bff, #1d4fd8); border-color: transparent; color: var(--color-on-blue); }
+  #tune .tune__plan--featured .tune__plan-price span, #tune .tune__plan--featured .tune__plan-meta { color: var(--color-on-blue); }
+  #tune .tune__badge { width: fit-content; padding: 0.3rem 0.7rem; border-radius: var(--radius-3); background: var(--color-on-blue); color: var(--color-7); font-size: 0.8125rem; font-weight: 600; }
+  #tune .tune__plan--featured .m-btn { background: var(--color-on-blue); color: var(--color-7); box-shadow: none; }
+  #tune .tune__note { margin-top: 1.25rem; color: var(--color-5); }
+  #tune .tune__settings { border-top: 0.0625rem solid color-mix(in srgb, var(--color-1) 16%, transparent); }
+  #tune .tune__row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0.25rem 2rem; padding-block: 1.125rem; border-bottom: 0.0625rem solid color-mix(in srgb, var(--color-1) 16%, transparent); }
+  #tune .tune__row .m-text-8 { grid-column: 1; color: var(--color-5); }
+  #tune .tune__ctl { grid-column: 2; grid-row: 1 / span 2; }
+  #tune .tune__slider { position: relative; width: 8.5rem; height: 0.375rem; border-radius: var(--radius-3); background: color-mix(in srgb, var(--color-1) 14%, transparent); }
+  #tune .tune__fill { position: absolute; inset: 0; border-radius: inherit; background: var(--color-4); transform-origin: 0% 50%; }
+  #tune .tune__thumb { position: absolute; top: 50%; width: 1.25rem; height: 1.25rem; margin: -0.625rem 0 0 -0.625rem; border-radius: 50%; background: var(--color-1); box-shadow: var(--shadow-1); }
+  #tune [data-ctl="size"] .tune__fill { transform: scaleX(0.75); }
+  #tune [data-ctl="size"] .tune__thumb { left: 75%; }
+  #tune [data-ctl="weight"] .tune__fill { transform: scaleX(0.6); }
+  #tune [data-ctl="weight"] .tune__thumb { left: 60%; }
+  #tune .tune__seg { position: relative; display: grid; grid-template-columns: 1fr 1fr; padding: 0.25rem; border-radius: var(--radius-3); background: color-mix(in srgb, var(--color-1) 10%, transparent); font-size: 0.8125rem; font-weight: 600; }
+  #tune .tune__seg span { position: relative; z-index: 1; padding: 0.375rem 0.875rem; text-align: center; }
+  #tune .tune__seg span:last-child { color: var(--color-on-blue); }
+  #tune .tune__pill { position: absolute; top: 0.25rem; bottom: 0.25rem; left: 50%; width: calc(50% - 0.25rem); border-radius: var(--radius-3); background: var(--color-4); }
+  #tune .tune__toggle { position: relative; width: 2.75rem; height: 1.5rem; border-radius: var(--radius-3); background: var(--color-4); }
+  #tune .tune__toggle::after { content: ""; position: absolute; top: 0.1875rem; right: 0.1875rem; width: 1.125rem; height: 1.125rem; border-radius: 50%; background: var(--color-on-blue); }
+  #tune .tune__tag { padding: 0.375rem 0.75rem; border-radius: var(--radius-3); background: var(--color-2); font-size: 0.8125rem; font-weight: 600; }
+  @media (max-width: 47.99rem) {
+    #tune .tune__body { grid-template-columns: 1fr; }
+    #tune .tune__slider { width: 6rem; }
+    #tune .tune__row { gap: 0.25rem 1.25rem; }
+    #tune .tune__benefits { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
+    #tune .tune__benefit { gap: 0.4rem; padding: 0.65rem 0.55rem; border-radius: 0.85rem; }
+    #tune .tune__benefit svg { width: 0.9rem; height: 0.9rem; margin-top: 0.08rem; }
+    #tune .tune__benefit-title { font-size: 0.74rem; line-height: 1.25; }
+    #tune .tune__benefit-text { margin-top: 0.15rem; font-size: 0.66rem; line-height: 1.3; }
+    #tune .tune__plans { grid-template-columns: 1fr; }
+  }
+}
+</style>
+<style data-8b-part="section:voices">
+@layer sections {
+  #voices { position: relative; isolation: isolate; overflow-x: clip; color: var(--color-1); padding-block: var(--space-2); }
+  #voices > :not(.voices__sheet) { position: relative; z-index: 1; }
+  #voices .voices__inner { container-type: inline-size; }
+  #voices .voices__title { max-width: none; font-size: min(clamp(2.25rem, 5.4vw, 5rem), 8cqi); }
+  #voices .voices__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem 4rem; align-items: start; margin-top: clamp(3rem, 6vw, 5rem); }
+  #voices .voices__expert { display: grid; gap: 1.75rem; }
+  #voices .voices__photo { overflow: hidden; aspect-ratio: 4 / 4.6; border-radius: var(--radius-2); background: var(--color-3); }
+  #voices .voices__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; }
+  #voices .voices__quote { font-size: clamp(1.125rem, 1.55vw, 1.4rem); line-height: 1.35; }
+  #voices .m-card .m-text-6 span { display: block; margin-top: 0.2rem; color: var(--color-5); font-weight: 400; }
+  #voices .voices__who { display: flex; align-items: center; gap: 0.75rem; }
+  #voices .voices__who span { color: var(--color-5); font-weight: 400; }
+  #voices .voices__badge { display: grid; flex: none; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--color-4); }
+  #voices .voices__badge svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: var(--color-on-blue); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  #voices .voices__cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  #voices .voices__col { display: grid; gap: 1rem; align-content: start; }
+  #voices .voices__col + .voices__col { margin-top: 4.5rem; }
+  #voices .voices__stars { display: flex; gap: 0.1875rem; }
+  #voices .voices__stars svg { width: 0.875rem; height: 0.875rem; fill: var(--color-4); }
+  @media (max-width: 63.99rem) {
+    #voices .voices__grid { grid-template-columns: 1fr; }
+    #voices .voices__photo { aspect-ratio: 4 / 3.4; }
+  }
+  @media (max-width: 47.99rem) {
+    #voices .voices__cols { grid-template-columns: 1fr; }
+    #voices .voices__col + .voices__col { margin-top: 0; }
+  }
+}
+</style>
+<style data-8b-part="section:faq">
+@layer sections {
+  #faq { position: relative; isolation: isolate; color: var(--color-1); padding-block: var(--space-2); }
+  #faq > :not(.faq__sheet) { position: relative; z-index: 1; }
+  #faq .faq__inner { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2.5rem 4rem; align-items: start; }
+  #faq .faq__head { display: grid; gap: 1.5rem; }
+  #faq .faq__head .m-text-8 { max-width: 22rem; }
+  #faq .faq__list { border-top: 0.0625rem solid color-mix(in srgb, var(--color-1) 16%, transparent); }
+  #faq .faq__item { border-bottom: 0.0625rem solid color-mix(in srgb, var(--color-1) 16%, transparent); }
+  #faq .faq__item summary { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding-block: 1.375rem; cursor: pointer; list-style: none; }
+  #faq .faq__item summary::-webkit-details-marker { display: none; }
+  #faq .faq__icon { position: relative; flex: none; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--color-3); }
+  #faq .faq__icon::before, #faq .faq__icon::after { content: ""; position: absolute; top: 50%; left: 50%; width: 0.875rem; height: 0.125rem; margin: -0.0625rem 0 0 -0.4375rem; border-radius: 0.125rem; background: var(--color-1); transition: rotate 0.35s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  #faq .faq__icon::after { rotate: 90deg; }
+  #faq .faq__item[open] .faq__icon { background: var(--color-4); }
+  #faq .faq__item[open] .faq__icon::before, #faq .faq__item[open] .faq__icon::after { background: var(--color-on-blue); }
+  #faq .faq__item[open] .faq__icon::after { rotate: 0deg; }
+  #faq .faq__item p { max-width: 38rem; padding-bottom: 1.5rem; color: var(--color-5); }
+  @media (hover: hover) { #faq .faq__item summary:hover .faq__icon { background: var(--color-4); } #faq .faq__item summary:hover .faq__icon::before, #faq .faq__item summary:hover .faq__icon::after { background: var(--color-on-blue); } }
+  @media (max-width: 47.99rem) { #faq .faq__inner { grid-template-columns: 1fr; } }
+}
+</style>
+<style data-8b-part="section:start">
+@layer sections {
+  #start { position: relative; isolation: isolate; color: var(--color-1); padding-block: clamp(3.5rem, 7vw, 6rem); }
+  #start > :not(.start__sheet) { position: relative; z-index: 1; }
+  #start .start__inner { display: grid; }
+  #start .start__window, #start .start__copy { grid-area: 1 / 1; }
+  #start .start__window { position: relative; overflow: hidden; height: min(86vh, 50rem); min-height: 34rem; background: var(--color-8); clip-path: inset(0% 0% 0% 0% round var(--radius-2)); }
+  #start .start__window img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 30%; }
+  #start .start__window::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, color-mix(in srgb, var(--color-2) 96%, transparent), color-mix(in srgb, var(--color-2) 84%, transparent) 26%, color-mix(in srgb, var(--color-2) 28%, transparent) 40%, transparent 56%); }
+  #start .start__copy { position: relative; z-index: 2; align-self: end; display: grid; gap: 1.5rem; justify-items: start; max-width: 36.5rem; padding: clamp(1.75rem, 4.5vw, 4rem); }
+  #start #start-title, #start .start__copy .m-text-4 { max-width: 22rem; }
+  #start .start__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.75rem; }
+  @media (max-width: 47.99rem) {
+    #start .start__window { height: min(88vh, 42rem); }
+    #start .start__window img { object-position: 74% 18%; }
+    #start .start__window::after { background: linear-gradient(0deg, color-mix(in srgb, var(--color-2) 96%, transparent), color-mix(in srgb, var(--color-2) 78%, transparent) 55%, color-mix(in srgb, var(--color-2) 30%, transparent)); }
+  }
+}
+</style>
+<style data-8b-part="section:contact">
+@layer sections {
+  #contact { position: relative; isolation: isolate; color: var(--color-1); padding-block: var(--space-2) calc(var(--space-2) + 1rem); }
+  #contact > :not(.contact__sheet) { position: relative; z-index: 1; }
+  #contact .contact__inner { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 3rem 5rem; align-items: start; }
+  #contact .contact__info { display: grid; gap: 1.75rem; }
+  #contact .contact__info > .m-text-4 { max-width: 30rem; color: var(--color-5); }
+  #contact .contact__photo { overflow: hidden; aspect-ratio: 16 / 9; border-radius: var(--radius-2); }
+  #contact .contact__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 28%; }
+  #contact .contact__ways { display: grid; grid-template-columns: minmax(11rem, 14rem) minmax(0, 1fr); gap: 1.5rem; }
+  #contact .contact__ways li { display: grid; gap: 0.375rem; align-content: start; }
+  #contact .contact__ways .m-text-6 { color: var(--color-5); }
+  #contact .contact__ways .m-link { overflow-wrap: break-word; }
+  #contact .contact__support { max-width: 30rem; color: var(--color-5); }
+  #contact .contact__form { display: grid; gap: 1.25rem; padding: clamp(1.5rem, 3.5vw, 2.75rem); border: 0.0625rem solid var(--color-8); border-radius: var(--radius-2); background: var(--color-2); box-shadow: var(--shadow-1); }
+  #contact .contact__form .m-btn { justify-self: start; }
+  #contact .contact__status:empty { display: none; }
+  @media (max-width: 63.99rem) {
+    #contact .contact__inner { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 47.99rem) {
+    #contact .contact__ways { grid-template-columns: 1fr; }
+  }
+}
+</style>
+<style data-8b-part="section:footer">
+@layer sections {
+  #footer { position: relative; isolation: isolate; color: var(--color-1); padding-top: var(--space-2); }
+  #footer > :not(.footer__sheet) { position: relative; z-index: 1; }
+  #footer .footer__inner { background: var(--color-6); }
+  #footer .footer__top { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 3rem; }
+  #footer .footer__pitch { display: grid; gap: 1.5rem; justify-items: start; max-width: 28rem; }
+  #footer .footer__pitch .m-text-4 { color: var(--color-9); }
+  #footer .footer__cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+  #footer .footer__col { display: grid; gap: 0.875rem; align-content: start; }
+  #footer .footer__col ul { display: grid; gap: 0.625rem; }
+  #footer .footer__col a { overflow-wrap: break-word; }
+  #footer .footer__brand { display: flex; align-items: center; flex-wrap: nowrap; gap: clamp(0.55rem, 2vw, 1.5rem); margin-top: clamp(3rem, 7vw, 6rem); overflow: clip; }
+  #footer .footer__logo { flex: none; width: clamp(4.4rem, 18vw, 14.5rem); height: auto; }
+  #footer .footer__word { color: var(--color-brand); font-size: min(22rem, (100vw - 2 * var(--space-1) - clamp(4.4rem, 18vw, 14.5rem) - clamp(0.55rem, 2vw, 1.5rem)) / (var(--len) * 0.58)); line-height: 0.8; white-space: nowrap; }
+  #footer .footer__legal { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; margin-top: clamp(1.5rem, 3vw, 2.5rem); padding-block: 1.5rem 2rem; border-top: 0.0625rem solid var(--color-8); }
+  #footer .footer__legal ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+  @media (max-width: 63.99rem) {
+    #footer .footer__top { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 47.99rem) {
+    #footer .footer__cols { grid-template-columns: 1fr 1fr; }
+    #footer .footer__col:last-child { grid-column: 1 / -1; }
+  }
+}
+</style>
+<style data-8b-part="motion">
+@property --motion-ink { syntax: '<number>'; inherits: false; initial-value: 1; }
+@layer scenes {
+[data-8b-live] { --ease-expo-out: linear(0, 0.1587, 0.2915, 0.403, 0.4969, 0.576, 0.6429, 0.6996, 0.7476, 0.7883, 0.8229, 0.8523, 0.8772, 0.8983, 0.9162, 0.9312, 0.9438, 0.9544, 0.9632, 0.9705, 0.9766, 0.9815, 0.9855, 0.9887, 0.9913, 0.9933, 0.9949, 0.9962, 0.9971, 0.9979, 0.9984, 0.9989, 0.9992, 0.9994, 0.9996, 0.9997, 0.9998, 0.9999, 0.9999, 1, 1); }
+[data-8b-live] [data-8b-motion~="captionIn"] .line__in { animation-name: motion-captionin-line-in-translate; animation-duration: 1s; animation-delay: calc(0s + 0.09s * var(--i)); animation-timing-function: var(--ease-expo-out); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="captionIn"].is-in .line__in { animation-play-state: running; }
+@keyframes motion-captionin-line-in-translate { 0% { translate: 0px 108%; } 100% { translate: 0px 0px; } }
+[data-8b-live] [data-8b-motion~="readAlong"] { view-timeline: --motion-read block; }
+[data-8b-live] [data-8b-motion~="readAlong"] .w { color: color-mix(in srgb, currentColor calc(var(--motion-ink) * 100%), transparent); animation-name: motion-read-along; animation-timeline: --motion-read; animation-timing-function: linear; animation-fill-mode: both; animation-range: cover calc(12vh + (100% - 72vh) * var(--i) * 0.12 / (0.48 + 0.12 * var(--n))) cover calc(12vh + (100% - 72vh) * (var(--i) * 0.12 + 0.6) / (0.48 + 0.12 * var(--n))); }
+@keyframes motion-read-along { 0% { --motion-ink: 0.22; } 100% { --motion-ink: 1; } }
+[data-8b-live] [data-8b-motion~="bandRise"] { --motion-band-side: 4%; animation-name: motion-band-rise; animation-timeline: view(block); animation-range: cover 0% cover 75vh; animation-timing-function: linear; animation-fill-mode: both; }
+@media (max-width: 47.99rem) {
+  [data-8b-live] [data-8b-motion~="bandRise"] { --motion-band-side: 2.5%; }
+}
+@keyframes motion-band-rise { 0% { clip-path: inset(0% var(--motion-band-side) 0% var(--motion-band-side) round round(calc(var(--radius-1) * 2.6), 1px) round(calc(var(--radius-1) * 2.6), 1px) 0px 0px); } 100% { clip-path: inset(0% 0% 0% 0% round var(--radius-1) var(--radius-1) 0px 0px); } }
+}
+</style>
+<style data-8b-part="scene:hero">
+@layer scenes {
+[data-8b-live] #hero { view-timeline: --hero-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #hero .hero__media, [data-8b-live] #hero .hero__copy, [data-8b-live] #hero .hero__talk { animation-timeline: --hero-t1; animation-range: cover calc(100% - 100vh) cover calc(100% - 20vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] #hero .hero__media { animation-name: hero-div-hero-media-scale; }
+@keyframes hero-div-hero-media-scale { 0% { scale: 1; } 100% { scale: 1.1; } }
+@keyframes hero-div-hero-copy-translate-d { 0% { translate: 0px 0px; } 100% { translate: 0px -26%; } }
+@keyframes hero-div-hero-copy-translate-m { 0% { translate: 0px 0px; } 100% { translate: 0px -16%; } }
+@keyframes hero-div-hero-talk-translate-d { 0% { translate: 0px 0px; } 100% { translate: 0px -14%; } }
+@keyframes hero-div-hero-talk-translate-m { 0% { translate: 0px 0px; } 100% { translate: 0px -10%; } }
+@media (min-width: 48rem) {
+  [data-8b-live] #hero .hero__media { transform-origin: 100% 30%; }
+  [data-8b-live] #hero .hero__copy { animation-name: hero-div-hero-copy-translate-d; }
+  [data-8b-live] #hero .hero__talk { animation-name: hero-div-hero-talk-translate-d; }
+}
+@media (max-width: 47.99rem) {
+  [data-8b-live] #hero .hero__media { animation-name: hero-div-hero-media-scale; transform-origin: 62% 30%; }
+  [data-8b-live] #hero .hero__copy { animation-name: hero-div-hero-copy-translate-m; }
+  [data-8b-live] #hero .hero__talk { animation-name: hero-div-hero-talk-translate-m; }
+}
+}
+</style>
+<style data-8b-part="scene:listen">
+@property --listen-p { syntax: '<number>'; inherits: true; initial-value: 0; }
+@layer scenes {
+[data-8b-live] #listen { view-timeline: --listen-t1 block; view-timeline-inset: 0; }
+/* The stage: a tall hold with a sticky screen; --listen-p runs 0 → 1 while the stage is stuck (hold top at the top to its bottom at the bottom). */
+[data-8b-live] #listen .listen__hold { height: 250vh; view-timeline: --listen-hold block; view-timeline-inset: 0; animation-name: listen-p; animation-timeline: --listen-hold; animation-range: cover 100vh cover calc(100% - 100vh); animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #listen .listen__stage { position: sticky; top: 0; display: flex; flex-direction: column; justify-content: center; height: 100vh; padding-block: 5.5rem 2rem; }
+@keyframes listen-p { 0% { --listen-p: 0; } 100% { --listen-p: 1; } }
+/* Entry: the sheet widens and the heading arrives, from the section's top at the bottom of the view to 20%. */
+[data-8b-live] #listen .listen__sheet, [data-8b-live] #listen-title { animation-timeline: --listen-t1; animation-range: cover 0% cover 80vh; animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes listen-div-listen-sheet-clippath-d { 0% { clip-path: inset(0% 4% round 146px 146px 0px 0px); } 99.998% { clip-path: inset(0% 0.0008% round 56.018px 56.018px 0px 0px); } 100% { clip-path: inset(0% round 56px 56px 0px 0px); } }
+@keyframes listen-div-listen-sheet-clippath-m { 0% { clip-path: inset(0% 2.5% round 146px 146px 0px 0px); } 99.998% { clip-path: inset(0% 0.0005% round 56.018px 56.018px 0px 0px); } 100% { clip-path: inset(0% round 56px 56px 0px 0px); } }
+@keyframes listen-listen-title-translate-d { 0% { translate: 0px 22vh; } 100% { translate: 0px 0px; } }
+@keyframes listen-listen-title-translate-m { 0% { translate: 22vw 0px; } 100% { translate: 0px 0px; } }
+/* Join: the panels slide together while the hold rises into the view. */
+[data-8b-live] #listen .listen__panel--voice, [data-8b-live] #listen .listen__panel--read { animation-timeline: --listen-hold; animation-range: cover 0% cover 100vh; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #listen .listen__panel--voice { --listen-join: -8vw; }
+[data-8b-live] #listen .listen__panel--read { --listen-join: 8vw; }
+@keyframes listen-join { 0% { translate: var(--listen-join) 0px; } 100% { translate: 0px 0px; } }
+/* Crossing: row i and its bar copy move together from the measured shift (--listen-dx / --listen-dy, the scene script) to rest, at 0.8 i of a timeline of 0.8 (n − 1) + 1.35. */
+[data-8b-live] #listen .listen__track > .listen__row { animation-name: listen-cross; animation-timeline: --listen-hold; animation-timing-function: linear(0, 0.0013, 0.005, 0.0112, 0.02, 0.0313, 0.045, 0.0612, 0.08, 0.1013, 0.125, 0.1512, 0.18, 0.2112, 0.245, 0.2813, 0.32, 0.3613, 0.405, 0.4512, 0.5, 0.5487, 0.595, 0.6388, 0.68, 0.7188, 0.755, 0.7887, 0.82, 0.8488, 0.875, 0.8988, 0.92, 0.9387, 0.955, 0.9688, 0.98, 0.9888, 0.995, 0.9988, 1); animation-fill-mode: both; animation-range: cover calc(100vh + (100% - 200vh) * 0.8 * var(--i) / (0.55 + 0.8 * var(--n))) cover calc(100vh + (100% - 200vh) * (0.8 * var(--i) + 1) / (0.55 + 0.8 * var(--n))); }
+@keyframes listen-cross { 0% { translate: var(--listen-dx, 0px) var(--listen-dy, 0px); } 100% { translate: 0px 0px; } }
+/* The voice waveform swells with the crossing: bar k scales to 1 − sin(πp) · 0.7 · (1 − |sin(0.45k + 18p)|). */
+[data-8b-live] #listen .listen__wave > i { scale: 1 calc(1 - sin(var(--listen-p) * pi) * 0.7 * (1 - max(sin(var(--listen-k, 0) * 0.45 + var(--listen-p) * 18), -1 * sin(var(--listen-k, 0) * 0.45 + var(--listen-p) * 18)))); }
+@media (min-width: 48rem) {
+  [data-8b-live] #listen .listen__sheet { animation-name: listen-div-listen-sheet-clippath-d; }
+  [data-8b-live] #listen-title { animation-name: listen-listen-title-translate-d; }
+  [data-8b-live] #listen .listen__panel--voice, [data-8b-live] #listen .listen__panel--read { animation-name: listen-join; }
+}
+@media (max-width: 47.99rem) {
+  [data-8b-live] #listen .listen__sheet { animation-name: listen-div-listen-sheet-clippath-m; }
+  [data-8b-live] #listen-title { animation-name: listen-listen-title-translate-m; }
+  [data-8b-live] #listen .listen__panel--voice, [data-8b-live] #listen .listen__panel--read { animation-name: listen-join; }
+  [data-8b-live] #listen .listen__panel--voice { --listen-join: -7vw; }
+  [data-8b-live] #listen .listen__panel--read { --listen-join: 7vw; }
+}
+}
+</style>
+<style data-8b-part="scene:calls">
+@layer scenes {
+/* One timeline of 5.2 across the list: from the first item's top at the reading line (58% of the view, phones 52%) to the last item's bottom there.
+   The scene script measures the first item's offset in the list (--calls-top) and that distance (--calls-span); time t sits at
+   cover calc(100vh - line + top + span · t / 5.2) of the list's view timeline. */
+[data-8b-live] #calls { timeline-scope: --calls-list; view-timeline: --calls-t1 block; view-timeline-inset: 0; --calls-line: 58vh; }
+[data-8b-live] #calls .calls__list { view-timeline: --calls-list block; view-timeline-inset: 0; }
+/* Item i lights from 0.32 at i − 0.1, dims at i + 0.9, and all light again at 4.9. */
+[data-8b-live] #calls .calls__list > li { animation-name: calls-item-in, calls-item-out, calls-item-lit; animation-timeline: --calls-list; animation-timing-function: linear; animation-fill-mode: both, forwards, forwards; animation-range:
+  cover calc(100vh - var(--calls-line) + var(--calls-top, 0px) + var(--calls-span, 0px) * (var(--i) - 0.1) / 5.2) cover calc(100vh - var(--calls-line) + var(--calls-top, 0px) + var(--calls-span, 0px) * (var(--i) + 0.15) / 5.2),
+  cover calc(100vh - var(--calls-line) + var(--calls-top, 0px) + var(--calls-span, 0px) * (var(--i) + 0.9) / 5.2) cover calc(100vh - var(--calls-line) + var(--calls-top, 0px) + var(--calls-span, 0px) * (var(--i) + 1.15) / 5.2),
+  cover calc(100vh - var(--calls-line) + var(--calls-top, 0px) + var(--calls-span, 0px) * 4.9 / 5.2) cover calc(100vh - var(--calls-line) + var(--calls-top, 0px) + var(--calls-span, 0px)); }
+[data-8b-live] #calls .calls__list > li:first-child { animation-name: none, calls-item-out, calls-item-lit; }
+[data-8b-live] #calls .calls__list > li:last-child { animation-name: calls-item-in, none, none; }
+@keyframes calls-item-in { 0% { opacity: 0.32; } 100% { opacity: 1; } }
+@keyframes calls-item-out { 0% { opacity: 1; } 100% { opacity: 0.32; } }
+@keyframes calls-item-lit { 0% { opacity: 0.32; } 100% { opacity: 1; } }
+/* Each pair of cards emerges with the scroll; the next pair replaces the previous one in the same place. */
+[data-8b-live] #calls .phone [data-step] { animation-name: calls-step; animation-timeline: --calls-list; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform-origin: 50% 100%; animation-range: cover calc(100vh - var(--calls-line) + var(--calls-top, 0px) + var(--calls-span, 0px) * var(--calls-at) / 5.2) cover calc(100vh - var(--calls-line) + var(--calls-top, 0px) + var(--calls-span, 0px) * (var(--calls-at) + 0.38) / 5.2); }
+[data-8b-live] #calls .phone [data-step="1"] { --calls-at: 0; }
+[data-8b-live] #calls .phone [data-step="2"] { --calls-at: 0.42; }
+[data-8b-live] #calls .phone [data-step="3"] { --calls-at: 1.78; }
+[data-8b-live] #calls .phone [data-step="4"] { --calls-at: 2.2; }
+[data-8b-live] #calls .phone [data-step="5"] { --calls-at: 3.52; }
+[data-8b-live] #calls .phone [data-step="6"] { --calls-at: 3.94; }
+@keyframes calls-step { 0% { opacity: 0; translate: 0px 18px; scale: 0.92; } 100% { opacity: 1; translate: 0px 0px; scale: 1; } }
+/* Exit: the phone shrinks, tilts and rises from the section's bottom at the bottom of the view to 30%. */
+[data-8b-live] #calls .calls__device { --calls-rise: -12vh; animation-name: calls-device-exit; animation-timeline: --calls-t1; animation-range: cover calc(100% - 100vh) cover calc(100% - 30vh); animation-timing-function: linear; animation-fill-mode: both; }
+@keyframes calls-device-exit { 0% { translate: 0px 0px; rotate: 0deg; scale: 1; } 100% { translate: 0px var(--calls-rise); rotate: -7deg; scale: 0.8; } }
+@media (max-width: 47.99rem) {
+  [data-8b-live] #calls { --calls-line: 52vh; }
+  [data-8b-live] #calls .calls__device { --calls-rise: -8vh; }
+}
+}
+</style>
+<style data-8b-part="scene:tune">
+@layer scenes {
+[data-8b-live] #tune { view-timeline: --tune-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #tune .tune__stage, [data-8b-live] #tune .tune__line, [data-8b-live] #tune .tune__slider > .tune__fill, [data-8b-live] #tune .tune__slider > .tune__thumb, [data-8b-live] #tune .tune__pill { animation-timeline: --tune-t1; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+/* The re-set (top at 30% of the view to top at −45%, a timeline of 2.25): weight 300 → 800 → 600 and size up, the card flips dark at 1.05, sliders and the contrast pill move in step. */
+[data-8b-live] #tune .tune__stage { animation-name: tune-div-tune-stage-backgroundcolor, tune-div-tune-stage-color; animation-range: cover 105vh cover 115vh, cover 105vh cover 115vh; }
+[data-8b-live] #tune .tune__line { animation-name: tune-span-tune-line-fontvariationsettings, tune-span-tune-line-scale; animation-range: cover 70vh cover 145vh, cover 70vh cover 103.3333vh; }
+[data-8b-live] #tune [data-ctl="size"] > .tune__fill { animation-name: tune-span-tune-fill-scale; animation-range: cover 70vh cover 103.3333vh; }
+[data-8b-live] #tune [data-ctl="size"] > .tune__thumb { animation-name: tune-size-thumb; animation-range: cover 70vh cover 103.3333vh; }
+[data-8b-live] #tune [data-ctl="weight"] > .tune__fill { animation-name: tune-span-tune-fill-scale-2; animation-range: cover 70vh cover 145vh; }
+[data-8b-live] #tune [data-ctl="weight"] > .tune__thumb { animation-name: tune-weight-thumb; animation-range: cover 70vh cover 145vh; }
+[data-8b-live] #tune .tune__pill { animation-name: tune-b-tune-pill-translate; animation-range: cover 105vh cover 115vh; }
+@keyframes tune-span-tune-line-fontvariationsettings { 0% { font-variation-settings: "wght" 300; } 44.4444% { font-variation-settings: "wght" 800; } 64.4444% { font-variation-settings: "wght" 800; } 100% { font-variation-settings: "wght" 600; } }
+@keyframes tune-span-tune-line-scale { 0% { scale: 0.8; } 100% { scale: 1; } }
+@keyframes tune-span-tune-fill-scale { 0% { scale: 0.3 1; } 100% { scale: 0.75 1; } }
+@keyframes tune-span-tune-fill-scale-2 { 0% { scale: 0 1; } 44.4444% { scale: 1; } 64.4444% { scale: 1; } 100% { scale: 0.6 1; } }
+/* Thumbs travel in their slider's measured width (--tune-track, the scene script). */
+@keyframes tune-size-thumb { 0% { translate: calc(var(--tune-track, 0px) * -0.45) 0px; } 100% { translate: 0px 0px; } }
+@keyframes tune-weight-thumb { 0% { translate: calc(var(--tune-track, 0px) * -0.6) 0px; } 44.4444% { translate: calc(var(--tune-track, 0px) * 0.4) 0px; } 64.4444% { translate: calc(var(--tune-track, 0px) * 0.4) 0px; } 100% { translate: 0px 0px; } }
+@keyframes tune-div-tune-stage-backgroundcolor { 0% { background-color: var(--color-2); } 100% { background-color: #e8efff; } }
+@keyframes tune-div-tune-stage-color { 0% { color: var(--color-1); } 100% { color: var(--color-1); } }
+@keyframes tune-b-tune-pill-translate { 0% { translate: -100% 0px; } 100% { translate: 0px 0px; } }
+/* Entry, only right after calls (the scene script sets data-handoff with the measured path): from the top of tune at the bottom of the view to 30%,
+   the card appears at the calls phone's screen (--tune-x, --tune-y, scale --tune-s) within the first 0.02 and grows along the path into place. */
+[data-8b-live] #tune[data-handoff] .tune__stage { animation-name: tune-stage-pop, tune-stage-path, tune-stage-grow, tune-stage-show, tune-div-tune-stage-backgroundcolor, tune-div-tune-stage-color; animation-timing-function: linear, linear(0, 0.0013, 0.005, 0.0112, 0.02, 0.0313, 0.045, 0.0612, 0.08, 0.1013, 0.125, 0.1512, 0.18, 0.2112, 0.245, 0.2813, 0.32, 0.3613, 0.405, 0.4512, 0.5, 0.5487, 0.595, 0.6388, 0.68, 0.7188, 0.755, 0.7887, 0.82, 0.8488, 0.875, 0.8988, 0.92, 0.9387, 0.955, 0.9688, 0.98, 0.9888, 0.995, 0.9988, 1), linear(0, 0.0013, 0.005, 0.0112, 0.02, 0.0313, 0.045, 0.0612, 0.08, 0.1013, 0.125, 0.1512, 0.18, 0.2112, 0.245, 0.2813, 0.32, 0.3613, 0.405, 0.4512, 0.5, 0.5487, 0.595, 0.6388, 0.68, 0.7188, 0.755, 0.7887, 0.82, 0.8488, 0.875, 0.8988, 0.92, 0.9387, 0.955, 0.9688, 0.98, 0.9888, 0.995, 0.9988, 1), linear, linear, linear; animation-fill-mode: both, both, forwards, both, both, both; animation-range: cover 0% cover 1.4vh, cover 1.4vh cover 70vh, cover 1.4vh cover 70vh, cover 0% cover 7vh, cover 105vh cover 115vh, cover 105vh cover 115vh; }
+@keyframes tune-stage-pop { 0% { scale: 0; } 100% { scale: var(--tune-s, 1); } }
+@keyframes tune-stage-path { 0% { translate: var(--tune-x, 0px) var(--tune-y, 0px); } 100% { translate: 0px 0px; } }
+@keyframes tune-stage-grow { 0% { scale: var(--tune-s, 1); } 100% { scale: 1; } }
+@keyframes tune-stage-show { 0% { opacity: 0; visibility: hidden; } 100% { opacity: 1; visibility: visible; } }
+/* Benefit cards rise in as each one enters the view. The right card of a pair follows the left. */
+[data-8b-live] #tune .tune__benefit { animation-name: tune-benefit-in; animation-timeline: view(block); animation-range: entry 0% entry 58%; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #tune .tune__benefit:nth-child(even) { animation-range: entry 12% entry 70%; }
+@keyframes tune-benefit-in { 0% { opacity: 0; translate: 0 1.15rem; scale: 0.98; } 100% { opacity: 1; translate: 0 0; scale: 1; } }
+}
+</style>
+<style data-8b-part="scene:voices">
+@layer scenes {
+[data-8b-live] #voices .voices__photo { view-timeline-inset: 0; }
+[data-8b-live] #voices .voices__photo > img { animation-name: voices-div-voices-photo-img-scale; animation-range: cover 0% cover 50%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes voices-ul-voices-col-translate { 0% { translate: 0px 14vh; } 100% { translate: 0px 0px; } }
+@keyframes voices-ul-voices-col-translate-2 { 0% { translate: 0px 42vh; } 100% { translate: 0px 0px; } }
+@keyframes voices-div-voices-photo-img-scale { 0% { scale: 1.2; } 100% { scale: 1; } }
+@keyframes voices-li-m-card-translate { 0% { translate: -28px 6vh; } 100% { translate: 0px 0px; } }
+@keyframes voices-li-m-card-translate-2 { 0% { translate: 28px 16vh; } 100% { translate: 0px 0px; } }
+@media (min-width: 48rem) {
+  [data-8b-live] #voices .voices__cols { view-timeline: --voices-t1 block; view-timeline-inset: 0; }
+  [data-8b-live] #voices .voices__photo { view-timeline: --voices-t2 block; }
+  [data-8b-live] #voices .voices__cols > ul:nth-of-type(-n+2) { animation-timeline: --voices-t1; animation-range: cover 0% cover 82vh; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+  [data-8b-live] #voices .voices__cols > ul:nth-of-type(1) { animation-name: voices-ul-voices-col-translate; }
+  [data-8b-live] #voices .voices__cols > ul:nth-of-type(2) { animation-name: voices-ul-voices-col-translate-2; }
+  [data-8b-live] #voices .voices__photo > img { animation-timeline: --voices-t2; }
+}
+@media (max-width: 47.99rem) {
+  [data-8b-live] #voices .voices__photo { view-timeline: --voices-t1 block; }
+  [data-8b-live] #voices .voices__photo > img { animation-timeline: --voices-t1; }
+  [data-8b-live] #voices .voices__cols > ul:nth-of-type(1) > li { view-timeline: --voices-item block; view-timeline-inset: 0; animation-timeline: --voices-item; animation-range: cover 0% cover 42vh; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+  [data-8b-live] #voices .voices__cols > ul:nth-of-type(1) > li:nth-of-type(2n+1) { animation-name: voices-li-m-card-translate; }
+  [data-8b-live] #voices .voices__cols > ul:nth-of-type(1) > li:nth-of-type(2n+2) { animation-name: voices-li-m-card-translate-2; }
+  [data-8b-live] #voices .voices__cols > ul:nth-of-type(2) > li { view-timeline: --voices-item-2 block; view-timeline-inset: 0; animation-timeline: --voices-item-2; animation-range: cover 0% cover 42vh; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+  [data-8b-live] #voices .voices__cols > ul:nth-of-type(2) > li:nth-of-type(2n+1) { animation-name: voices-li-m-card-translate; }
+  [data-8b-live] #voices .voices__cols > ul:nth-of-type(2) > li:nth-of-type(2n+2) { animation-name: voices-li-m-card-translate-2; }
+}
+}
+</style>
+<style data-8b-part="scene:start">
+@property --start-bar { syntax: '<number>'; inherits: true; initial-value: 0; }
+@layer scenes {
+[data-8b-live] #start .start__window, [data-8b-live] #start .start__window > img { animation-timeline: --start-t1; animation-range: cover 8vh cover 90vh; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #start .start__window { view-timeline: --start-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #start .start__window > img { animation-name: start-div-start-window-img-scale; transform: none; }
+@keyframes start-div-start-window-clippath-d { 0% { clip-path: inset(15% 31% round 84px); } 99.998% { clip-path: inset(0.003% 0.0062% round 28.0112px); } 100% { clip-path: inset(0% round 28px); } }
+@keyframes start-div-start-window-clippath-m { 0% { clip-path: inset(22% 12% round 84px); } 99.998% { clip-path: inset(0.0044% 0.0024% round 28.0112px); } 100% { clip-path: inset(0% round 28px); } }
+@keyframes start-div-start-window-img-scale { 0% { scale: 1.32; } 100% { scale: 1; } }
+@media (min-width: 48rem) {
+  [data-8b-live] #start .start__window { animation-name: start-div-start-window-clippath-d; }
+}
+@media (max-width: 47.99rem) {
+  [data-8b-live] #start .start__window { animation-name: start-div-start-window-clippath-m; }
+}
+/* The heading is transcribed word by word: --start-bar 1 → 0 per word, staggered 0.16 of 0.5, from its top at 96% of the view to its bottom at 64%. */
+[data-8b-live] #start-title { view-timeline: --start-title block; }
+[data-8b-live] #start-title .w { position: relative; display: inline-block; color: color-mix(in srgb, currentColor calc(100% - var(--start-bar) * 100%), transparent); animation-name: start-bar; animation-timeline: --start-title; animation-timing-function: linear; animation-fill-mode: both; animation-range: cover calc(4vh + (100% - 68vh) * var(--i) * 0.16 / (0.34 + 0.16 * var(--n))) cover calc(4vh + (100% - 68vh) * (var(--i) * 0.16 + 0.5) / (0.34 + 0.16 * var(--n))); }
+[data-8b-live] #start-title .w::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 56%; translate: 0 -50%; border-radius: 0.25rem; background: repeating-linear-gradient(90deg, var(--color-4) 0 0.25rem, transparent 0.25rem 0.5rem); opacity: var(--start-bar); scale: 1 var(--start-bar); }
+@keyframes start-bar { 0% { --start-bar: 1; } 100% { --start-bar: 0; } }
+}
+</style>
+<style data-8b-part="scene:footer">
+@layer scenes {
+[data-8b-live] #footer .footer__brand { view-timeline: --footer-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #footer .footer__word, [data-8b-live] #footer .footer__logo { animation-timeline: --footer-t1; animation-timing-function: linear; animation-fill-mode: both; }
+[data-8b-live] #footer .footer__word, [data-8b-live] #footer .footer__logo { animation-name: footer-p-footer-word-translate; animation-range: cover 0% cover calc(76.9231% - 76.9231vh); transform: none; }
+@keyframes footer-p-footer-word-translate { 0% { translate: 0px 70%; } 100% { translate: 0px 0px; } }
+@keyframes footer-path-footer-logo-a-strokedashoffset { 0% { stroke-dashoffset: 1px; } 99.998% { stroke-dashoffset: 0.0002px; } 100% { stroke-dashoffset: 0px; } }
+@keyframes footer-path-footer-logo-a-strokedasharray { 0% { stroke-dasharray: 1px; } 100% { stroke-dasharray: 1px; } }
+}
+</style>
+<script data-8b-part="motion-gate">
+if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.supports('animation-timeline: view()')) document.documentElement.setAttribute('data-8b-live', '');
+</script>
+</head>
+<body class="m-text">
+<a class="skip-link m-text-6" href="#main">Ir para o conteúdo</a>
+
+<!-- navigation: top bar: logo, section links, Get-the-app button; phone menu overlay -->
+<header class="nav on-dark" id="nav" data-8b-section="navigation">
+  <nav class="nav__bar" aria-label="Main">
+    <a class="nav__brand" href="#hero" aria-label="Clina, voltar ao topo">
+      <img class="nav__logo" src="assets/logo-clina-nav.png" width="944" height="346" alt="Clina">
+    </a>
+    <ul class="nav__links m-text-6" data-8b-items=":scope > li">
+      <li><a class="m-link-2" href="#hero">Início</a></li>
+      <li><a class="m-link-2" href="#listen">Como funciona</a></li>
+      <li><a class="m-link-2" href="#tune-title">Planos</a></li>
+      <li><a class="m-link-2" href="#voices">Faça Parte</a></li>
+      <li><a class="m-link-2" href="#contact">Contato</a></li>
+      <li><a class="m-link-2" href="politicas.html">Políticas</a></li>
+    </ul>
+    <div class="nav__cta">
+      <a class="nav__btn nav__btn--login" href="https://app.clinagestao.com.br/login">Login</a>
+      <a class="nav__btn nav__btn--start" href="https://app.clinagestao.com.br/cadastro">Comece Gratuitamente</a>
+    </div>
+    <button class="m-icon-btn nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg></button>
+  </nav>
+  <div class="menu" id="menu" hidden role="dialog" aria-modal="true" aria-label="Menu">
+    <button class="m-icon-btn menu__close" type="button" aria-label="Close menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <ul class="menu__links m-text-5" data-8b-items=":scope > li">
+      <li><a class="m-link-2" href="#hero">Início</a></li>
+      <li><a class="m-link-2" href="#listen">Como funciona</a></li>
+      <li><a class="m-link-2" href="#tune-title">Planos</a></li>
+      <li><a class="m-link-2" href="#voices">Faça Parte</a></li>
+      <li><a class="m-link-2" href="#contact">Contato</a></li>
+      <li><a class="m-link-2" href="politicas.html">Políticas</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+<!-- hero: first screen: headline over a full-bleed photo, lead, proof line, button; caption chips ride curved lines across the photo (animation: scene:hero) -->
+<section class="hero on-dark" id="hero" data-8b-section="hero" aria-labelledby="hero-title">
+  <div class="hero__media">
+    <img src="assets/hero-clinica.jpg" width="1024" height="768" alt="Doutora sorrindo enquanto olha o celular em uma clínica clara, com janela ampla e vista para a cidade" fetchpriority="high" decoding="async">
+  </div>
+  <div class="hero__shade" aria-hidden="true"></div>
+  <div class="hero__talk" aria-hidden="true">
+    <div class="hero__draw">
+      <svg class="hero__lines">
+        <ellipse class="hero__arc hero__arc--a" pathLength="1"/>
+        <ellipse class="hero__arc hero__arc--b" pathLength="1"/>
+        <ellipse class="hero__flow hero__flow--a" pathLength="1"/>
+        <ellipse class="hero__flow hero__flow--b" pathLength="1"/>
+      </svg>
+      <div class="hero__chip hero__chip--1"><p class="m-caption"><span class="m-caption__wave"><i></i><i></i><i></i><i></i></span><span class="m-caption__text">Cris, como está a minha agenda hoje?</span></p></div>
+      <div class="hero__chip hero__chip--2"><p class="m-caption"><span class="m-caption__wave"><i></i><i></i><i></i><i></i></span><span class="m-caption__text">Cris, quanto entrou essa semana?</span></p></div>
+      <div class="hero__chip hero__chip--3"><p class="m-caption-2"><span class="m-caption__wave"><i></i><i></i><i></i><i></i></span><span class="m-caption__text">Cris, marca a Lúcia amanhã às 9hs</span></p></div>
+    </div>
+  </div>
+  <div class="hero__copy l-wrap">
+    <div class="hero__intro">
+      <h1 class="hero__title" id="hero-title"><span class="hero__brand">Clina</span><span class="hero__title-rest">Plataforma de Gestão para Clínicas <span class="hero__title-accent">com Assessora pessoal no WhatsApp<svg class="hero__wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.15 6.4 2.15 11.83c0 1.74.46 3.44 1.33 4.94L2 22l5.38-1.4a10 10 0 0 0 4.66 1.18h.01c5.46 0 9.89-4.4 9.89-9.83C21.94 6.4 17.5 2 12.04 2zm5.76 13.99c-.24.68-1.4 1.25-1.94 1.33-.5.07-1.13.1-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.26-4.79-4.2-4.93-4.39-.14-.19-1.15-1.53-1.15-2.92 0-1.39.73-2.07.99-2.35.26-.28.57-.35.76-.35h.55c.17 0 .41-.07.64.49.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.32-.3.49-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.28.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.29.15.46.12.63-.07.17-.19.73-.85.93-1.14.2-.29.39-.24.66-.14.27.1 1.71.81 2 .96.29.15.49.22.56.34.07.12.07.7-.17 1.38z"/></svg></span></span></h1>
+      <div class="hero__lower">
+        <p class="m-text-4 hero__lead">A Clina reúne a gestão da sua clínica em um só lugar. Você fala com a Cris no WhatsApp e ela executa na sua Clina. Simples! Fácil!</p>
+        <ul class="hero__proof m-text-6" data-8b-items=":scope > li">
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path class="hero__tick" d="M3 8.5l3 3 7-7"/></svg>Assessora Pessoal no WhatsApp</li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path class="hero__tick" d="M3 8.5l3 3 7-7"/></svg>Plataforma de Gestão Completa</li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path class="hero__tick" d="M3 8.5l3 3 7-7"/></svg>Agenda integrada, CRM, Prontuários e muito mais</li>
+        </ul>
+        <div class="hero__actions">
+          <a class="m-btn" href="https://app.clinagestao.com.br/login"><span class="m-btn__label">Login</span></a>
+          <a class="m-link m-text-6" href="https://app.clinagestao.com.br/cadastro">Cadastre-se</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- voice-to-text: two-panel stage: speech on one side, readable captions on the other (demo: They speak / You read) (animation: scene:listen) -->
+<section class="listen" id="listen" data-8b-section="voice-to-text" aria-labelledby="listen-title">
+  <div class="listen__sheet m-band" aria-hidden="true"></div>
+  <div class="listen__head l-wrap">
+    <h2 class="m-text-3 listen__title" id="listen-title">Sua clínica organizada. Sua rotina mais inteligente!</h2>
+    <p class="m-text-4 listen__lead" data-8b-motion="readAlong" data-8b-split="words">A Clina conecta toda a gestão da sua clínica em uma única plataforma. E com a Cris, sua Assessora Pessoal no WhatsApp, você consulta informações da sua plataforma e executa tarefas diretamente pelo WhatsApp, de onde estiver.</p>
+  </div>
+  <ul class="listen__points l-wrap">
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.2"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.2"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.2"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.2"/></svg>
+      <h3>Gestão integrada</h3>
+      <p>Agenda, pacientes, prontuários e financeiro em um só lugar.</p>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5h14a1.5 1.5 0 0 1 1.5 1.5v7A1.5 1.5 0 0 1 19 16.5H9.2L5 19.5v-3H5A1.5 1.5 0 0 1 3.5 15V8A1.5 1.5 0 0 1 5 6.5z"/></svg>
+      <h3>Cris no WhatsApp</h3>
+      <p>Consulte sua clínica e realize tarefas usando linguagem natural.</p>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5h15"/><path d="M7 16.5V11"/><path d="M12 16.5V7.5"/><path d="M17 16.5v-3.5"/></svg>
+      <h3>Mais controle</h3>
+      <p>Acompanhe resultados e tome decisões com informações organizadas.</p>
+    </li>
+  </ul>
+  <div class="listen__hold">
+    <div class="listen__stage l-wrap">
+      <div class="listen__panels">
+        <div class="listen__panel listen__panel--voice">
+          <p class="m-text-6 listen__label">Você manda áudio no WhatsApp</p>
+          <div class="listen__wave" aria-hidden="true"><i style="--h:.32"></i><i style="--h:.5"></i><i style="--h:.74"></i><i style="--h:.58"></i><i style="--h:.9"></i><i style="--h:.66"></i><i style="--h:.42"></i><i style="--h:.3"></i><i style="--h:.54"></i><i style="--h:.82"></i><i style="--h:1"></i><i style="--h:.7"></i><i style="--h:.46"></i><i style="--h:.36"></i><i style="--h:.6"></i><i style="--h:.86"></i><i style="--h:.64"></i><i style="--h:.4"></i><i style="--h:.28"></i><i style="--h:.48"></i><i style="--h:.72"></i><i style="--h:.94"></i><i style="--h:.62"></i><i style="--h:.38"></i><i style="--h:.52"></i><i style="--h:.78"></i><i style="--h:.56"></i><i style="--h:.34"></i></div>
+          <div class="listen__track listen__track--voice" aria-hidden="true"></div>
+        </div>
+        <div class="listen__panel listen__panel--read">
+          <p class="m-text-6 listen__label">A Cris entende e executa</p>
+          <div class="listen__track listen__track--read" data-8b-items=":scope > .listen__row" data-8b-fixed="3">
+            <div class="listen__row"><p class="m-caption"><span class="m-caption__wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="m-caption__text">Cris, qual o faturamento do mês até agora?</span></p></div>
+            <div class="listen__row"><p class="m-caption"><span class="m-caption__wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="m-caption__text">Cris, eu tenho horário vago na Sexta Feira?</span></p></div>
+            <div class="listen__row"><p class="m-caption"><span class="m-caption__wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="m-caption__text">Cris, paguei R$1.800 de aluguel, lança nas despesas fixas</span></p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- calls: feature list beside a sticky phone whose screen builds one step per feature (animation: scene:calls) -->
+<section class="calls on-dark" id="calls" data-8b-section="calls" aria-labelledby="calls-title">
+  <div class="calls__sheet m-band-3" aria-hidden="true" data-8b-motion="bandRise"></div>
+  <div class="calls__inner l-wrap">
+    <div class="calls__grid">
+      <div class="calls__rail">
+        <div class="calls__copy">
+          <h2 class="m-text-3" id="calls-title" data-8b-motion="captionIn" data-8b-split="lines">Veja como é Fácil</h2>
+          <div class="calls__head-copy">
+            <p class="m-text-4 calls__lead">Você não precisa abrir o computador para acompanhar sua clínica. Converse com a Cris pelo WhatsApp, solicite informações e peça para ela executar tarefas diretamente na Clina.</p>
+            <a class="m-btn" href="#start"><span class="m-btn__label">Testar Grátis</span></a>
+          </div>
+        </div>
+        <ul class="calls__list" data-8b-items=":scope > li" data-8b-fixed="5" aria-hidden="true">
+        <li class="calls__item"></li>
+        <li class="calls__item"></li>
+        <li class="calls__item"></li>
+        <li class="calls__item"></li>
+        <li class="calls__item"></li>
+        </ul>
+      </div>
+      <div class="calls__aside">
+        <div class="calls__sticky">
+          <div class="calls__device">
+            <figure class="phone" aria-label="Conversa com a Cris no WhatsApp">
+              <div class="phone__screen">
+                <div class="phone__top">
+                  <img class="phone__avatar" src="assets/cris-assessora.jpg" alt="" width="80" height="80">
+                  <div>
+                    <p class="phone__who">Cris Assessora</p>
+                    <p class="phone__state"><span class="phone__dot" aria-hidden="true"></span>Online</p>
+                  </div>
+                </div>
+                <p class="phone__number">Você</p>
+                <div class="phone__log">
+                  <div class="phone__scene" data-scene="1">
+                    <ol class="phone__thread">
+                      <li class="phone__msg phone__msg--you" data-step="1"><p class="m-caption"><span class="m-caption__wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="m-caption__text">Cris, como está a minha agenda para Quarta feira?</span></p></li>
+                      <li class="phone__msg" data-step="2"><p class="m-caption-2"><span class="m-caption__text">Agenda de Quarta feira, dia 09/12:
+
+🗓️ 09:00 - Ana Caroline - Consulta
+🗓️ 10:30 - Juliana Martins - Botox
+🗓️ 14:00 - Patrícia Alves - Preenchimento
+🗓️ 15:30 - Mariana Ribeiro - Retorno
+
+Tenha um excelente dia! 😊</span></p><p class="phone__note">Cris Assessora</p></li>
+                    </ol>
+                  </div>
+                  <div class="phone__scene" data-scene="2">
+                    <ol class="phone__thread">
+                      <li class="phone__msg phone__msg--you" data-step="3"><p class="m-caption"><span class="m-caption__wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="m-caption__text">Cris, eu tenho horário livre no dia 18?</span></p></li>
+                      <li class="phone__msg" data-step="4"><p class="m-caption-2"><span class="m-caption__text">Encontrei estes horários disponíveis, Dra.:
+
+🕑 10:00
+🕒 15:00
+🕓 16:30
+
+Se quiser que eu marque algo na agenda é só me informar.</span></p><p class="phone__note">Cris Assessora</p></li>
+                    </ol>
+                  </div>
+                  <div class="phone__scene" data-scene="3">
+                    <ol class="phone__thread">
+                      <li class="phone__msg phone__msg--you" data-step="5"><p class="m-caption"><span class="m-caption__wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="m-caption__text">Então agende a Ana para 15hs, retorno de Botox</span></p></li>
+                      <li class="phone__msg" data-step="6"><p class="m-caption-2"><span class="m-caption__text">Agendamento realizado! Ana está na sua agenda do dia 18/12 às 15h, Retorno de Botox ✅</span></p><p class="phone__note">Cris Assessora</p></li>
+                    </ol>
+                  </div>
+                </div>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- caption-styles: clinic plans, with the annual plan highlighted (animation: scene:tune) -->
+<section class="tune" id="tune" data-8b-section="caption-styles" aria-labelledby="tune-title">
+  <div class="tune__sheet m-band-2" aria-hidden="true"></div>
+  <div class="tune__inner l-wrap">
+    <div class="tune__stage">
+      <p class="tune__meta m-text-6"><span><i aria-hidden="true"></i>Clina - Gestão para Clínicas + Assessora</span><span>Inteligente, útil e Prático</span></p>
+      <p class="tune__sample m-text-2"><span class="tune__line" style="--len:22">Sua gestão não precisa</span> <span class="tune__line" style="--len:22">esperar você abrir</span> <span class="tune__line" style="--len:22">o computador.</span></p>
+    </div>
+    <div class="tune__head">
+      <h2 class="m-text-3" id="tune-title" data-8b-motion="captionIn" data-8b-split="lines">Planos</h2>
+      <p class="m-text-4">A assinatura inclui a Plataforma de Gestão da Clina + a Cris Assessora no seu Whatsapp</p>
+    </div>
+    <ul class="tune__benefits">
+      <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 20h8"/></svg><div><p class="tune__benefit-title">Dashboard interativo</p><p class="tune__benefit-text">Visão da clínica em um painel.</p></div></li>
+      <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><div><p class="tune__benefit-title">Painel inteligente</p><p class="tune__benefit-text">Indicadores para acompanhar a gestão.</p></div></li>
+      <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><div><p class="tune__benefit-title">Agenda integrada estilo Google Agenda</p><p class="tune__benefit-text">Agendamentos, retornos e compromissos.</p></div></li>
+      <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19.5 6.2 16A8 8 0 1 1 12 20a8.4 8.4 0 0 1-3.4-.7L5 19.5Z"/></svg><div><p class="tune__benefit-title">Assessora pessoal no WhatsApp que interage com a plataforma</p><p class="tune__benefit-text">A Cris consulta e executa na plataforma.</p></div></li>
+      <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M8 14h3"/></svg><div><p class="tune__benefit-title">Fluxo de caixa automatizado</p><p class="tune__benefit-text">Acompanhamento financeiro da clínica.</p></div></li>
+      <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg><div><p class="tune__benefit-title">Prontuários personalizados</p><p class="tune__benefit-text">Modelos clínicos da sua clínica.</p></div></li>
+      <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><div><p class="tune__benefit-title">Assinatura digital</p><p class="tune__benefit-text">Assine documentos na plataforma.</p></div></li>
+      <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.2-5.5"/><path d="M20 4v5h-5"/></svg><div><p class="tune__benefit-title">Follow-up</p><p class="tune__benefit-text">Acompanhamento e recuperação de pacientes.</p></div></li>
+      <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12.5 9.5 17 19 7"/></svg><div><p class="tune__benefit-title">Menu de confirmação dos pacientes</p><p class="tune__benefit-text">Confirmação de consultas.</p></div></li>
+      <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3.5 19c.6-3 2.6-4.5 5.5-4.5S14 16 14.5 19"/><circle cx="17" cy="9" r="2.2"/><path d="M16 14.6c2 .3 3.4 1.5 4 3.4"/></svg><div><p class="tune__benefit-title">CRM</p><p class="tune__benefit-text">Gestão de leads, pacientes e oportunidades.</p></div></li>
+      <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M5 20c.8-3.4 3.2-5 7-5s6.2 1.6 7 5"/></svg><div><p class="tune__benefit-title">Ficha do paciente inteligente</p><p class="tune__benefit-text">Dados do paciente reunidos na ficha.</p></div></li>
+      <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V8a4 4 0 0 1 8 0v2"/></svg><div><p class="tune__benefit-title">Acesso do administrador com todos os dados financeiros e acesso da equipe diferenciado</p><p class="tune__benefit-text">Financeiro para o administrador. Acesso próprio da equipe.</p></div></li>
+      <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 13a8 8 0 0 1 16 0"/><path d="M4 13v3a2 2 0 0 0 2 2h1v-5H6a2 2 0 0 0-2 2Zm16 0v3a2 2 0 0 1-2 2h-1v-5h1a2 2 0 0 1 2 2Z"/></svg><div><p class="tune__benefit-title">Suporte personalizado com a equipe Clina</p><p class="tune__benefit-text">Atendimento da equipe Clina.</p></div></li>
+    </ul>
+    <ul class="tune__plans">
+      <li class="tune__plan">
+        <h3 class="tune__plan-name">Mensal</h3>
+        <p class="tune__plan-price">R$ 89,90<span>todo mês</span></p>
+        <div class="tune__plan-meta m-text-8">
+          <p>Total: R$ 89,90 todo mês</p>
+          <p>Validade: 1 mês</p>
+        </div>
+        <a class="m-btn" href="https://app.clinagestao.com.br/cadastro"><span class="m-btn__label">Assinar</span></a>
+      </li>
+      <li class="tune__plan">
+        <h3 class="tune__plan-name">Trimestral</h3>
+        <p class="tune__plan-price">R$ 74,90<span>por mês</span></p>
+        <div class="tune__plan-meta m-text-8">
+          <p>Total: R$ 224,70</p>
+          <p>Validade: 3 meses</p>
+        </div>
+        <a class="m-btn" href="https://app.clinagestao.com.br/cadastro"><span class="m-btn__label">Assinar</span></a>
+      </li>
+      <li class="tune__plan tune__plan--featured">
+        <p class="tune__badge">Mais Escolhido</p>
+        <h3 class="tune__plan-name">Anual</h3>
+        <p class="tune__plan-price">R$ 69,90<span>por mês</span></p>
+        <div class="tune__plan-meta m-text-8">
+          <p>Total: R$ 838,80</p>
+          <p>Validade: 1 ano</p>
+        </div>
+        <a class="m-btn" href="https://app.clinagestao.com.br/cadastro"><span class="m-btn__label">Assinar</span></a>
+      </li>
+    </ul>
+    <p class="tune__note m-text-8">Um jeito diferente de organizar e fazer a sua clínica Crescer de fato! Experimente 1 Semana Grátis.</p>
+  </div>
+</section>
+
+<!-- testimonials: expert quote with portrait beside two columns of short reviews (animation: scene:voices) -->
+<section class="voices" id="voices" data-8b-section="testimonials" aria-labelledby="voices-title">
+  <div class="voices__sheet m-band" aria-hidden="true" data-8b-motion="bandRise"></div>
+  <div class="voices__inner l-wrap">
+    <h2 class="m-text-3 voices__title" id="voices-title" data-8b-motion="captionIn" data-8b-split="lines">Cadastre-se e faça parte dos<br>500 Primeiros!</h2>
+    <div class="voices__grid">
+      <figure class="voices__expert">
+        <div class="voices__photo"><img src="assets/lorenna-keren.jpg" width="768" height="1024" alt="Profissional de máscara rosa e luvas azuis realiza um procedimento facial em uma paciente deitada na maca" loading="lazy" decoding="async"></div>
+        <blockquote class="voices__quote m-text-4" data-8b-motion="readAlong" data-8b-split="words"><p>“A plataforma Clina está sendo ótima! Super fácil de mexer, útil e prático. Não vivo mais sem a Cris Assessora, com ela organizo minha agenda com os meus Atendimentos e Mentorias das minhas alunas.”</p></blockquote>
+        <figcaption class="voices__who m-text-6"><span class="voices__badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><p>Dra Lorenna Keren<br><span>Biomédica Esteta</span><br><span>Cirurgiã Dentista</span></p></figcaption>
+      </figure>
+      <div class="voices__cols">
+        <ul class="voices__col" data-8b-items=":scope > li">
+          <li class="m-card"><p class="voices__stars" aria-label="5 de 5 estrelas"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg></p><p class="m-text">O que mais gostei foi ter tudo em um só lugar. Agenda, financeiro, pacientes e ainda uma assessora que responde pelo WhatsApp. É outro nível de organização.</p><p class="m-text-6">Dra. Mariana Costa<span>Cirurgiã-dentista</span></p></li>
+          <li class="m-card"><p class="voices__stars" aria-label="5 de 5 estrelas"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg></p><p class="m-text">A Cris é um diferencial enorme. Não é simplesmente mais uma IA que conversa com você. Ela está conectada à gestão e consegue consultar informações e executar tarefas.</p><p class="m-text-6">Dr. Rafael Mendes<span>Médico</span></p></li>
+          <li class="m-card"><p class="voices__stars" aria-label="5 de 5 estrelas"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg></p><p class="m-text">Eu procurava algo que realmente facilitasse minha administração. A Clina reúne recursos que antes eu precisava controlar separadamente. Pelo valor, vale muito a pena.</p><p class="m-text-6">Dra. Camila Ferreira<span>Biomédica esteta</span></p></li>
+          <li class="m-card"><p class="voices__stars" aria-label="5 de 5 estrelas"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg></p><p class="m-text">Consultar minha agenda pelo WhatsApp e receber as informações organizadas economiza tempo. A Cris torna a gestão muito mais prática.</p><p class="m-text-6">Dra. Juliana Martins<span>Fisioterapeuta</span></p></li>
+        </ul>
+        <ul class="voices__col" data-8b-items=":scope > li">
+          <li class="m-card"><p class="voices__stars" aria-label="5 de 5 estrelas"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg></p><p class="m-text">Já vi muitas ferramentas prometendo inteligência artificial, mas a proposta da Clina é diferente. Não é uma IA para você conversar á toa. Isso eu faço no Chat GPT! A Cris é uma mão na roda! marca minha agenda, meus compromissos, tudo.</p><p class="m-text-6">Dr. Felipe Andrade<span>Cirurgião-dentista</span></p></li>
+          <li class="m-card"><p class="voices__stars" aria-label="5 de 5 estrelas"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg></p><p class="m-text">Gostei muito da organização dos prontuários e da ficha do paciente. É importante ter as informações clínicas e administrativas bem centralizadas.</p><p class="m-text-6">Dra. Beatriz Almeida<span>Enfermeira esteta</span></p></li>
+          <li class="m-card"><p class="voices__stars" aria-label="5 de 5 estrelas"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg></p><p class="m-text">O CRM e o follow-up ajudam a organizar os contatos e acompanhar os pacientes. A Clina vai além de uma agenda: ela ajuda a administrar o negócio.</p><p class="m-text-6">Dra. Renata Oliveira<span>Médica</span></p></li>
+          <li class="m-card"><p class="voices__stars" aria-label="5 de 5 estrelas"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.4l-4.2 2.4 1-4.6L1.3 6l4.7-.5z"/></svg></p><p class="m-text">Uma solução completa, com uma proposta moderna e acessível. Ter uma assessora no WhatsApp conectada aos dados da clínica é algo que realmente chama atenção.</p><p class="m-text-6">Dra. Patrícia Nogueira<span>Biomédica</span></p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- call-to-action: closing call to action over a photo that opens from a small window to the full band (animation: scene:start) -->
+<section class="start on-dark" id="start" data-8b-section="call-to-action" aria-labelledby="start-title">
+  <div class="start__sheet m-band-4" aria-hidden="true"></div>
+  <div class="start__inner l-wrap">
+    <div class="start__window">
+      <img src="assets/profissional-celular.jpg" width="1024" height="682" alt="Profissional sorrindo para o celular na mesa de atendimento, com uma xícara de café, em uma clínica clara" loading="lazy" decoding="async">
+    </div>
+    <div class="start__copy">
+      <h2 class="m-text-3" id="start-title" data-8b-split="words">Gestão de verdade para sua Clínica</h2>
+      <p class="m-text-4">Chega de administrar no improviso. Tenha tecnologia, organização e inteligência para levar sua clínica a um novo patamar.</p>
+      <div class="start__actions">
+        <a class="m-btn" href="#hero"><span class="m-btn__label">Quero Crescer com a Clina</span></a>
+        <a class="m-link m-text-6" href="#contact">Conversar com a Equipe</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- faq: questions and answers (native <details>) -->
+<section class="faq" id="faq" data-8b-section="faq" aria-labelledby="faq-title">
+  <div class="faq__sheet m-band" aria-hidden="true"></div>
+  <div class="faq__inner l-wrap">
+    <div class="faq__head">
+      <h2 class="m-text-3" id="faq-title" data-8b-motion="captionIn" data-8b-split="lines">As principais dúvidas</h2>
+      <p class="m-text-8">Sua dúvida não está aqui? <a class="m-link" href="#contact">Fale com a nossa equipe abaixo.</a></p>
+    </div>
+    <div class="faq__list" data-8b-items=":scope > details">
+      <details class="faq__item"><summary class="m-text-5">O que é a Clina?<span class="faq__icon" aria-hidden="true"></span></summary><p class="m-text">A Clina é uma plataforma de gestão completa para clínicas com uma Assessora Pessoa no seu Whatsapp. A Cris, sua assessora, executa tarefas na sua plataforma de gestão, como agendar pacientes, lançar despesas, etc. Além de trazer os relatórios que você precisar, como Faturamento do mês, pacientes agendadas hoje, horários vagos e muito mais.</p></details>
+      <details class="faq__item"><summary class="m-text-5">O que a assinatura inclui?<span class="faq__icon" aria-hidden="true"></span></summary><p class="m-text">A assinatura inclui a Plataforma de Gestão da Clina e a Cris Assessora no seu WhatsApp.</p></details>
+      <details class="faq__item"><summary class="m-text-5">O que a Cris faz no WhatsApp?<span class="faq__icon" aria-hidden="true"></span></summary><p class="m-text">Você fala com a Cris pelo WhatsApp, consulta informações da clínica e pede para ela executar tarefas na Clina, como ver a agenda, conferir horários livres, marcar atendimentos e lançar despesas.</p></details>
+      <details class="faq__item"><summary class="m-text-5">Preciso abrir o computador para acompanhar a clínica?<span class="faq__icon" aria-hidden="true"></span></summary><p class="m-text">Você não precisa abrir o computador para acompanhar sua clínica. Pelo WhatsApp, a Cris consulta informações e executa tarefas diretamente na Clina.</p></details>
+      <details class="faq__item"><summary class="m-text-5">O que a plataforma reúne?<span class="faq__icon" aria-hidden="true"></span></summary><p class="m-text">Agenda, pacientes, prontuários, financeiro, CRM, dashboard, fluxo de caixa, assinatura digital, follow-up e confirmação de consultas, entre outros recursos da gestão.</p></details>
+      <details class="faq__item"><summary class="m-text-5">A equipe também pode acessar a Clina?<span class="faq__icon" aria-hidden="true"></span></summary><p class="m-text">Sim. O administrador tem acesso aos dados financeiros, e a equipe tem um acesso próprio.</p></details>
+      <details class="faq__item"><summary class="m-text-5">Posso experimentar antes de assinar?<span class="faq__icon" aria-hidden="true"></span></summary><p class="m-text">Sim. Você pode experimentar a Clina por 1 semana grátis. Os planos mensal, trimestral e anual estão na seção de planos.</p></details>
+      <details class="faq__item"><summary class="m-text-5">Como falo com a equipe da Clina?<span class="faq__icon" aria-hidden="true"></span></summary><p class="m-text">Se a sua dúvida não estiver aqui, fale com a nossa equipe na seção de contato, logo abaixo. O suporte é personalizado para ajudar você a aproveitar melhor a Clina.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- contact: support hours, a photo, three ways to reach the team and a contact form (placeholders) -->
+<section class="contact" id="contact" data-8b-section="contact" aria-labelledby="contact-title">
+  <div class="contact__sheet m-band-2" aria-hidden="true" data-8b-motion="bandRise"></div>
+  <div class="contact__inner l-wrap">
+    <div class="contact__info">
+      <h2 class="m-text-3" id="contact-title" data-8b-motion="captionIn" data-8b-split="lines">Por trás da Clina, existe uma equipe pronta para ajudar você a crescer.</h2>
+      <p class="m-text-4">Um projeto criado por pessoas que estão dentro da operação de uma clínica e sabe a realidade do dia a dia. tudo foi criado para te ajudar a creser e facilitar sua vida profissional de forma inteligente</p>
+      <figure class="contact__photo"><img src="assets/equipe-clina.jpg" width="1024" height="682" alt="Equipe da Clina sorrindo em uma selfie no escritório, com camisetas pretas e a logo da Clina" loading="lazy" decoding="async"></figure>
+      <ul class="contact__ways" data-8b-items=":scope > li">
+        <li><p class="m-text-6">WhatsApp</p><a class="m-link m-text-5" href="https://wa.me/5534996332798">(34) 99633-2798</a></li>
+        <li><p class="m-text-6">Email</p><a class="m-link m-text-5" href="mailto:clinagestaoparaclinicas@gmail.com">clinagestaoparaclinicas@<wbr>gmail.com</a></li>
+      </ul>
+      <p class="contact__support m-text-4">Suporte personalizado: Estamos aqui para ajudar você a aproveitar melhor a Clina.</p>
+    </div>
+    <form class="contact__form" id="contact-form" novalidate data-msg-ok="Recebemos sua mensagem. A equipe da Clina vai responder sua demanda em breve no seu WhatsApp. Obrigado!" data-msg-error="Preencha seu nome, um WhatsApp válido e uma mensagem curta." data-msg-fail="Não foi possível enviar agora. Tente de novo em instantes.">
+      <h3 class="m-text-5">Vamos conversar?</h3>
+      <div class="m-field"><label class="m-field__label" for="contact-name">Seu nome</label><input class="m-field__input" id="contact-name" name="name" type="text" autocomplete="name" required></div>
+      <div class="m-field"><label class="m-field__label" for="contact-whatsapp">Seu Whatsapp</label><input class="m-field__input" id="contact-whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required></div>
+      <div class="m-field"><label class="m-field__label" for="contact-message">Conte como podemos ajudar</label><textarea class="m-field__input" id="contact-message" name="message" rows="4" required></textarea></div>
+      <button class="m-btn" type="submit"><span class="m-btn__label">Enviar mensagem</span></button>
+      <p class="contact__status m-text-8" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- footer: tagline, link columns, giant wordmark, copyright with the Design: 8B credit and a legal note (animation: scene:footer) -->
+<footer class="footer on-dark" id="footer" data-8b-section="footer" aria-labelledby="footer-title">
+  <div class="footer__sheet m-band-4" aria-hidden="true"></div>
+  <div class="footer__inner l-wrap">
+    <div class="footer__top">
+      <div class="footer__pitch">
+        <h2 class="m-text-5" id="footer-title">Plataforma de gestão para clínicas + Assessora no seu WhatsApp.</h2>
+        <p class="m-text-4">Tecnologia e inteligência para organizar sua operação dentro de uma clínica. De forma Simples, Fácil e Prática.</p>
+      </div>
+      <div class="footer__cols m-text-6" data-8b-items=":scope > .footer__col">
+        <div class="footer__col"><ul><li><a class="m-link-2" href="#hero">Início</a></li><li><a class="m-link-2" href="#listen">Como funciona</a></li><li><a class="m-link-2" href="#tune-title">Planos</a></li><li><a class="m-link-2" href="#voices">Faça Parte</a></li></ul></div>
+        <div class="footer__col"><ul><li><a class="m-link-2" href="#contact">Contato</a></li><li><a class="m-link-2" href="politicas.html">Políticas</a></li><li><a class="m-link-2" href="https://app.clinagestao.com.br/login">Login</a></li></ul></div>
+        <div class="footer__col"><ul><li><a class="m-link-2" href="https://wa.me/5534998335489">Whatsapp: 34998335489</a></li><li><a class="m-link-2" href="https://www.instagram.com/clina.gestao/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a class="m-link-2" href="https://www.facebook.com/profile.php?id=61597787764784" target="_blank" rel="noopener noreferrer">Facebook</a></li><li><a class="m-link-2" href="mailto:clinagestaoparaclinicas@gmail.com">Email: clinagestaoparaclinicas@<wbr>gmail.com</a></li></ul></div>
+      </div>
+    </div>
+    <div class="footer__brand">
+      <img class="footer__logo" src="assets/logo-clina-barras.png" width="598" height="598" alt="">
+      <p class="footer__word m-text-2" style="--len:5">Clina</p>
+    </div>
+    <div class="footer__legal m-text-7">
+      <p>© 2026 Clina - Gestão para Clínicas + Assessora.</p>
+      <ul data-8b-items=":scope > li"><li><a class="m-link" href="politicas.html">Políticas</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<script data-8b-part="section-script:nav">
+(() => {
+  const root = document.getElementById('nav');
+  if (!root) return;
+  const bar = root.querySelector('.nav__bar');
+  const toggle = root.querySelector('.nav__toggle');
+  const menu = root.querySelector('.menu');
+  const close = root.querySelector('.menu__close');
+  window.measureNav = () => {
+    document.documentElement.style.setProperty('--page-nav-h', `${Math.ceil(bar.getBoundingClientRect().bottom + 12)}px`);
+  };
+  window.measureNav();
+  addEventListener('resize', window.measureNav);
+  if (!toggle || !menu || !close) return;
+  const open = () => {
+    menu.hidden = false;
+    toggle.setAttribute('aria-expanded', 'true');
+    window.motionKit?.wheel?.stop();
+    close.focus();
+  };
+  const shut = (focusToggle = true) => {
+    menu.hidden = true;
+    toggle.setAttribute('aria-expanded', 'false');
+    window.motionKit?.wheel?.start();
+    if (focusToggle) toggle.focus();
+  };
+  toggle.addEventListener('click', open);
+  close.addEventListener('click', () => shut());
+  menu.addEventListener('click', event => { if (event.target.closest('a')) shut(false); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape' && !menu.hidden) shut(); });
+})();
+</script>
+<script data-8b-part="section-script:hero">
+(() => {
+  const hero = document.getElementById('hero');
+  if (!hero || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(([entry]) => hero.classList.toggle('is-paused', !entry.isIntersecting)).observe(hero);
+})();
+</script>
+<script data-8b-part="section-script:contact">
+(() => {
+  const form = document.getElementById('contact-form');
+  if (!form) return;
+  const status = form.querySelector('.contact__status');
+  const submit = form.querySelector('button[type="submit"]');
+  const endpoint = 'https://script.google.com/macros/s/AKfycbx3cTpuqtQiTMJPNsGTDEi4pjQbZBB0bj6tYATm-lOPcxY65HrzyktCVBfEnYl6RNAYSg/exec';
+  form.elements.whatsapp.addEventListener('input', () => form.elements.whatsapp.setCustomValidity(''));
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const whatsapp = form.elements.whatsapp;
+    const digits = whatsapp.value.replace(/\D/g, '');
+    whatsapp.setCustomValidity(digits.length >= 10 && digits.length <= 13 ? '' : 'whatsapp');
+    if (!form.checkValidity()) {
+      status.textContent = form.dataset.msgError;
+      form.querySelector(':invalid')?.focus();
+      return;
+    }
+    submit.disabled = true;
+    status.textContent = 'Enviando…';
+    try {
+      const response = await fetch(endpoint, {
+        method: 'POST',
+        body: new URLSearchParams(new FormData(form))
+      });
+      const result = await response.json();
+      if (!result.ok) throw new Error('send');
+      form.reset();
+      status.textContent = form.dataset.msgOk;
+    } catch (error) {
+      status.textContent = form.dataset.msgFail;
+    } finally {
+      submit.disabled = false;
+    }
+  });
+})();
+</script>
+<script data-8b-part="motion-kit">
+(() => {
+const live = document.documentElement.hasAttribute('data-8b-live');
+const measures = new Set();
+let queued = false;
+const run = fn => { try { fn(); } catch (error) { console.error('[motion-kit] measure failed', error); } };
+const remeasure = () => {
+if (queued) return;
+queued = true;
+requestAnimationFrame(() => { queued = false; measures.forEach(run); realign(); });
+};
+const realign = () => document.getAnimations().forEach(animation => {
+if (animation.timeline && animation.timeline !== document.timeline && animation.playState === 'running') { animation.pause(); animation.play(); }
+});
+window.motionKit = {
+live,
+box(element) {
+if (!(element instanceof HTMLElement)) { const r = element.getBoundingClientRect(); return { x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height }; }
+let x = 0, y = 0, node = element;
+while (node) { x += node.offsetLeft; y += node.offsetTop; node = node.offsetParent; }
+return { x, y, w: element.offsetWidth, h: element.offsetHeight };
+},
+set(element, vars) { for (const [name, value] of Object.entries(vars)) element.style.setProperty(name, String(value)); },
+measure(fn) { if (!live) return; measures.add(fn); run(fn); },
+scene(id, fn) {
+if (!live) return;
+try { fn(); } catch (error) {
+console.error(`[motion-kit] scene ${id} failed; its section stays static`, error);
+document.querySelector(`style[data-8b-part="scene:${id}"]`)?.setAttribute('media', 'not all');
+}
+}
+};
+if (!live) { window.motionReady = Promise.resolve(); return; }
+const number = () => document.querySelectorAll('[data-8b-items]').forEach(group => {
+let items;
+try { items = [...group.querySelectorAll(group.getAttribute('data-8b-items'))]; } catch { return; }
+items.forEach((item, index) => { item.style.setProperty('--i', index); item.style.setProperty('--n', items.length); });
+});
+number();
+measures.add(number);
+requestAnimationFrame(realign);
+new ResizeObserver(remeasure).observe(document.body);
+document.fonts?.ready.then(remeasure);
+addEventListener('load', remeasure);
+window.motionReady = (document.fonts?.ready ?? Promise.resolve()).then(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
+})();
+(() => {
+const kit = window.motionKit;
+if (!kit.live || !matchMedia('(pointer: fine)').matches) return;
+let target = scrollY, current = scrollY, last = 0, running = false, paused = false;
+const inner = (node, dy) => {
+for (; node && node !== document.body && node !== document.documentElement; node = node.parentElement) {
+if (!/(auto|scroll)/.test(getComputedStyle(node).overflowY) || node.scrollHeight <= node.clientHeight) continue;
+if (dy > 0 ? node.scrollTop + node.clientHeight < node.scrollHeight - 1 : node.scrollTop > 0) return true;
+}
+return false;
+};
+const step = now => {
+current += (target - current) * (1 - Math.exp(-5.3 * Math.min(0.05, (now - last) / 1000)));
+last = now;
+if (Math.abs(target - current) < 0.5) current = target;
+scrollTo({ top: current, behavior: 'instant' });
+if (current !== target) requestAnimationFrame(step); else running = false;
+};
+addEventListener('wheel', event => {
+if (paused || event.ctrlKey || Math.abs(event.deltaX) > Math.abs(event.deltaY) || inner(event.target, event.deltaY)) return;
+event.preventDefault();
+if (!running) target = current = scrollY;
+const unit = event.deltaMode === 1 ? 40 : event.deltaMode === 2 ? innerHeight : 1;
+target = Math.max(0, Math.min(document.documentElement.scrollHeight - innerHeight, target + event.deltaY * unit * 0.95));
+if (!running) { running = true; last = performance.now(); requestAnimationFrame(step); }
+}, { passive: false });
+kit.wheel = { stop() { paused = true; }, start() { paused = false; } };
+})();
+(() => {
+const kit = window.motionKit;
+if (!kit.live) return;
+const at = element => {
+const own = /^(\d{1,3}(?:\.\d+)?)%$/.exec((element.getAttribute('data-8b-enter') || '').trim());
+return own && +own[1] <= 100 ? own[1] / 100 : 0.88;
+};
+let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element) }));
+let queued = false;
+const check = () => {
+queued = false;
+pending = pending.filter(item => {
+if (item.y > scrollY + innerHeight * item.at) return true;
+item.element.classList.add('is-in');
+return false;
+});
+};
+const queue = () => { if (!queued) { queued = true; requestAnimationFrame(check); } };
+kit.measure(() => { pending.forEach(item => { item.y = kit.box(item.element).y; }); queue(); });
+addEventListener('scroll', queue, { passive: true });
+})();
+(() => {
+const kit = window.motionKit;
+if (!kit.live) return;
+const sheet = new CSSStyleSheet();
+sheet.replaceSync('.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}.line:not(:last-child){margin-bottom:0}.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet];
+const sources = new WeakMap(), widths = new WeakMap();
+const graphemes = typeof Intl.Segmenter === 'function'
+? text => [...new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(text)].map(part => part.segment)
+: text => [...text];
+const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
+const split = element => {
+const mode = element.getAttribute('data-8b-split');
+if (sources.has(element)) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
+const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
+while (walker.nextNode()) texts.push(walker.currentNode);
+let index = 0;
+for (const node of texts) {
+const fragment = document.createDocumentFragment();
+for (const piece of node.data.split(/(\s+)/)) {
+if (!piece) continue;
+if (/^\s+$/.test(piece)) { fragment.append(piece); continue; }
+const word = span('w');
+if (mode === 'chars') {
+word.setAttribute('aria-hidden', 'true');
+for (const character of graphemes(piece)) { const c = span('c', character); c.style.setProperty('--i', index++); word.append(c); }
+} else {
+word.textContent = piece;
+if (mode === 'words') word.style.setProperty('--i', index++);
+}
+fragment.append(word);
+}
+node.replaceWith(fragment);
+}
+if (mode === 'chars') element.append(span('kit-sr', element.textContent.replace(/\s+/g, ' ').trim()));
+if (mode === 'lines') {
+const lines = [];
+let top = null;
+for (const child of [...element.childNodes]) {
+const probe = child.nodeType === 1 ? child : null;
+const at = probe ? probe.getBoundingClientRect().top : top;
+if (probe && (top === null || Math.abs(at - top) > 2)) { lines.push([]); top = at; }
+if (!lines.length) lines.push([]);
+lines.at(-1).push(child);
+}
+lines.forEach((nodes, i) => {
+const line = span('line'), inner = span('line__in');
+line.style.setProperty('--i', i);
+nodes[0].before(line);
+inner.append(...nodes);
+line.append(inner);
+});
+index = lines.length;
+widths.set(element, element.clientWidth);
+}
+element.style.setProperty('--n', index);
+};
+const pending = [];
+let busy = false;
+const drain = () => {
+if (busy) return;
+const element = pending.shift();
+if (!element) return;
+busy = true;
+setTimeout(() => { try { split(element); } catch (error) { console.error('[motion-kit] split failed', error); } busy = false; drain(); }, 0);
+};
+const near = new IntersectionObserver(entries => entries.forEach(entry => {
+if (!entry.isIntersecting) return;
+near.unobserve(entry.target);
+pending.push(entry.target);
+drain();
+}), { rootMargin: '100% 0px 100% 0px' });
+(document.fonts?.ready ?? Promise.resolve()).then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
+kit.measure(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => {
+if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); }
+}));
+})();
+(() => {
+if (!window.motionKit.live) return;
+const sheet = new CSSStyleSheet();
+sheet.replaceSync('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet];
+const watch = new IntersectionObserver(entries => entries.forEach(entry => entry.target.toggleAttribute('data-8b-off', !entry.isIntersecting)));
+const watched = new WeakSet();
+const scan = () => document.getAnimations().forEach(animation => {
+const element = animation.effect?.target;
+if (!element || watched.has(element) || animation.effect.getTiming().iterations !== Infinity || animation.timeline !== document.timeline) return;
+watched.add(element);
+watch.observe(element);
+});
+scan();
+addEventListener('load', scan);
+document.addEventListener('animationstart', scan, true);
+})();
+</script>
+<script data-8b-part="scene-script:listen">
+motionKit.scene('listen', () => {
+  const root = document.getElementById('listen');
+  const voice = root.querySelector('.listen__panel--voice');
+  const read = root.querySelector('.listen__panel--read');
+  const voiceTrack = root.querySelector('.listen__track--voice');
+  const rows = [...root.querySelectorAll('.listen__track--read > .listen__row')];
+  const wide = matchMedia('(min-width: 48rem)');
+  const pairs = rows.map((row, index) => {
+    const clone = row.cloneNode(true);
+    clone.classList.add('listen__row--voice');
+    const text = clone.querySelector('.m-caption__text');
+    const words = text.textContent.trim().split(/\s+/);
+    text.textContent = '';
+    words.forEach((word, i) => {
+      const span = document.createElement('span');
+      span.className = 'listen__word';
+      span.style.setProperty('--h', (0.45 + 0.55 * Math.abs(Math.sin(i * 1.7 + word.length))).toFixed(2));
+      span.textContent = word;
+      text.append(span, i < words.length - 1 ? ' ' : '');
+    });
+    motionKit.set(clone, { '--i': index, '--n': rows.length });
+    voiceTrack.append(clone);
+    return [row, clone];
+  });
+  root.querySelectorAll('.listen__wave > i').forEach((bar, index) => motionKit.set(bar, { '--listen-k': index }));
+  motionKit.measure(() => pairs.forEach(([row, clone]) => {
+    const shift = wide.matches
+      ? { '--listen-dx': `${-(row.offsetLeft - read.offsetWidth + row.offsetWidth + 32)}px`, '--listen-dy': '0px' }
+      : { '--listen-dx': '0px', '--listen-dy': `${voice.offsetHeight}px` };
+    motionKit.set(row, shift);
+    motionKit.set(clone, shift);
+  }));
+});
+</script>
+<script data-8b-part="scene-script:calls">
+motionKit.scene('calls', () => {
+  const root = document.getElementById('calls');
+  const list = root.querySelector('.calls__list');
+  const items = [...list.children];
+  const first = items[0], last = items[items.length - 1];
+  motionKit.measure(() => {
+    const at = motionKit.box(list), top = motionKit.box(first), end = motionKit.box(last);
+    motionKit.set(root, { '--calls-top': `${top.y - at.y}px`, '--calls-span': `${end.y + end.h - top.y}px` });
+  });
+  const scenes = [...root.querySelectorAll('.phone__scene')];
+  const updateChat = () => {
+    const line = innerHeight * (matchMedia('(max-width: 47.99rem)').matches ? 0.52 : 0.58);
+    const start = first.getBoundingClientRect().top;
+    const span = Math.max(1, last.getBoundingClientRect().bottom - start);
+    const progress = Math.min(1, Math.max(0, (line - start) / span));
+    const listBox = list.getBoundingClientRect();
+    if (listBox.bottom > 0) {
+      const t = progress * 5.2;
+      const inSection = listBox.top < innerHeight;
+      const scene = !inSection ? 0 : t < 1.7 ? 1 : t < 3.45 ? 2 : 3;
+      scenes.forEach(item => item.classList.toggle('is-on', Number(item.dataset.scene) === scene));
+    }
+  };
+  addEventListener('scroll', updateChat, { passive: true });
+  motionKit.measure(updateChat);
+});
+</script>
+<script data-8b-part="scene-script:tune">
+motionKit.scene('tune', () => {
+  const root = document.getElementById('tune');
+  const stage = root.querySelector('.tune__stage');
+  const thumbs = [...root.querySelectorAll('.tune__slider > .tune__thumb')];
+  const offset = (element, stop) => {
+    let x = 0, y = 0;
+    for (let node = element; node && node !== stop; node = node.offsetParent) { x += node.offsetLeft; y += node.offsetTop; }
+    return { x, y };
+  };
+  const order = [...document.querySelectorAll('[data-8b-section]')].filter(section => section.getAttribute('data-8b-section') !== 'navigation');
+  const calls = order[order.indexOf(root) - 1]?.id === 'calls' ? order[order.indexOf(root) - 1] : null;
+  const aside = calls?.querySelector('.calls__aside');
+  const sticky = calls?.querySelector('.calls__sticky');
+  const screen = calls?.querySelector('.phone__screen');
+  const handoff = aside && sticky && screen;
+  motionKit.measure(() => {
+    thumbs.forEach(thumb => motionKit.set(thumb, { '--tune-track': `${thumb.parentElement.offsetWidth}px` }));
+    if (!handoff) return;
+    const startScroll = offset(root).y - innerHeight;
+    const asideAt = offset(aside);
+    const style = getComputedStyle(sticky);
+    const released = asideAt.y + aside.offsetHeight - sticky.offsetHeight - startScroll;
+    const fromBottom = style.top === 'auto' && style.bottom !== 'auto';
+    const stickyY = fromBottom
+      ? Math.min(released, innerHeight - (parseFloat(style.bottom) || 0) - sticky.offsetHeight)
+      : Math.min(Math.max(asideAt.y - startScroll, parseFloat(style.top) || 0), released);
+    const inner = offset(screen, sticky);
+    const stageAt = offset(stage);
+    motionKit.set(stage, {
+      '--tune-x': `${asideAt.x + inner.x + screen.offsetWidth / 2 - (stageAt.x + stage.offsetWidth / 2)}px`,
+      '--tune-y': `${stickyY + inner.y + screen.offsetHeight / 2 - (stageAt.y - startScroll + stage.offsetHeight / 2)}px`,
+      '--tune-s': innerWidth < 768 ? 0.12 : Math.max(0.16, screen.offsetWidth / stage.offsetWidth)
+    });
+  });
+  if (handoff) root.setAttribute('data-handoff', '');
+});
+</script>
+</body>
+</html>

@@ -629,10 +629,14 @@
   [data-8b-live] #listen .listen__panel--voice, [data-8b-live] #listen .listen__panel--read { animation-name: listen-join; }
 }
 @media (max-width: 47.99rem) {
+  #listen { overflow: visible; }
+  #listen .listen__hold { position: relative; }
   [data-8b-live] #listen .listen__hold { height: 250svh; animation-range: cover 100svh cover calc(100% - 100svh); }
-  [data-8b-live] #listen .listen__stage { height: 100svh; }
+  [data-8b-live] #listen .listen__stage { position: relative; top: auto; justify-content: flex-start; height: 100svh; padding-block: 6.25rem 1rem; }
+  [data-8b-live] #listen .listen__stage.is-pinned { position: fixed; left: 0; right: 0; z-index: 3; }
+  [data-8b-live] #listen .listen__stage.is-after { position: absolute; left: 0; right: 0; bottom: 0; }
   [data-8b-live] #listen .listen__sheet { animation-name: listen-div-listen-sheet-clippath-m; }
-  [data-8b-live] #listen-title { animation-name: listen-listen-title-translate-m; }
+  [data-8b-live] #listen-title { animation-name: none; translate: none; }
   [data-8b-live] #listen .listen__panel--voice, [data-8b-live] #listen .listen__panel--read { animation-name: none; translate: none; }
   [data-8b-live] #listen .listen__track > .listen__row { animation-range: cover calc(100svh + (100% - 200svh) * 0.8 * var(--i) / (0.55 + 0.8 * var(--n))) cover calc(100svh + (100% - 200svh) * (0.8 * var(--i) + 1) / (0.55 + 0.8 * var(--n))); }
 }
@@ -995,6 +999,7 @@ Se quiser que eu marque algo na agenda é só me informar.</span></p><p class="p
       <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M5 20c.8-3.4 3.2-5 7-5s6.2 1.6 7 5"/></svg><div><p class="tune__benefit-title">Ficha do paciente inteligente</p><p class="tune__benefit-text">Dados do paciente reunidos na ficha.</p></div></li>
       <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V8a4 4 0 0 1 8 0v2"/></svg><div><p class="tune__benefit-title">Acesso do administrador com todos os dados financeiros e acesso da equipe diferenciado</p><p class="tune__benefit-text">Financeiro para o administrador. Acesso próprio da equipe.</p></div></li>
       <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 13a8 8 0 0 1 16 0"/><path d="M4 13v3a2 2 0 0 0 2 2h1v-5H6a2 2 0 0 0-2 2Zm16 0v3a2 2 0 0 1-2 2h-1v-5h1a2 2 0 0 1 2 2Z"/></svg><div><p class="tune__benefit-title">Suporte personalizado com a equipe Clina</p><p class="tune__benefit-text">Atendimento da equipe Clina.</p></div></li>
+      <li class="tune__benefit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M12 11v6"/><path d="M9.5 14.5 12 17l2.5-2.5"/></svg><div><p class="tune__benefit-title">Relatórios profissionais em PDF</p><p class="tune__benefit-text">Financeiro, despesas e dashboard, com a logo da clínica.</p></div></li>
     </ul>
     <ul class="tune__plans">
       <li class="tune__plan">
@@ -1467,6 +1472,35 @@ motionKit.scene('listen', () => {
     motionKit.set(row, shift);
     motionKit.set(clone, shift);
   }));
+  const stage = root.querySelector('.listen__stage');
+  const hold = root.querySelector('.listen__hold');
+  const narrow = matchMedia('(max-width: 47.99rem)');
+  const viewTop = () => (window.visualViewport ? visualViewport.offsetTop : 0);
+  const viewHeight = () => (window.visualViewport ? visualViewport.height : innerHeight);
+  const clearPin = () => {
+    stage.classList.remove('is-pinned', 'is-after');
+    stage.style.top = '';
+    stage.style.height = '';
+  };
+  const placeStage = () => {
+    if (!narrow.matches || !document.documentElement.hasAttribute('data-8b-live')) {
+      clearPin();
+      return;
+    }
+    const top = viewTop();
+    const height = viewHeight();
+    const rect = hold.getBoundingClientRect();
+    const pinned = rect.top <= top && rect.bottom >= top + height;
+    stage.classList.toggle('is-pinned', pinned);
+    stage.classList.toggle('is-after', !pinned && rect.bottom < top + height);
+    stage.style.top = pinned ? `${top}px` : '';
+    stage.style.height = pinned ? `${height}px` : '';
+  };
+  placeStage();
+  addEventListener('scroll', placeStage, { passive: true });
+  addEventListener('resize', placeStage);
+  window.visualViewport?.addEventListener('resize', placeStage);
+  window.visualViewport?.addEventListener('scroll', placeStage);
 });
 </script>
 <script data-8b-part="scene-script:calls">

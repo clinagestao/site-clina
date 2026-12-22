@@ -237,7 +237,7 @@
     #hero .hero__media img { position: static; left: auto; top: auto; width: 100%; height: 100%; max-width: none; transform: none; object-fit: cover; object-position: 60% 30%; }
     #hero .hero__shade { display: block; inset: 0; background: linear-gradient(90deg, color-mix(in srgb, var(--color-2) 78%, transparent) 0%, color-mix(in srgb, var(--color-2) 42%, transparent) 38%, transparent 64%), linear-gradient(180deg, color-mix(in srgb, var(--color-2) 38%, transparent) 0%, transparent 28%); }
     #hero .hero__talk { inset: 0; top: 0; right: 0; bottom: 0; left: 0; height: auto; aspect-ratio: auto; }
-    #hero .hero__copy { order: 0; padding-top: 5.4rem; padding-bottom: 1.25rem; }
+    #hero .hero__copy { order: 0; padding-top: 6.15rem; padding-bottom: 1.25rem; }
     #hero .hero__intro { justify-content: flex-start; gap: 0.7rem; }
     #hero .hero__title { max-width: 13.6rem; gap: 0.45rem; }
     #hero .hero__brand { font-size: clamp(2.2rem, 10vw, 3rem); }
@@ -294,7 +294,7 @@
     #listen .listen__head { grid-template-columns: 1fr; }
     #listen .listen__title { max-width: none; }
     #listen .listen__points { grid-template-columns: 1fr; gap: 1.35rem; margin-top: 1.75rem; }
-    #listen .listen__panels { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; height: min(74vh, 36rem); }
+    #listen .listen__panels { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; height: min(74svh, 36rem); }
     #listen .listen__panel--read { grid-row: 1; border-radius: var(--radius-2) var(--radius-2) 0 0; }
     #listen .listen__panel--voice { grid-row: 2; border-radius: 0 0 var(--radius-2) var(--radius-2); }
     #listen .listen__label { top: auto; bottom: 1.125rem; left: 1.25rem; }
@@ -354,8 +354,9 @@
     #calls .calls__list { grid-area: auto; }
     #calls .calls__list, #calls .calls__aside { grid-column: 1; grid-row: 2; }
     #calls .calls__aside { z-index: 2; display: flex; justify-content: center; align-items: flex-start; margin-inline-end: 0; }
-    #calls .calls__sticky { top: max(5.25rem, calc(50vh - 11rem)); bottom: auto; align-self: flex-start; }
-    #calls .phone { font-size: 0.78rem; height: 32.25em; }
+    #calls { --phone-size: min(0.98rem, calc(72vw / 17.5), calc((100svh - 12rem) / 32.25)); }
+    #calls .calls__sticky { top: max(5.6rem, calc(50svh - 16.125 * var(--phone-size))); bottom: auto; align-self: flex-start; }
+    #calls .phone { font-size: var(--phone-size); height: 32.25em; }
     #calls .phone__screen { gap: 0.4em; }
     #calls .phone__top { padding-top: 0.95em; }
     #calls .phone__thread { gap: 0.35em; }
@@ -390,11 +391,15 @@
   #tune .tune__benefit:nth-child(4n+1) svg, #tune .tune__benefit:nth-child(4n) svg { color: var(--color-on-blue); }
   #tune .tune__benefit:nth-child(4n+1) .tune__benefit-text, #tune .tune__benefit:nth-child(4n) .tune__benefit-text { color: color-mix(in srgb, var(--color-on-blue) 86%, transparent); }
   #tune .tune__plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin-top: clamp(2rem, 4vw, 3rem); }
-  #tune .tune__plan { display: flex; flex-direction: column; gap: 0.85rem; padding: 1.6rem 1.5rem 1.5rem; border: 0.0625rem solid var(--color-8); border-radius: var(--radius-2); background: var(--color-2); box-shadow: var(--shadow-1); }
+  #tune .tune__plan { display: flex; flex-direction: column; align-items: center; gap: 0.85rem; padding: 1.6rem 1.5rem 1.5rem; border: 0.0625rem solid var(--color-8); border-radius: var(--radius-2); background: var(--color-2); box-shadow: var(--shadow-1); text-align: center; }
   #tune .tune__plan-name { font-family: var(--font-2); font-size: 1.35rem; font-weight: 600; letter-spacing: -0.03em; }
   #tune .tune__plan-price { font-family: var(--font-2); font-size: clamp(2rem, 3vw, 2.6rem); font-weight: 600; letter-spacing: -0.04em; line-height: 1; }
   #tune .tune__plan-price span { display: block; margin-top: 0.35rem; font-family: var(--font-1); font-size: 0.95rem; font-weight: 500; letter-spacing: 0; color: var(--color-5); }
   #tune .tune__plan-meta { display: grid; gap: 0.35rem; color: var(--color-5); }
+  #tune .tune__plan-perks { display: grid; gap: 0.45rem; width: fit-content; max-width: 100%; margin: 0.15rem 0 0; padding: 0; list-style: none; text-align: left; }
+  #tune .tune__plan-perks li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.45rem; align-items: start; font-size: 0.9rem; line-height: 1.35; }
+  #tune .tune__plan-perks svg { width: 1.05rem; height: 1.05rem; margin-top: 0.12rem; color: #16a34a; }
+  #tune .tune__plan--featured .tune__plan-perks svg { color: #86efac; }
   #tune .tune__plan .m-btn { margin-top: auto; width: 100%; }
   #tune .tune__plan--featured { background: linear-gradient(180deg, #2f6bff, #1d4fd8); border-color: transparent; color: var(--color-on-blue); }
   #tune .tune__plan--featured .tune__plan-price span, #tune .tune__plan--featured .tune__plan-meta { color: var(--color-on-blue); }
@@ -624,11 +629,12 @@
   [data-8b-live] #listen .listen__panel--voice, [data-8b-live] #listen .listen__panel--read { animation-name: listen-join; }
 }
 @media (max-width: 47.99rem) {
+  [data-8b-live] #listen .listen__hold { height: 250svh; animation-range: cover 100svh cover calc(100% - 100svh); }
+  [data-8b-live] #listen .listen__stage { height: 100svh; }
   [data-8b-live] #listen .listen__sheet { animation-name: listen-div-listen-sheet-clippath-m; }
   [data-8b-live] #listen-title { animation-name: listen-listen-title-translate-m; }
-  [data-8b-live] #listen .listen__panel--voice, [data-8b-live] #listen .listen__panel--read { animation-name: listen-join; }
-  [data-8b-live] #listen .listen__panel--voice { --listen-join: -7vw; }
-  [data-8b-live] #listen .listen__panel--read { --listen-join: 7vw; }
+  [data-8b-live] #listen .listen__panel--voice, [data-8b-live] #listen .listen__panel--read { animation-name: none; translate: none; }
+  [data-8b-live] #listen .listen__track > .listen__row { animation-range: cover calc(100svh + (100% - 200svh) * 0.8 * var(--i) / (0.55 + 0.8 * var(--n))) cover calc(100svh + (100% - 200svh) * (0.8 * var(--i) + 1) / (0.55 + 0.8 * var(--n))); }
 }
 }
 </style>
@@ -993,30 +999,48 @@ Se quiser que eu marque algo na agenda é só me informar.</span></p><p class="p
     <ul class="tune__plans">
       <li class="tune__plan">
         <h3 class="tune__plan-name">Mensal</h3>
-        <p class="tune__plan-price">R$ 89,90<span>todo mês</span></p>
+        <p class="tune__plan-price">R$ 97,90<span>todo mês</span></p>
         <div class="tune__plan-meta m-text-8">
-          <p>Total: R$ 89,90 todo mês</p>
+          <p>Total: R$ 97,90 todo mês</p>
           <p>Validade: 1 mês</p>
         </div>
+        <ul class="tune__plan-perks">
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.2 8.3 6.4 11.4 12.8 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plataforma de Gestão completa</span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.2 8.3 6.4 11.4 12.8 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Assessora Pessoal no Whatsapp</span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.2 8.3 6.4 11.4 12.8 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Mais Organização e Praticidade</span></li>
+        </ul>
         <a class="m-btn" href="https://app.clinagestao.com.br/cadastro"><span class="m-btn__label">Assinar</span></a>
       </li>
       <li class="tune__plan">
         <h3 class="tune__plan-name">Trimestral</h3>
-        <p class="tune__plan-price">R$ 74,90<span>por mês</span></p>
+        <p class="tune__plan-price">R$ 89,90<span>por mês</span></p>
         <div class="tune__plan-meta m-text-8">
-          <p>Total: R$ 224,70</p>
+          <p>Total: R$ 269,70</p>
           <p>Validade: 3 meses</p>
         </div>
+        <ul class="tune__plan-perks">
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.2 8.3 6.4 11.4 12.8 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plataforma de Gestão completa</span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.2 8.3 6.4 11.4 12.8 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Assessora Pessoal no Whatsapp</span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.2 8.3 6.4 11.4 12.8 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Mais Organização e Praticidade</span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.2 8.3 6.4 11.4 12.8 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Mais de 8% de desconto</span></li>
+        </ul>
         <a class="m-btn" href="https://app.clinagestao.com.br/cadastro"><span class="m-btn__label">Assinar</span></a>
       </li>
       <li class="tune__plan tune__plan--featured">
         <p class="tune__badge">Mais Escolhido</p>
         <h3 class="tune__plan-name">Anual</h3>
-        <p class="tune__plan-price">R$ 69,90<span>por mês</span></p>
+        <p class="tune__plan-price">R$ 79,90<span>por mês</span></p>
         <div class="tune__plan-meta m-text-8">
-          <p>Total: R$ 838,80</p>
+          <p>Total: R$ 958,80</p>
           <p>Validade: 1 ano</p>
         </div>
+        <ul class="tune__plan-perks">
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.2 8.3 6.4 11.4 12.8 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Plataforma de Gestão completa</span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.2 8.3 6.4 11.4 12.8 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Assessora Pessoal no Whatsapp</span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.2 8.3 6.4 11.4 12.8 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Mais Organização e Praticidade</span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.2 8.3 6.4 11.4 12.8 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Mais de 18% de desconto</span></li>
+          <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.2 8.3 6.4 11.4 12.8 4.6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Economize R$ 216,00 na assinatura</span></li>
+        </ul>
         <a class="m-btn" href="https://app.clinagestao.com.br/cadastro"><span class="m-btn__label">Assinar</span></a>
       </li>
     </ul>
@@ -1098,7 +1122,7 @@ Se quiser que eu marque algo na agenda é só me informar.</span></p><p class="p
   <div class="contact__inner l-wrap">
     <div class="contact__info">
       <h2 class="m-text-3" id="contact-title" data-8b-motion="captionIn" data-8b-split="lines">Por trás da Clina, existe uma equipe pronta para ajudar você a crescer.</h2>
-      <p class="m-text-4">Um projeto criado por pessoas que estão dentro da operação de uma clínica e sabe a realidade do dia a dia. tudo foi criado para te ajudar a creser e facilitar sua vida profissional de forma inteligente</p>
+      <p class="m-text-4">Um projeto criado por pessoas que estão dentro da operação de uma clínica e sabe a realidade do dia a dia. tudo foi criado para te ajudar a crescer e facilitar sua vida profissional de forma inteligente</p>
       <figure class="contact__photo"><img src="assets/equipe-clina.jpg" width="1024" height="682" alt="Equipe da Clina sorrindo em uma selfie no escritório, com camisetas pretas e a logo da Clina" loading="lazy" decoding="async"></figure>
       <ul class="contact__ways" data-8b-items=":scope > li">
         <li><p class="m-text-6">WhatsApp</p><a class="m-link m-text-5" href="https://wa.me/5534996332798">(34) 99633-2798</a></li>

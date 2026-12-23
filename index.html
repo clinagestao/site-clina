@@ -776,6 +776,151 @@
 <script data-8b-part="motion-gate">
 if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.supports('animation-timeline: view()')) document.documentElement.setAttribute('data-8b-live', '');
 </script>
+<style id="dia-a-dia-style">
+    #dia-a-dia { position: relative; width: min(72rem, calc(100% - 2 * var(--space-1))); margin: 0 auto; padding: 0 0 var(--space-2); font-family: "Plus Jakarta Sans", sans-serif; font-size: 16px; line-height: 1.45; color: #0b1220; }
+    #dia-a-dia img, #dia-a-dia svg { max-width: none; }
+
+    #dia-a-dia { position: relative; width: min(72rem, calc(100% - 2rem)); margin: 0 auto 3rem; }
+    #dia-a-dia .dia-a-dia__card { overflow: hidden; border: 1px solid #e3e9f2; border-radius: 1.75rem; background: linear-gradient(180deg, #f7faff 0%, #ffffff 58%); padding: 2rem 1.25rem; box-shadow: 0 20px 40px -24px rgba(11, 18, 32, 0.18); }
+    #dia-a-dia .dia-a-dia__grid { display: grid; align-items: start; gap: 2rem; }
+    #dia-a-dia h2, #dia-a-dia .inicio-card .display, #dia-a-dia .mes-agenda .display { font-family: Outfit, "Plus Jakarta Sans", sans-serif; }
+    #dia-a-dia .dia-a-dia__kicker { margin: 0; font-size: 0.875rem; font-weight: 600; color: #2f6bff; }
+    #dia-a-dia h2 { margin: 0.5rem 0 0; font-size: clamp(1.875rem, 4vw, 2.25rem); font-weight: 600; letter-spacing: -0.03em; line-height: 1.15; }
+    #dia-a-dia h2 svg { display: inline-block; width: 0.85em; height: 0.85em; margin: 0 0 0.2rem 0.35rem; vertical-align: middle; color: #25D366; }
+    #dia-a-dia .dia-a-dia__copy { display: grid; gap: 0.75rem; margin-top: 1.25rem; font-size: 0.875rem; line-height: 1.6; color: rgba(11, 18, 32, 0.75); }
+    #dia-a-dia .dia-a-dia__copy p { margin: 0; }
+    #dia-a-dia blockquote { margin: 1.5rem 0 0; padding: 1rem; border: 1px solid #e3e9f2; border-radius: 1rem; background: #fff; }
+    #dia-a-dia blockquote > div { display: flex; align-items: flex-start; gap: 0.75rem; }
+    #dia-a-dia blockquote img { flex: 0 0 3rem; width: 3rem; height: 3rem; border-radius: 999px; object-fit: cover; object-position: 50% 18%; }
+    #dia-a-dia blockquote > div > div { min-width: 0; }
+    #dia-a-dia blockquote p { margin: 0; font-size: 0.875rem; line-height: 1.6; }
+    #dia-a-dia blockquote footer { margin-top: 0.5rem; font-size: 0.875rem; font-weight: 600; color: #1d4ed8; }
+    #dia-a-dia blockquote footer span { display: block; margin-top: 0.15rem; font-weight: 500; color: #64748b; }
+    #dia-a-dia .dia-a-dia__phone-desktop { display: none; justify-content: center; margin-top: 1.5rem; }
+    #dia-a-dia .dia-a-dia__stack { display: grid; gap: 1rem; }
+    #dia-a-dia .dia-a-dia__desktop { display: none; position: relative; width: 100%; margin: 0 auto; }
+    #dia-a-dia .tilt-left { transform: rotate(-1deg); }
+    #dia-a-dia .tilt-phone { transform: rotate(-2deg); }
+    #dia-a-dia .center { display: flex; justify-content: center; }
+    #dia-a-dia .mes-agenda, #dia-a-dia .inicio-card { overflow: hidden; border: 1px solid #e3e9f2; border-radius: 1.2rem; box-shadow: 0 24px 40px -22px rgba(15, 23, 42, 0.35); }
+    #dia-a-dia .mes-agenda { background: #fff; }
+    #dia-a-dia .mes-agenda__head { display: flex; align-items: center; justify-content: space-between; padding: 0.75rem 0.75rem 0; }
+    #dia-a-dia .mes-agenda__head p { margin: 0; font-size: 0.875rem; font-weight: 600; }
+    #dia-a-dia .mes-agenda__head span { border-radius: 999px; background: #eaf0ff; padding: 0.15rem 0.5rem; font-size: 10px; font-weight: 600; color: #1d4fd8; }
+    #dia-a-dia .mes-agenda__grid { display: grid; grid-template-columns: repeat(7, 1fr); margin-top: 0.5rem; border-top: 1px solid #e3e9f2; }
+    #dia-a-dia .mes-agenda__dow { border-bottom: 1px solid #e3e9f2; padding: 0.25rem 0; text-align: center; font-size: 8px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #94a3b8; }
+    #dia-a-dia .mes-agenda__cell { min-height: 3.15rem; border-bottom: 1px solid #e3e9f2; border-right: 1px solid #e3e9f2; padding: 0.15rem; background: #fff; }
+    #dia-a-dia .mes-agenda__cell.is-empty { background: #f7f9fc; }
+    #dia-a-dia .mes-agenda__day { display: flex; justify-content: flex-end; }
+    #dia-a-dia .mes-agenda__day span { display: grid; width: 1rem; height: 1rem; place-items: center; border-radius: 999px; font-size: 8px; font-weight: 600; color: #334155; }
+    #dia-a-dia .mes-agenda__day span.is-today { background: #2f6bff; color: #fff; }
+    #dia-a-dia .mes-agenda__events { margin-top: 0.15rem; display: grid; gap: 0.15rem; }
+    #dia-a-dia .mes-agenda__events p { margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; border-radius: 0.2rem; padding: 0 0.15rem; font-size: 8px; font-weight: 700; line-height: 0.75rem; }
+    #dia-a-dia .inicio-fit { width: 100%; overflow: hidden; }
+    #dia-a-dia .inicio-fit__card { width: 569px; transform-origin: top left; }
+    #dia-a-dia .inicio-card { background: #f4f7fb; }
+    #dia-a-dia .inicio-card__body { display: flex; }
+    #dia-a-dia .inicio-card aside { display: flex; width: 7.6rem; flex-shrink: 0; flex-direction: column; border-right: 1px solid #e3e9f2; background: #fff; padding: 0.65rem 0.5rem; }
+    #dia-a-dia .inicio-brand { display: flex; align-items: center; gap: 0.25rem; padding: 0 0.25rem; }
+    #dia-a-dia .inicio-brand i { display: block; width: 0.25rem; border-radius: 2px; background: #F5C518; }
+    #dia-a-dia .inicio-brand b { font-size: 11px; color: #1d4fd8; }
+    #dia-a-dia .inicio-card aside img { width: 3rem; height: 3rem; margin: 0.5rem auto 0; border-radius: 0.75rem; object-fit: cover; }
+    #dia-a-dia .inicio-clinic { margin: 0.4rem 0 0; text-align: center; font-size: 8px; font-weight: 600; line-height: 1.2; }
+    #dia-a-dia .inicio-role { display: block; width: fit-content; margin: 0.25rem auto 0; border-radius: 999px; background: #2f6bff; padding: 0.1rem 0.4rem; font-size: 7px; font-weight: 700; text-transform: uppercase; color: #fff; }
+    #dia-a-dia .inicio-menu { margin-top: 0.5rem; display: grid; gap: 0.15rem; }
+    #dia-a-dia .inicio-menu p, #dia-a-dia .inicio-sair { margin: 0; font-size: 8px; font-weight: 600; }
+    #dia-a-dia .inicio-menu p { border-radius: 0.4rem; padding: 0.15rem 0.4rem; color: #475569; }
+    #dia-a-dia .inicio-menu p.is-on { background: #2f6bff; color: #fff; }
+    #dia-a-dia .inicio-sair { margin-top: auto; padding-top: 0.5rem; color: #64748b; }
+    #dia-a-dia .inicio-main { min-width: 0; flex: 1; padding: 0.65rem; }
+    #dia-a-dia .inicio-main h3 { margin: 0; font-size: 15px; }
+    #dia-a-dia .inicio-sub { margin: 0; font-size: 9px; color: #64748b; }
+    #dia-a-dia .kpi-grid, #dia-a-dia .chart-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.4rem; }
+    #dia-a-dia .kpi-grid { margin-top: 0.5rem; }
+    #dia-a-dia .chart-grid, #dia-a-dia .pair-grid, #dia-a-dia .bottom-grid { margin-top: 0.4rem; }
+    #dia-a-dia .kpi, #dia-a-dia .panel { border-radius: 0.75rem; background: #fff; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06); }
+    #dia-a-dia .kpi { padding: 0.4rem 0.5rem; }
+    #dia-a-dia .kpi p { margin: 0; }
+    #dia-a-dia .kpi .label { font-size: 8px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: #64748b; line-height: 1.2; }
+    #dia-a-dia .kpi .value { margin-top: 0.15rem; font-size: 12px; font-weight: 700; white-space: nowrap; }
+    #dia-a-dia .kpi .bar { display: block; width: 1.5rem; height: 0.25rem; margin-top: 0.25rem; border-radius: 999px; }
+    #dia-a-dia .panel { padding: 0.5rem; }
+    #dia-a-dia .panel h4 { margin: 0; font-size: 10px; }
+    #dia-a-dia .bars { display: flex; align-items: flex-end; gap: 0.25rem; height: 4rem; margin-top: 0.5rem; }
+    #dia-a-dia .bars div { display: flex; flex: 1; height: 100%; flex-direction: column; align-items: center; justify-content: flex-end; gap: 0.15rem; }
+    #dia-a-dia .bars span.col { display: flex; width: 100%; flex: 1; align-items: flex-end; }
+    #dia-a-dia .bars span.col i { display: block; width: 100%; border-radius: 0.2rem 0.2rem 0 0; background: #2f6bff; }
+    #dia-a-dia .bars small { font-size: 7px; font-weight: 600; color: #94a3b8; }
+    #dia-a-dia .meta { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.4rem; }
+    #dia-a-dia .meta svg { width: 3rem; height: 3rem; transform: rotate(-90deg); }
+    #dia-a-dia .meta strong { position: absolute; font-size: 9px; }
+    #dia-a-dia .meta-wrap { position: relative; display: grid; width: 3rem; height: 3rem; place-items: center; }
+    #dia-a-dia .meta-copy { font-size: 8px; line-height: 1.35; }
+    #dia-a-dia .meta-copy p { margin: 0; }
+    #dia-a-dia .proc { margin-top: 0.4rem; display: grid; gap: 0.25rem; }
+    #dia-a-dia .proc div.row { display: flex; justify-content: space-between; font-size: 8px; color: #475569; }
+    #dia-a-dia .proc .track { height: 0.25rem; margin-top: 0.15rem; border-radius: 999px; background: #f1f5f9; }
+    #dia-a-dia .proc .track i { display: block; height: 0.25rem; border-radius: 999px; background: #2f6bff; }
+    #dia-a-dia .pair-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem; }
+    #dia-a-dia .bottom-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 0.4rem; }
+    #dia-a-dia .stripe-card { overflow: hidden; border-radius: 0.75rem; background: #fff; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06); }
+    #dia-a-dia .stripe { height: 0.25rem; }
+    #dia-a-dia .stripe-card .pad { padding: 0.5rem; }
+    #dia-a-dia .stripe-card h4 { margin: 0; font-size: 10px; }
+    #dia-a-dia .row-line { display: flex; align-items: center; gap: 0.25rem; margin-top: 0.25rem; }
+    #dia-a-dia .row-line time { width: 1.75rem; flex-shrink: 0; font-size: 9px; font-weight: 600; }
+    #dia-a-dia .row-line p { margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    #dia-a-dia .row-line .name { font-size: 9px; font-weight: 600; }
+    #dia-a-dia .row-line .proc-name { font-size: 8px; color: #64748b; }
+    #dia-a-dia .wa { display: inline-flex; width: 1rem; height: 1rem; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 999px; background: #25D366; color: #fff; }
+    #dia-a-dia .wa svg { width: 0.65rem; height: 0.65rem; }
+    #dia-a-dia .follow p { margin: 0.25rem 0 0; font-size: 9px; color: #475569; }
+    #dia-a-dia .bottom-grid { align-items: stretch; }
+    #dia-a-dia .cris-mini { position: relative; min-height: 6.6rem; overflow: hidden; border-radius: 0.75rem; background: #1d4ed8; }
+    #dia-a-dia .cris-mini img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    #dia-a-dia .cris-mini img.person { position: absolute; right: 0; bottom: 0; height: 92%; width: auto; object-fit: contain; }
+    #dia-a-dia .cris-mini div { position: relative; z-index: 1; display: flex; min-height: 6.6rem; max-width: 64%; flex-direction: column; padding: 0.5rem; }
+    #dia-a-dia .cris-mini h4, #dia-a-dia .cris-mini p { margin: 0; color: #fff; }
+    #dia-a-dia .cris-mini h4 { font-size: 10px; }
+    #dia-a-dia .cris-mini p { margin-top: 0.15rem; font-size: 8px; line-height: 1.35; color: rgba(255,255,255,0.9); }
+    #dia-a-dia .cris-mini span { margin-top: auto; width: fit-content; border: 1px solid rgba(255,255,255,0.35); border-radius: 999px; background: rgba(255,255,255,0.15); padding: 0.15rem 0.5rem; font-size: 8px; font-weight: 700; color: #fff; white-space: nowrap; }
+    #dia-a-dia .phone { width: 12.6rem; border: 5px solid #111827; border-radius: 1.9rem; background: #111827; box-shadow: 0 24px 40px -18px rgba(15, 23, 42, 0.45); }
+    #dia-a-dia .phone__screen { overflow: hidden; border-radius: 1.5rem; background: #efeae2; }
+    #dia-a-dia .phone__status { display: flex; justify-content: space-between; background: #111827; padding: 0.25rem 0.75rem; font-size: 8px; font-weight: 600; color: #fff; }
+    #dia-a-dia .phone__status i { width: 2.5rem; height: 0.35rem; border-radius: 999px; background: #374151; }
+    #dia-a-dia .phone__head { display: flex; align-items: center; gap: 0.5rem; background: #008069; padding: 0.5rem 0.65rem; color: #fff; }
+    #dia-a-dia .phone__head b { display: grid; width: 1.75rem; height: 1.75rem; place-items: center; border-radius: 999px; background: #25D366; font-size: 11px; }
+    #dia-a-dia .phone__head p { margin: 0; font-size: 11px; font-weight: 600; }
+    #dia-a-dia .phone__head small { display: block; margin-top: 0.15rem; font-size: 8px; color: rgba(255,255,255,0.85); }
+    #dia-a-dia .phone__chat { min-height: 15.5rem; display: grid; align-content: start; gap: 0.4rem; padding: 0.5rem; }
+    #dia-a-dia .bubble { width: fit-content; border-radius: 0.5rem; padding: 0.4rem 0.5rem; font-size: 9px; line-height: 1.35; box-shadow: 0 1px 1px rgba(15, 23, 42, 0.08); }
+    #dia-a-dia .bubble--out { margin-left: auto; max-width: 92%; background: #d9fdd3; border-top-right-radius: 0.15rem; }
+    #dia-a-dia .bubble--in { max-width: 96%; background: #fff; border-top-left-radius: 0.15rem; white-space: pre-line; }
+    #dia-a-dia .audio { display: flex; align-items: center; gap: 0.4rem; }
+    #dia-a-dia .audio span.play { display: grid; width: 1.25rem; height: 1.25rem; place-items: center; border-radius: 999px; background: #008069; color: #fff; }
+    #dia-a-dia .audio i { display: block; width: 2px; border-radius: 999px; background: #128c7e; }
+    #dia-a-dia .audio small { font-size: 8px; font-weight: 600; color: #3b4a54; }
+    #dia-a-dia .bubble--out p { margin: 0.25rem 0 0; }
+    #dia-a-dia .phone__composer { display: flex; align-items: center; gap: 0.4rem; background: #f0f2f5; padding: 0.4rem 0.5rem; }
+    #dia-a-dia .phone__composer span:first-child { height: 1.5rem; flex: 1; border-radius: 999px; background: #fff; }
+    #dia-a-dia .phone__composer span:last-child { display: grid; width: 1.5rem; height: 1.5rem; place-items: center; border-radius: 999px; background: #008069; color: #fff; font-size: 9px; }
+    
+    
+  
+    @media (min-width: 640px) {
+    #dia-a-dia .dia-a-dia__card { padding: 2.5rem 2rem; }
+    
+    }
+    @media (min-width: 1024px) {
+    #dia-a-dia .dia-a-dia__grid { grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr); }
+    #dia-a-dia .dia-a-dia__phone-desktop { display: flex; }
+    #dia-a-dia .dia-a-dia__stack { display: none; }
+    #dia-a-dia .dia-a-dia__desktop { display: block; }
+    #dia-a-dia .dia-a-dia__desktop .glow { position: absolute; left: 2.5rem; right: 2.5rem; bottom: 1.5rem; height: 4rem; border-radius: 999px; background: rgba(47, 107, 255, 0.15); filter: blur(24px); }
+    #dia-a-dia .dia-a-dia__desktop .stack { position: relative; display: grid; gap: 0.75rem; }
+    
+    }
+</style>
 </head>
 <body class="m-text">
 <a class="skip-link m-text-6" href="#main">Ir para o conteúdo</a>
@@ -896,6 +1041,46 @@ if (matchMedia('(prefers-reduced-motion: no-preference)').matches && CSS.support
     </div>
   </div>
 </section>
+
+<section class="dia-a-dia" id="dia-a-dia">
+    <div class="dia-a-dia__card">
+      <div class="dia-a-dia__grid">
+        <div>
+          <p class="dia-a-dia__kicker">Sua clínica no dia a dia</p>
+          <h2>Agenda organizada, plataforma de gestão completa e sua assessora no <span style="white-space:nowrap">Whatsapp<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></span></h2>
+          <div class="dia-a-dia__copy">
+            <p>A agenda do dia fica clara, com horários, retornos, atendimentos, seus compromissos e eventos tudo no mesmo lugar!</p>
+            <p>O faturamento, dados financeiros e KPI's da sua clínica aparecem para você acompanhar o mês sem planilhas soltas.</p>
+            <p>A Cris responde no WhatsApp e consulta a sua Clina!</p>
+          </div>
+          <blockquote>
+            <div>
+              <img src="assets/sessao-dia-a-dia/dra-lorenna-keren.jpg" alt="Dra. Lorenna Keren">
+              <div>
+                <p>“Não vivo mais sem a Cris Assessora. Com ela organizo minha agenda, meus atendimentos e a rotina da clínica.”</p>
+                <footer>Dra. Lorenna Keren<span>Biomédica esteta e cirurgiã-dentista</span></footer>
+              </div>
+            </div>
+          </blockquote>
+          <div class="dia-a-dia__phone-desktop"><div class="tilt-phone" data-phone></div></div>
+        </div>
+
+        <div class="dia-a-dia__stack">
+          <div class="tilt-left" data-agenda></div>
+          <div class="inicio-fit" data-inicio-fit></div>
+          <div class="center tilt-left" data-phone></div>
+        </div>
+
+        <div class="dia-a-dia__desktop" aria-hidden="true">
+          <div class="glow"></div>
+          <div class="stack">
+            <div class="tilt-left" data-agenda></div>
+            <div data-inicio></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
 <!-- calls: feature list beside a sticky phone whose screen builds one step per feature (animation: scene:calls) -->
 <section class="calls on-dark" id="calls" data-8b-section="calls" aria-labelledby="calls-title">
@@ -1568,6 +1753,171 @@ motionKit.scene('tune', () => {
   });
   if (handoff) root.setAttribute('data-handoff', '');
 });
+</script>
+<template id="tpl-agenda">
+    <div class="mes-agenda">
+      <div class="mes-agenda__head"><p class="display">Dezembro 2026</p><span>Mês</span></div>
+      <div class="mes-agenda__grid" data-month></div>
+    </div>
+  </template>
+<template id="tpl-phone">
+    <div class="phone">
+      <div class="phone__screen">
+        <div class="phone__status"><span>9:41</span><i></i><span>100%</span></div>
+        <div class="phone__head"><b>C</b><div><p>Cris Assessora</p><small>online</small></div></div>
+        <div class="phone__chat">
+          <div class="bubble bubble--out">
+            <div class="audio">
+              <span class="play">▶</span>
+              <span style="display:flex;align-items:flex-end;gap:1px;height:16px"><i style="height:6px"></i><i style="height:10px"></i><i style="height:14px"></i><i style="height:8px"></i><i style="height:12px"></i><i style="height:16px"></i><i style="height:9px"></i><i style="height:13px"></i><i style="height:7px"></i><i style="height:11px"></i><i style="height:5px"></i><i style="height:9px"></i></span>
+              <small>0:04</small>
+            </div>
+            <p>Cris, como está minha agenda amanhã?</p>
+          </div>
+          <div class="bubble bubble--in">Dra Lorenna, segue sua agenda de amanhã, Quinta-Feira 05/11/26:
+
+✅ 09h Ana Maria - Retorno Botox
+✅ 11h Claudio - Consulta
+✅ 14h Keila - Preenchimento Labial
+✅ 16h Aparecida - Bioestimulador de Colágeno</div>
+        </div>
+        <div class="phone__composer"><span></span><span>➤</span></div>
+      </div>
+    </div>
+  </template>
+<script>
+(() => {
+    const MONTH_EVENTS = {
+      2: [['Marina', '#10b981', '#fff']],
+      3: [['Helena', '#facc15', '#713f12']],
+      4: [['Helena', '#10b981', '#fff'], ['Cris', '#fb7185', '#fff']],
+      7: [['Reunião', '#f97316', '#fff']],
+      9: [['Follow-up', '#2563eb', '#fff']],
+      10: [['Luciana', '#facc15', '#713f12']],
+      11: [['Cauã', '#10b981', '#fff']],
+      14: [['Marina', '#10b981', '#fff'], ['Follow-up', '#2563eb', '#fff']],
+      16: [['Congresso', '#f97316', '#fff']],
+      17: [['Helena', '#10b981', '#fff']],
+      18: [['Luciana', '#facc15', '#713f12']],
+      21: [['Cris', '#fb7185', '#fff']],
+      22: [['Cauã', '#10b981', '#fff'], ['Follow-up', '#2563eb', '#fff']],
+      23: [['Luciana', '#facc15', '#713f12'], ['Cauã', '#10b981', '#fff'], ['Helena', '#10b981', '#fff'], ['Reunião', '#f97316', '#fff']],
+      24: [['Marina', '#10b981', '#fff']],
+      29: [['Cris', '#fb7185', '#fff']],
+      30: [['Helena', '#facc15', '#713f12']],
+    };
+
+    function waIcon() {
+      return '<span class="wa" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-.9s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1-1.3-.5-2.4-1.5c-.9-.8-1.5-1.8-1.7-2.1s0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5s0-.4 0-.5-.7-1.6-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1 2.1 3.2 5.1 4.5c.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4s.2-1.3.2-1.4-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15l-1.1 4 4.1-1.1A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-2.4.6.6-2.4-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></span>';
+    }
+
+    function agendaHtml() {
+      const node = document.getElementById('tpl-agenda').content.cloneNode(true);
+      const grid = node.querySelector('[data-month]');
+      ['Dom', 'Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb'].forEach((day) => {
+        const label = document.createElement('span');
+        label.className = 'mes-agenda__dow';
+        label.textContent = day;
+        grid.appendChild(label);
+      });
+      const cells = [...Array(2).fill(null), ...Array.from({ length: 31 }, (_, i) => i + 1)];
+      cells.forEach((day) => {
+        const cell = document.createElement('div');
+        cell.className = 'mes-agenda__cell' + (day ? '' : ' is-empty');
+        if (day) {
+          const events = MONTH_EVENTS[day] || [];
+          cell.innerHTML = '<div class="mes-agenda__day"><span class="' + (day === 23 ? 'is-today' : '') + '">' + day + '</span></div><div class="mes-agenda__events"></div>';
+          const list = cell.querySelector('.mes-agenda__events');
+          events.slice(0, 2).forEach(([label, bg, color]) => {
+            const item = document.createElement('p');
+            item.textContent = label;
+            item.style.background = bg;
+            item.style.color = color;
+            list.appendChild(item);
+          });
+          if (events.length > 2) {
+            const more = document.createElement('p');
+            more.textContent = '+' + (events.length - 2);
+            more.style.color = '#64748b';
+            list.appendChild(more);
+          }
+        }
+        grid.appendChild(cell);
+      });
+      return node;
+    }
+
+    function inicioHtml() {
+      const menu = ['Início', 'Agenda', 'Atendimentos', 'Pacientes', 'Procedimentos', 'CRM', 'Pacotes', 'Loja', 'Estoque', 'Cris Assessora', 'Dashboard', 'Despesas', 'Configurações'];
+      const rows = (items) => items.map(([time, name, procedure]) => '<div class="row-line"><time>' + time + '</time><div style="min-width:0;flex:1"><p class="name">' + name + '</p><p class="proc-name">' + procedure + '</p></div>' + waIcon() + '</div>').join('');
+      const wrap = document.createElement('div');
+      wrap.className = 'inicio-card';
+      wrap.innerHTML = `
+        <div class="inicio-card__body">
+          <aside>
+            <div class="inicio-brand"><span style="display:flex;align-items:flex-end;gap:2px"><i style="height:8px"></i><i style="height:12px"></i><i style="height:16px"></i></span><b>Clina</b></div>
+            <img src="assets/sessao-dia-a-dia/cadastro-clinica-logo.png" alt="Nome da sua Clínica">
+            <p class="inicio-clinic">Nome da sua Clínica</p>
+            <span class="inicio-role">Administrador</span>
+            <div class="inicio-menu">${menu.map((item) => '<p class="' + (item === 'Início' ? 'is-on' : '') + '">' + item + '</p>').join('')}</div>
+            <p class="inicio-sair">Sair</p>
+          </aside>
+          <div class="inicio-main">
+            <h3 class="display">Olá, Dra Betina</h3>
+            <p class="inicio-sub">Nome da sua Clínica · Administrador</p>
+            <div class="kpi-grid">
+              <div class="kpi"><p class="label">Faturamento do mês</p><p class="value display">R$ 78.242</p><span class="bar" style="background:linear-gradient(90deg,#10b981,#2dd4bf)"></span></div>
+              <div class="kpi"><p class="label">Despesas do mês</p><p class="value display">R$ 24.680</p><span class="bar" style="background:linear-gradient(90deg,#f43f5e,#f472b6)"></span></div>
+              <div class="kpi"><p class="label">Atendimentos do mês</p><p class="value display">86</p><span class="bar" style="background:linear-gradient(90deg,#8b5cf6,#818cf8)"></span></div>
+              <div class="kpi"><p class="label">Atendimentos de hoje</p><p class="value display">3</p><span class="bar" style="background:linear-gradient(90deg,#f59e0b,#fb923c)"></span></div>
+              <div class="kpi"><p class="label">Agenda de hoje</p><p class="value display">3</p><span class="bar" style="background:linear-gradient(90deg,#3b82f6,#38bdf8)"></span></div>
+              <div class="kpi"><p class="label">Follow-up no mês</p><p class="value display">18 · 12 feitos</p><span class="bar" style="background:linear-gradient(90deg,#06b6d4,#38bdf8)"></span></div>
+            </div>
+            <div class="chart-grid">
+              <div class="panel"><h4>Faturamento Mensal</h4><div class="bars">
+                ${[['Jul',42],['Ago',51],['Set',58],['Out',64],['Nov',71],['Dez',86]].map(([label, height]) => '<div><span class="col"><i style="height:' + height + '%"></i></span><small>' + label + '</small></div>').join('')}
+              </div></div>
+              <div class="panel"><h4>Meta de Faturamento</h4><div class="meta"><span class="meta-wrap"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="14" fill="none" stroke="#e8eef8" stroke-width="4"/><circle cx="18" cy="18" r="14" fill="none" stroke="#2f6bff" stroke-width="4" stroke-linecap="round" stroke-dasharray="88" stroke-dashoffset="33"/></svg><strong>62%</strong></span><div class="meta-copy"><p style="color:#64748b">Meta</p><p><b>R$ 126.000</b></p><p style="color:#64748b">Faturado</p><p style="color:#1d4fd8"><b>R$ 78.242</b></p></div></div></div>
+              <div class="panel"><h4>Procedimentos</h4><div class="proc">
+                <div><div class="row"><span>Harmonização Facial</span><b>43%</b></div><div class="track"><i style="width:43%"></i></div></div>
+                <div><div class="row"><span>Botox</span><b>31%</b></div><div class="track"><i style="width:31%"></i></div></div>
+                <div><div class="row"><span>Preenchimento Labial</span><b>26%</b></div><div class="track"><i style="width:26%"></i></div></div>
+              </div></div>
+            </div>
+            <div class="pair-grid">
+              <div class="stripe-card"><div class="stripe" style="background:#facc15"></div><div class="pad"><div style="display:flex;justify-content:space-between;gap:4px"><h4>Confirmar Pacientes de amanhã</h4><span style="font-size:8px;font-weight:600;color:#d97706">3 pacientes</span></div>${rows([['09:00','Luciana','Retorno Botox'],['11:30','Cauã','Harmonização Facial'],['15:00','Helena','Preenchimento Labial']])}</div></div>
+              <div class="stripe-card"><div class="stripe" style="background:#10b981"></div><div class="pad"><div style="display:flex;justify-content:space-between;gap:4px"><h4>Agenda de Hoje</h4><span style="border-radius:999px;background:#ecfdf5;padding:2px 6px;font-size:8px;font-weight:700;color:#047857">3 atendimentos</span></div>${rows([['08:30','Marina','Bioestimulador'],['13:00','Sofia','Limpeza de Pele'],['17:00','Paula','Microagulhamento']])}</div></div>
+            </div>
+            <div class="bottom-grid">
+              <div class="stripe-card follow"><div class="stripe" style="background:#2563eb"></div><div class="pad"><h4>Follow-up do Dia</h4><p>Marina · retorno de avaliação</p><p>Luciana · cuidados pós</p></div></div>
+              <div class="cris-mini">
+                <img class="bg" src="assets/sessao-dia-a-dia/cris-card-bg.jpg" alt="">
+                <img class="person" src="assets/sessao-dia-a-dia/cris-assessora.png" alt="">
+                <div><h4>Cris Assessora</h4><p>Sua Assessora Pessoal. Você pede, a Cris resolve.</p><span>Falar com a Cris</span></div>
+              </div>
+            </div>
+          </div>
+        </div>`;
+      return wrap;
+    }
+
+    document.querySelectorAll('[data-agenda]').forEach((slot) => slot.appendChild(agendaHtml()));
+    document.querySelectorAll('[data-phone]').forEach((slot) => slot.appendChild(document.getElementById('tpl-phone').content.cloneNode(true)));
+    document.querySelectorAll('[data-inicio]').forEach((slot) => slot.appendChild(inicioHtml()));
+    document.querySelectorAll('[data-inicio-fit]').forEach((frame) => {
+      const card = document.createElement('div');
+      card.className = 'inicio-fit__card';
+      card.appendChild(inicioHtml());
+      frame.appendChild(card);
+      const fit = () => {
+        const scale = frame.clientWidth / 569;
+        card.style.transform = 'scale(' + scale + ')';
+        frame.style.height = card.offsetHeight * scale + 'px';
+      };
+      fit();
+      new ResizeObserver(fit).observe(frame);
+    });
+  })();
 </script>
 </body>
 </html>
